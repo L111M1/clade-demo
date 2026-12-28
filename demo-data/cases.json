@@ -1,0 +1,40 @@
+{
+  "total": 5,
+  "cases": [
+    {
+      "case_uid": "AR-001",
+      "assay_view": "V1_FULL",
+      "n_raw_events": 2,
+      "published_bundle_ready": true,
+      "is_uploaded": false
+    },
+    {
+      "case_uid": "AR-002",
+      "assay_view": "SNV_INDEL_AMP_DEL",
+      "n_raw_events": 37,
+      "published_bundle_ready": true,
+      "is_uploaded": false
+    },
+    {
+      "case_uid": "AR-003",
+      "assay_view": "V1_FULL",
+      "n_raw_events": 9,
+      "published_bundle_ready": true,
+      "is_uploaded": false
+    },
+    {
+      "case_uid": "AR-004",
+      "assay_view": "SNV_INDEL_AMP_DEL",
+      "n_raw_events": 31,
+      "published_bundle_ready": true,
+      "is_uploaded": false
+    },
+    {
+      "case_uid": "AR-032",
+      "assay_view": "V1_FULL",
+      "n_raw_events": 13,
+      "published_bundle_ready": true,
+      "is_uploaded": false
+    }
+  ]
+}

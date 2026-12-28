@@ -1,0 +1,4481 @@
+{
+  "case_uid": "AR-002",
+  "tool_calls": 223,
+  "network_errors": 0,
+  "verified_pmids": 12,
+  "latency_s": 530.65,
+  "deterministic_passed": true,
+  "bilingual_passed": true,
+  "llm_auditor_passed": true,
+  "auditor_note": "确定性数值、事件回溯、引文原文、反向覆盖与禁词核查全部通过；独立审计：必披露反向事件A12已在首页02与03明确披露且分差与模型方向一致；12条引文均见于快照且断言有原文支持；治疗学证据（[3][11]等）均明确标注不作亚型诊断依据；未发现把非热点位点/扩增外推为亚型诊断、编造频率或推定未检阴性；中英数值与结论一致，无标签篡改或内部泄漏。仅存5项非阻塞编辑性提示，passed=true。",
+  "papers": [
+    {
+      "citation_id": "PMID:27158780",
+      "title": "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas",
+      "journal_or_db": "Nat Genet",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27158780/",
+      "evidence_type": "PATHOLOGY_RULE",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:26168399",
+      "title": "Comprehensive genomic profiles of small cell lung cancer",
+      "journal_or_db": "Nature",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26168399/",
+      "evidence_type": "PATHOLOGY_RULE",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC",
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:22960745",
+      "title": "Comprehensive genomic characterization of squamous cell lung cancers",
+      "journal_or_db": "Nature",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22960745/",
+      "evidence_type": "PATHOLOGY_RULE",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:23249563",
+      "title": "ATRX: the case of a peculiar chromatin remodeler",
+      "journal_or_db": "PubMed",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23249563/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26646632",
+      "title": "Emerging roles of ATRX in cancer",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26646632/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31374064",
+      "title": "Expression and prognostic impact of alpha thalassemia/mental retardation X-linked and death domain-associated protein in human lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31374064/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31150281",
+      "title": "BCOR involvement in cancer",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31150281/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32161069",
+      "title": "Gene of the month: BCOR",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32161069/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:30380541",
+      "title": "A Pan-Cancer Landscape Analysis Reveals a Subset of Endometrial Stromal and Pediatric Tumors Defined by Internal Tandem Duplications of BCOR",
+      "journal_or_db": "PubMed",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30380541/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31342438",
+      "title": "The Implication of mRNA Degradation Disorders on Human DISease: Focus on DIS3 and DIS3-Like Enzymes",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31342438/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:24123310",
+      "title": "Mutated ephrin receptor genes in non-small cell lung carcinoma and their occurrence with driver mutations-targeted resequencing study on formalin-fixed, paraffin-embedded tumor material of 81 patients",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24123310/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32368295",
+      "title": "Ligand-independent EphB1 signaling mediates TGF-β-activated CDH2 and promotes lung cancer cell invasion and migration",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32368295/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:10037197",
+      "title": "Coexpression of transcripts encoding EPHB receptor protein tyrosine kinases and their ephrin-B ligands in human small cell lung carcinoma",
+      "journal_or_db": "PubMed",
+      "year": 1999,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10037197/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:32659251",
+      "title": "ETV6 gene aberrations in non-haematological malignancies: A review highlighting ETV6 associated fusion genes in solid tumors",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32659251/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:37251917",
+      "title": "Intragenic β-synuclein rearrangements in malignancy",
+      "journal_or_db": "PubMed",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37251917/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:22578774",
+      "title": "ETV6 fusion genes in hematological malignancies: a review",
+      "journal_or_db": "PubMed",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22578774/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33848143",
+      "title": "Computational Saturation Screen Reveals the Landscape of Mutations in Human Fumarate Hydratase",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33848143/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:29339836",
+      "title": "The role of metabolic enzymes in mesenchymal tumors and tumor syndromes: genetics, pathology, and molecular mechanisms",
+      "journal_or_db": "PubMed",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29339836/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:40840015",
+      "title": "A novel fumarate hydratase frameshift mutation in lung adenocarcinoma: A case report",
+      "journal_or_db": "PubMed",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40840015/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:32576270",
+      "title": "Loss-of-function mutations in KEAP1 drive lung cancer progression via KEAP1/NRF2 pathway activation",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32576270/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:30009666",
+      "title": "\"Keaping\" a lid on lung cancer: the Keap1-Nrf2 pathway",
+      "journal_or_db": "PubMed",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30009666/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:22348534",
+      "title": "Somatic mutations of the KEAP1 gene in common solid cancers",
+      "journal_or_db": "PubMed",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22348534/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31869450",
+      "title": "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31869450/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:27050271",
+      "title": "Comprehensive analysis of the transcriptional profile of the Mediator complex across human cancer types",
+      "journal_or_db": "PubMed",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27050271/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:23836153",
+      "title": "MED12 mutations in human diseases",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23836153/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34236315",
+      "title": "Loss of MGA repression mediated by an atypical polycomb complex promotes tumor progression and invasiveness",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34236315/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:24362264",
+      "title": "MAX inactivation in small cell lung cancer disrupts MYC-SWI/SNF programs and is synthetic lethal with BRG1",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24362264/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:18293376",
+      "title": "Frequent mutations in the neurotrophic tyrosine receptor kinase gene family in large cell neuroendocrine carcinoma of the lung",
+      "journal_or_db": "PubMed",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18293376/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:28174090",
+      "title": "Targeting TRK family proteins in cancer",
+      "journal_or_db": "PubMed",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28174090/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31738428",
+      "title": "Identifying patients with NTRK fusion cancer",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31738428/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:21739480",
+      "title": "Potentially functional polymorphisms in DNA repair genes and non-small-cell lung cancer survival: a pathway-based analysis",
+      "journal_or_db": "PubMed",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21739480/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33303966",
+      "title": "Identification of MLH2/hPMS1 dominant mutations that prevent DNA mismatch repair function",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33303966/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31959344",
+      "title": "Genome-wide profiling of non-smoking-related lung cancer cells reveals common RB1 rearrangements associated with histopathologic transformation in EGFR-mutant tumors",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31959344/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:43013682",
+      "title": "Osimertinib, platinum, and etoposide for patients with metastatic EGFR/ TP53/ RB1-mutant lung cancers at risk for histological transformation",
+      "journal_or_db": "PubMed",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43013682/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:34359636",
+      "title": "Targeting RB1 Loss in Cancers",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34359636/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:21771581",
+      "title": "SDH mutations in cancer",
+      "journal_or_db": "PubMed",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21771581/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:30289269",
+      "title": "Succinate Dehydrogenase Complex: An Updated Review",
+      "journal_or_db": "PubMed",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30289269/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33153035",
+      "title": "Succinate Dehydrogenase and Ribonucleic Acid Networks in Cancer and Other Diseases",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33153035/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32231741",
+      "title": "Histone methyltransferase SETD2: a potential tumor suppressor in solid cancers",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32231741/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:28202515",
+      "title": "Systematic In Vivo Inactivation of Chromatin-Regulating Enzymes Identifies Setd2 as a Potent Tumor Suppressor in Lung Adenocarcinoma",
+      "journal_or_db": "PubMed",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28202515/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:31599770",
+      "title": "Novel molecular targets for the treatment of lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31599770/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:24069550",
+      "title": "SOCS, inflammation, and cancer",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24069550/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:30761449",
+      "title": "SOCS1 and its Potential Clinical Role in Tumor",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30761449/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:42291336",
+      "title": "Pathological and molecular characterization of a four-component combined small cell lung carcinoma: a case report",
+      "journal_or_db": "PubMed",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42291336/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:9379505",
+      "title": "Association between p53 mutation and clinicopathological features of non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 1997,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379505/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:2554494",
+      "title": "p53: a frequent target for genetic abnormalities in lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 1989,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2554494/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:1324794",
+      "title": "Aberrations of the p53 tumor suppressor gene in human non-small cell carcinomas of the lung",
+      "journal_or_db": "PubMed",
+      "year": 1992,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1324794/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34413128",
+      "title": "ATR Inhibitor M6620 (VX-970) Enhances the Effect of Radiation in Non-Small Cell Lung Cancer Brain Metastasis Patient-Derived Xenografts",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34413128/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33369669",
+      "title": "Differences in Genomic Alterations Between Brain Metastases and Primary Tumors",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33369669/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26438152",
+      "title": "Functional analyses of ATM, ATR and Fanconi anemia proteins in lung carcinoma : ATM, ATR and FA in lung carcinoma",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26438152/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:22491060",
+      "title": "Genetic and epigenetic analysis of non-small cell lung cancer with NotI-microarrays",
+      "journal_or_db": "PubMed",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22491060/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:27881582",
+      "title": "The Expanding Role of the BCL6 Oncoprotein as a Cancer Therapeutic Target",
+      "journal_or_db": "PubMed",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27881582/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32234966",
+      "title": "Immediate Adaptation Analysis Implicates BCL6 as an EGFR-TKI Combination Therapy Target in NSCLC",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32234966/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26055143",
+      "title": "Association of CCND1 overexpression with KRAS and PTEN alterations in specific subtypes of non-small cell lung carcinoma and its influence on patients' outcome",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26055143/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:8562333",
+      "title": "Prognostic significance of CCND1 (cyclin D1) overexpression in primary resected non-small-cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 1996,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8562333/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31302234",
+      "title": "SWOG S1400C (NCT02154490)-A Phase II Study of Palbociclib for Previously Treated Cell Cycle Gene Alteration-Positive Patients with Stage IV Squamous Cell Lung Cancer (Lung-MAP Substudy)",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31302234/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:38885797",
+      "title": "DCUN1D1 and neddylation: Potential targets for cancer therapy",
+      "journal_or_db": "PubMed",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38885797/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34869305",
+      "title": "Expression and Functional Roles of Eukaryotic Initiation Factor 4A Family Proteins in Human Cancers",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34869305/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:23867391",
+      "title": "Downregulation of EIF4A2 in non-small-cell lung cancer associates with poor prognosis",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23867391/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:11596034",
+      "title": "Expression of eukaryotic translation initiation factors 4E and 2alpha is increased frequently in bronchioloalveolar but not in squamous cell carcinomas of the lung",
+      "journal_or_db": "PubMed",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11596034/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:32111983",
+      "title": "Enhanced autocrine FGF19/FGFR4 signaling drives the progression of lung squamous cell carcinoma, which responds to mTOR inhibitor AZD2104",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32111983/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:35463335",
+      "title": "FGF19 Is Coamplified With CCND1 to Promote Proliferation in Lung Squamous Cell Carcinoma and Their Combined Inhibition Shows Improved Efficacy",
+      "journal_or_db": "PubMed",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35463335/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:26943773",
+      "title": "Identification of FGF19 as a prognostic marker and potential driver gene of lung squamous cell carcinomas in Chinese smoking patients",
+      "journal_or_db": "PubMed",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26943773/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:16329133",
+      "title": "Co-overexpression of fibroblast growth factor 3 and epidermal growth factor receptor is correlated with the development of nonsmall cell lung carcinoma",
+      "journal_or_db": "PubMed",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16329133/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:23400671",
+      "title": "Determining the profiles and parameters for gene amplification testing of growth factor receptors in lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23400671/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26845137",
+      "title": "Fibroblast Growth Factor Receptor (FGFR): A New Target for Non-small Cell Lung Cancer Therapy",
+      "journal_or_db": "PubMed",
+      "year": 2061,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26845137/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:1377935",
+      "title": "Linkage map of a region of human chromosome band 11q13 amplified in breast and squamous cell tumors",
+      "journal_or_db": "PubMed",
+      "year": 1992,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1377935/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:33241025",
+      "title": "Unique genomic features and prognostic value of COSMIC mutational signature 4 in lung adenocarcinoma and lung squamous cell carcinoma",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33241025/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:36846934",
+      "title": "Forkhead box L2 is a target of miR-133b and plays an important role in the pathogenesis of non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36846934/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:15492844",
+      "title": "Human FOX gene family (Review)",
+      "journal_or_db": "PubMed",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15492844/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:23599765",
+      "title": "Abnormal methylation of seven genes and their associations with clinical characteristics in early stage non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23599765/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34093794",
+      "title": "Comprehensive Analysis of Expression and Prognostic Value of GATAs in Lung Cancer",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34093794/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:24503571",
+      "title": "Abnormal gene expression and gene fusion in lung adenocarcinoma with high-throughput RNA sequencing",
+      "journal_or_db": "PubMed",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24503571/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:37907644",
+      "title": "Tumor-associated neutrophils upregulate PANoptosis to foster an immunosuppressive microenvironment of non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37907644/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33767989",
+      "title": "Glycogen Synthase Kinase-3 Beta Expression Correlates With Worse Overall Survival in Non-Small Cell Lung Cancer-A Clinicopathological Series",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33767989/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:17972518",
+      "title": "Phosphorylated GSK3beta-ser9 and EGFR are good prognostic factors for lung carcinomas",
+      "journal_or_db": "PubMed",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17972518/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:24618715",
+      "title": "GSK3β overexpression indicates poor prognosis and its inhibition reduces cell proliferation and survival of non-small cell lung cancer cells",
+      "journal_or_db": "PubMed",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24618715/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:36820830",
+      "title": "Genome-wide CRISPR/Cas9 screens reveal shared and cell-specific mechanisms of resistance to SHP2 inhibition",
+      "journal_or_db": "PubMed",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36820830/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:10610720",
+      "title": "The mouse SHIP2 (Inppl1) gene: complementary DNA, genomic structure, promoter analysis, and gene expression in the embryo and adult mouse",
+      "journal_or_db": "PubMed",
+      "year": 1999,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10610720/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33799513",
+      "title": "New Therapeutic Opportunities for the Treatment of Squamous Cell Carcinomas: A Focus on Novel Driver Kinases",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33799513/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:35469134",
+      "title": "Genetic Alteration and Their Significance on Clinical Events in Small Cell Lung Cancer",
+      "journal_or_db": "PubMed",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35469134/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:41857410",
+      "title": "S1P-S1PR1 signaling impairs CD8+ T cell metabolism and effector function in tumors",
+      "journal_or_db": "PubMed",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41857410/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:18757405",
+      "title": "PIK3CA mutations and copy number gains in human lung cancers",
+      "journal_or_db": "PubMed",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18757405/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:15317667",
+      "title": "Early involvement of the phosphatidylinositol 3-kinase/Akt pathway in lung cancer progression",
+      "journal_or_db": "PubMed",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15317667/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26536195",
+      "title": "Clinicopathological and Survival Analysis of Japanese Patients with Resected Non-Small-Cell Lung Cancer Harboring NKX2-1, SETDB1, MET, HER2, SOX2, FGFR1, or PIK3CA Gene Amplification",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26536195/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:35780638",
+      "title": "The expression and prognostic significance of PIK3CB in lung adenocarcinoma",
+      "journal_or_db": "PubMed",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35780638/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:41567019",
+      "title": "HERC1 attenuates gemcitabine resistance of lung cancer cells by inhibiting autophagy through KAT2A ubiquitination",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41567019/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32992230",
+      "title": "Recurrent copy number gains drive PKCι expression and PKCι-dependent oncogenic signaling in human cancers",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32992230/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26484266",
+      "title": "Global gene expression profiling reveals a suppressed immune response pathway associated with 3q amplification in squamous carcinoma of the lung",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26484266/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:26754874",
+      "title": "The chromosome 3q26 OncCassette: A multigenic driver of human cancer",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26754874/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:21334718",
+      "title": "SOX2 amplification is a common event in squamous cell carcinomas of different organ sites",
+      "journal_or_db": "PubMed",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21334718/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:21460799",
+      "title": "SOX2 gene amplification and protein overexpression are associated with better outcome in squamous cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21460799/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:15363316",
+      "title": "[Evaluation of p63 expression in lung cancer by use of complementary DNA and tissue microarray]",
+      "journal_or_db": "PubMed",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15363316/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC",
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:26003479",
+      "title": "Genomic Copy Number Signatures Uncovered a Genetically Distinct Group from Adenocarcinoma and Squamous Cell Carcinoma in Non-Small Cell Lung Cancer",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26003479/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:24299561",
+      "title": "Integrated molecular portrait of non-small cell lung cancers",
+      "journal_or_db": "PubMed",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24299561/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:34859143",
+      "title": "Simplifying cancer: binary pan-cancer superclasses stratified by opposite YAP/TEAD effects",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34859143/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:23959471",
+      "title": "TR1 promotes cell proliferation and inhibits apoptosis through cyclin A and CTGF regulation in non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23959471/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:27628948",
+      "title": "The Emerging Role of the Hippo Pathway in Lung Cancers: Clinical Implications",
+      "journal_or_db": "PubMed",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27628948/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31072327",
+      "title": "MED12 exerts an emerging role in actin-mediated cytokinesis via LIMK2/cofilin pathway in NSCLC",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31072327/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:26813965",
+      "title": "A Computational Protein Phenotype Prediction Approach to Analyze the Deleterious Mutations of Human MED12 Gene",
+      "journal_or_db": "PubMed",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26813965/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33198513",
+      "title": "Association of clinico-genomic characteristics with tumor mutational burden in small cell lung cancer patients",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33198513/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:26350096",
+      "title": "RAS signaling and anti-RAS therapy: lessons learned from genetically engineered mouse models, human cancer cells, and patient-related studies",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26350096/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:39073402",
+      "title": "Multiomics analysis of homologous recombination deficiency across cancer types",
+      "journal_or_db": "PubMed",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39073402/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31917104",
+      "title": "Rapid progressive lung cancers harbouring multiple clonal driver mutations with big bang evolution model",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31917104/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33927616",
+      "title": "MGA Mutation as a Novel Biomarker for Immune Checkpoint Therapies in Non-Squamous Non-Small Cell Lung Cancer",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33927616/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:41430146",
+      "title": "Clinical characteristics and treatment of EGFR exon 19 L747 mutation in advanced NSCLC: a retrospective study.",
+      "journal_or_db": "BMC Cancer",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41430146/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:36739576",
+      "title": "Frequently mutated genes in predicting the relapse of stage I lung adenocarcinoma.",
+      "journal_or_db": "Clin Transl Oncol",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36739576/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:39637336",
+      "title": "Genomic Landscape of Malignant Phyllodes Tumors Identifies Subsets for Targeted Therapy.",
+      "journal_or_db": "JCO Precis Oncol",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39637336/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:41345544",
+      "title": "Genomic and transcriptomic dynamics in the stepwise progression of lung adenocarcinoma.",
+      "journal_or_db": "Cell Res",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41345544/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:32361787",
+      "title": "EGFR-mutant lung adenocarcinoma harboring co-mutational tumor suppressor genes predicts poor prognosis.",
+      "journal_or_db": "J Cancer Res Clin Oncol",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32361787/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:28687356",
+      "title": "Germline mutations in DNA repair genes predispose asbestos-exposed patients to malignant pleural mesothelioma.",
+      "journal_or_db": "Cancer Lett",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28687356/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:30056163",
+      "title": "Mismatch Repair Protein Defects and Microsatellite Instability in Malignant Pleural Mesothelioma.",
+      "journal_or_db": "J Thorac Oncol",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30056163/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31545419",
+      "title": "Role of evaluating tumor‑infiltrating lymphocytes, programmed death‑1 ligand 1 and mismatch repair proteins expression in malignant mesothelioma.",
+      "journal_or_db": "Int J Oncol",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31545419/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33125142",
+      "title": "miR‑7/SP1/TP53BP1 axis may play a pivotal role in NSCLC radiosensitivity.",
+      "journal_or_db": "Oncol Rep",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33125142/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:30705370",
+      "title": "Identification of recurrent fusion genes across multiple cancer types.",
+      "journal_or_db": "Sci Rep",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30705370/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:33299035",
+      "title": "Pan-cancer analysis of genomic properties and clinical outcome associated with tumor tertiary lymphoid structure.",
+      "journal_or_db": "Sci Rep",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33299035/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:16596241",
+      "title": "Comparative integromics on Eph family.",
+      "journal_or_db": "Int J Oncol",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16596241/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33246647",
+      "title": "PDL1 high expression without TP53, KEAP1 and EPHA5 mutations could better predict survival for patients with NSCLC receiving atezolizumab.",
+      "journal_or_db": "Lung Cancer",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33246647/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:40612688",
+      "title": "Genomic and Transcriptomic Profiles in Smokers and Never-Smokers Lung Squamous Cell Carcinoma Patients.",
+      "journal_or_db": "Lung Cancer (Auckl)",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40612688/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:37922313",
+      "title": "Functional screening of amplification outlier oncogenes in organoid models of early tumorigenesis.",
+      "journal_or_db": "Cell Rep",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37922313/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:40971820",
+      "title": "Predicting response and survival of lung adenocarcinoma under anti-programmed death-1 therapy using biological deep learning.",
+      "journal_or_db": "Brief Bioinform",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40971820/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:37081749",
+      "title": "TP53 mutations predict poor response to immunotherapy in patients with metastatic solid tumors.",
+      "journal_or_db": "Cancer Med",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37081749/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:43116283",
+      "title": "Longitudinal molecular profiling of acquired resistance during sequential ALK-TKI therapy in ALK-rearranged non-small cell lung cancer: a case report.",
+      "journal_or_db": "Front Genet",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116283/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34089740",
+      "title": "Pulmonary Manifestations of GATA2 Deficiency.",
+      "journal_or_db": "Chest",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34089740/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:38991192",
+      "title": "Germ line ERG haploinsufficiency defines a new syndrome with cytopenia and hematological malignancy predisposition.",
+      "journal_or_db": "Blood",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38991192/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:35941833",
+      "title": "Cancer cell-derived exosomal miR-425-3p induces white adipocyte atrophy.",
+      "journal_or_db": "Adipocyte",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35941833/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:34593624",
+      "title": "Targeting the coronavirus nucleocapsid protein through GSK-3 inhibition.",
+      "journal_or_db": "Proc Natl Acad Sci U S A",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34593624/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:35821283",
+      "title": "Circ-GSK3B up-regulates GSK3B to suppress the progression of lung adenocarcinoma.",
+      "journal_or_db": "Cancer Gene Ther",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35821283/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:30623445",
+      "title": "Pseudogene CHIAP2 inhibits proliferation and invasion of lung adenocarcinoma cells by means of the WNT pathway.",
+      "journal_or_db": "J Cell Physiol",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30623445/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": [
+        "LUAD"
+      ]
+    },
+    {
+      "citation_id": "PMID:34654328",
+      "title": "Head and Neck Malignant Paragangliomas: Experience from a Single Institution.",
+      "journal_or_db": "Ear Nose Throat J",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34654328/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:39933019",
+      "title": "Targeting c-MYC and gain-of-function p53 through inhibition or degradation of the kinase LZK suppresses the growth of HNSCC tumors.",
+      "journal_or_db": "Sci Signal",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39933019/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": [
+        "LUSC"
+      ]
+    }
+  ],
+  "stance_tally": {
+    "LUAD": 0,
+    "LUSC": 9,
+    "SCLC": 1,
+    "non_specific": 27
+  },
+  "event_stances": [
+    {
+      "event_id": "A01",
+      "gene": "ATRX",
+      "detail": "p.R418L",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A02",
+      "gene": "BCOR",
+      "detail": "p.Q430K",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A03",
+      "gene": "DIS3",
+      "detail": "p.A768P",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A04",
+      "gene": "EPHB1",
+      "detail": "p.S576C",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A05",
+      "gene": "ETV6",
+      "detail": "p.Y344C",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A06",
+      "gene": "FH",
+      "detail": "p.S351P",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A07",
+      "gene": "KEAP1",
+      "detail": "p.R320W",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "NON_SPECIFIC",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A08",
+      "gene": "MED12",
+      "detail": "p.E237*",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "NON_SPECIFIC",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A09",
+      "gene": "MGA",
+      "detail": "p.K1953*",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "NON_SPECIFIC"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A10",
+      "gene": "NTRK3",
+      "detail": "p.Q177L",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A11",
+      "gene": "PMS1",
+      "detail": "p.E911A",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A12",
+      "gene": "RB1",
+      "detail": "p.splice_site",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "NON_SPECIFIC",
+        "SCLC": "SUPPORT"
+      },
+      "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A13",
+      "gene": "SDHD",
+      "detail": "p.H116R",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A14",
+      "gene": "SETD2",
+      "detail": "p.R2122G",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A15",
+      "gene": "SOCS1",
+      "detail": "p.R181H",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A16",
+      "gene": "TP53BP1",
+      "detail": "p.R1243S",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A17",
+      "gene": "TP53",
+      "detail": "p.L35Ffs*8",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "NON_SPECIFIC",
+        "SCLC": "NON_SPECIFIC"
+      },
+      "evidence_domain": "DIAGNOSTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A18",
+      "gene": "ATR",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A19",
+      "gene": "BCL6",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A20",
+      "gene": "CCND1",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A21",
+      "gene": "DCUN1D1",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A22",
+      "gene": "EIF4A2",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A23",
+      "gene": "EPHB1",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A24",
+      "gene": "FGF19",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A25",
+      "gene": "FGF3",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A26",
+      "gene": "FGF4",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A27",
+      "gene": "FOXL2",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A28",
+      "gene": "GATA2",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    },
+    {
+      "event_id": "A29",
+      "gene": "GSK3B",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A30",
+      "gene": "INPPL1",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A31",
+      "gene": "MAP3K13",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A32",
+      "gene": "PIK3CA",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "SUPPORT",
+        "SCLC": "NON_SPECIFIC"
+      },
+      "evidence_domain": "DIAGNOSTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A33",
+      "gene": "PIK3CB",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A34",
+      "gene": "PRKCI",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "DIAGNOSTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A35",
+      "gene": "SOX2",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "SUPPORT",
+        "SCLC": "NON_SPECIFIC"
+      },
+      "evidence_domain": "DIAGNOSTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A36",
+      "gene": "TP63",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "NON_SPECIFIC",
+        "LUSC": "SUPPORT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "DIAGNOSTIC",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A37",
+      "gene": "WWTR1",
+      "detail": "Amplification",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "INSUFFICIENT",
+      "evidence_level": "INSUFFICIENT"
+    }
+  ],
+  "snapshots": [
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=ATRX;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=BCOR;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=DIS3;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=EPHB1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=ETV6;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=FH;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=KEAP1;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27158780"
+      ],
+      "titles": [
+        "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=MED12;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=MGA;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=NTRK3;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=PMS1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=RB1;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26168399"
+      ],
+      "titles": [
+        "Comprehensive genomic profiles of small cell lung cancer"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=SDHD;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=SETD2;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=SOCS1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=TP53BP1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=TP53;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27158780"
+      ],
+      "titles": [
+        "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=ATR;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=BCL6;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=CCND1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=DCUN1D1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=EIF4A2;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=FGF19;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=FGF3;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=FGF4;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=FOXL2;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=GATA2;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=GSK3B;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=INPPL1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=MAP3K13;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=PIK3CA;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22960745"
+      ],
+      "titles": [
+        "Comprehensive genomic characterization of squamous cell lung cancers"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=PIK3CB;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=PRKCI;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=SOX2;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22960745"
+      ],
+      "titles": [
+        "Comprehensive genomic characterization of squamous cell lung cancers"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=TP63;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22960745"
+      ],
+      "titles": [
+        "Comprehensive genomic characterization of squamous cell lung cancers"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=WWTR1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "ATRX p.R418L mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:23249563",
+        "PMID:26646632",
+        "PMID:31374064"
+      ],
+      "titles": [
+        "ATRX: the case of a peculiar chromatin remodeler",
+        "Emerging roles of ATRX in cancer",
+        "Expression and prognostic impact of alpha thalassemia/mental retardation X-linked and death domain-associated protein in human lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "BCOR p.Q430K mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31150281",
+        "PMID:32161069",
+        "PMID:30380541"
+      ],
+      "titles": [
+        "BCOR involvement in cancer",
+        "Gene of the month: BCOR",
+        "A Pan-Cancer Landscape Analysis Reveals a Subset of Endometrial Stromal and Pediatric Tumors Defined by Internal Tandem Duplications of BCOR"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "DIS3 p.A768P mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31342438"
+      ],
+      "titles": [
+        "The Implication of mRNA Degradation Disorders on Human DISease: Focus on DIS3 and DIS3-Like Enzymes"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "EPHB1 p.S576C mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:24123310",
+        "PMID:32368295",
+        "PMID:10037197"
+      ],
+      "titles": [
+        "Mutated ephrin receptor genes in non-small cell lung carcinoma and their occurrence with driver mutations-targeted resequencing study on formalin-fixed, paraffin-embedded tumor material of 81 patients",
+        "Ligand-independent EphB1 signaling mediates TGF-β-activated CDH2 and promotes lung cancer cell invasion and migration",
+        "Coexpression of transcripts encoding EPHB receptor protein tyrosine kinases and their ephrin-B ligands in human small cell lung carcinoma"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "ETV6 p.Y344C mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32659251",
+        "PMID:37251917",
+        "PMID:22578774"
+      ],
+      "titles": [
+        "ETV6 gene aberrations in non-haematological malignancies: A review highlighting ETV6 associated fusion genes in solid tumors",
+        "Intragenic β-synuclein rearrangements in malignancy",
+        "ETV6 fusion genes in hematological malignancies: a review"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "FH p.S351P mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:33848143",
+        "PMID:29339836",
+        "PMID:40840015"
+      ],
+      "titles": [
+        "Computational Saturation Screen Reveals the Landscape of Mutations in Human Fumarate Hydratase",
+        "The role of metabolic enzymes in mesenchymal tumors and tumor syndromes: genetics, pathology, and molecular mechanisms",
+        "A novel fumarate hydratase frameshift mutation in lung adenocarcinoma: A case report"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "KEAP1 p.R320W mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32576270",
+        "PMID:30009666",
+        "PMID:22348534"
+      ],
+      "titles": [
+        "Loss-of-function mutations in KEAP1 drive lung cancer progression via KEAP1/NRF2 pathway activation",
+        "\"Keaping\" a lid on lung cancer: the Keap1-Nrf2 pathway",
+        "Somatic mutations of the KEAP1 gene in common solid cancers"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MED12 p.E237* truncating loss of function lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31869450",
+        "PMID:27050271",
+        "PMID:23836153"
+      ],
+      "titles": [
+        "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics",
+        "Comprehensive analysis of the transcriptional profile of the Mediator complex across human cancer types",
+        "MED12 mutations in human diseases"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MGA p.K1953* truncating loss of function lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 2,
+      "citation_ids": [
+        "PMID:34236315",
+        "PMID:24362264"
+      ],
+      "titles": [
+        "Loss of MGA repression mediated by an atypical polycomb complex promotes tumor progression and invasiveness",
+        "MAX inactivation in small cell lung cancer disrupts MYC-SWI/SNF programs and is synthetic lethal with BRG1"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "NTRK3 p.Q177L mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:18293376",
+        "PMID:28174090",
+        "PMID:31738428"
+      ],
+      "titles": [
+        "Frequent mutations in the neurotrophic tyrosine receptor kinase gene family in large cell neuroendocrine carcinoma of the lung",
+        "Targeting TRK family proteins in cancer",
+        "Identifying patients with NTRK fusion cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "PMS1 p.E911A mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 2,
+      "citation_ids": [
+        "PMID:21739480",
+        "PMID:33303966"
+      ],
+      "titles": [
+        "Potentially functional polymorphisms in DNA repair genes and non-small-cell lung cancer survival: a pathway-based analysis",
+        "Identification of MLH2/hPMS1 dominant mutations that prevent DNA mismatch repair function"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "RB1 p.splice_site truncating loss of function lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31959344",
+        "PMID:43013682",
+        "PMID:34359636"
+      ],
+      "titles": [
+        "Genome-wide profiling of non-smoking-related lung cancer cells reveals common RB1 rearrangements associated with histopathologic transformation in EGFR-mutant tumors",
+        "Osimertinib, platinum, and etoposide for patients with metastatic EGFR/ TP53/ RB1-mutant lung cancers at risk for histological transformation",
+        "Targeting RB1 Loss in Cancers"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "SDHD p.H116R mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:21771581",
+        "PMID:30289269",
+        "PMID:33153035"
+      ],
+      "titles": [
+        "SDH mutations in cancer",
+        "Succinate Dehydrogenase Complex: An Updated Review",
+        "Succinate Dehydrogenase and Ribonucleic Acid Networks in Cancer and Other Diseases"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "SETD2 p.R2122G mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32231741",
+        "PMID:28202515",
+        "PMID:31599770"
+      ],
+      "titles": [
+        "Histone methyltransferase SETD2: a potential tumor suppressor in solid cancers",
+        "Systematic In Vivo Inactivation of Chromatin-Regulating Enzymes Identifies Setd2 as a Potent Tumor Suppressor in Lung Adenocarcinoma",
+        "Novel molecular targets for the treatment of lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "SOCS1 p.R181H mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:27158780",
+        "PMID:24069550",
+        "PMID:30761449"
+      ],
+      "titles": [
+        "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas",
+        "SOCS, inflammation, and cancer",
+        "SOCS1 and its Potential Clinical Role in Tumor"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "TP53BP1 p.R1243S mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 2,
+      "citation_ids": [
+        "PMID:43013682",
+        "PMID:42291336"
+      ],
+      "titles": [
+        "Osimertinib, platinum, and etoposide for patients with metastatic EGFR/ TP53/ RB1-mutant lung cancers at risk for histological transformation",
+        "Pathological and molecular characterization of a four-component combined small cell lung carcinoma: a case report"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "TP53 p.L35Ffs*8 truncating loss of function lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:9379505",
+        "PMID:2554494",
+        "PMID:1324794"
+      ],
+      "titles": [
+        "Association between p53 mutation and clinicopathological features of non-small cell lung cancer",
+        "p53: a frequent target for genetic abnormalities in lung cancer",
+        "Aberrations of the p53 tumor suppressor gene in human non-small cell carcinomas of the lung"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "ATR amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34413128",
+        "PMID:33369669",
+        "PMID:26438152"
+      ],
+      "titles": [
+        "ATR Inhibitor M6620 (VX-970) Enhances the Effect of Radiation in Non-Small Cell Lung Cancer Brain Metastasis Patient-Derived Xenografts",
+        "Differences in Genomic Alterations Between Brain Metastases and Primary Tumors",
+        "Functional analyses of ATM, ATR and Fanconi anemia proteins in lung carcinoma : ATM, ATR and FA in lung carcinoma"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "BCL6 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:22491060",
+        "PMID:27881582",
+        "PMID:32234966"
+      ],
+      "titles": [
+        "Genetic and epigenetic analysis of non-small cell lung cancer with NotI-microarrays",
+        "The Expanding Role of the BCL6 Oncoprotein as a Cancer Therapeutic Target",
+        "Immediate Adaptation Analysis Implicates BCL6 as an EGFR-TKI Combination Therapy Target in NSCLC"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "CCND1 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:26055143",
+        "PMID:8562333",
+        "PMID:31302234"
+      ],
+      "titles": [
+        "Association of CCND1 overexpression with KRAS and PTEN alterations in specific subtypes of non-small cell lung carcinoma and its influence on patients' outcome",
+        "Prognostic significance of CCND1 (cyclin D1) overexpression in primary resected non-small-cell lung cancer",
+        "SWOG S1400C (NCT02154490)-A Phase II Study of Palbociclib for Previously Treated Cell Cycle Gene Alteration-Positive Patients with Stage IV Squamous Cell Lung Cancer (Lung-MAP Substudy)"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "DCUN1D1 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38885797"
+      ],
+      "titles": [
+        "DCUN1D1 and neddylation: Potential targets for cancer therapy"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "EIF4A2 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34869305",
+        "PMID:23867391",
+        "PMID:11596034"
+      ],
+      "titles": [
+        "Expression and Functional Roles of Eukaryotic Initiation Factor 4A Family Proteins in Human Cancers",
+        "Downregulation of EIF4A2 in non-small-cell lung cancer associates with poor prognosis",
+        "Expression of eukaryotic translation initiation factors 4E and 2alpha is increased frequently in bronchioloalveolar but not in squamous cell carcinomas of the lung"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "FGF19 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32111983",
+        "PMID:35463335",
+        "PMID:26943773"
+      ],
+      "titles": [
+        "Enhanced autocrine FGF19/FGFR4 signaling drives the progression of lung squamous cell carcinoma, which responds to mTOR inhibitor AZD2104",
+        "FGF19 Is Coamplified With CCND1 to Promote Proliferation in Lung Squamous Cell Carcinoma and Their Combined Inhibition Shows Improved Efficacy",
+        "Identification of FGF19 as a prognostic marker and potential driver gene of lung squamous cell carcinomas in Chinese smoking patients"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "FGF3 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:16329133",
+        "PMID:23400671",
+        "PMID:26845137"
+      ],
+      "titles": [
+        "Co-overexpression of fibroblast growth factor 3 and epidermal growth factor receptor is correlated with the development of nonsmall cell lung carcinoma",
+        "Determining the profiles and parameters for gene amplification testing of growth factor receptors in lung cancer",
+        "Fibroblast Growth Factor Receptor (FGFR): A New Target for Non-small Cell Lung Cancer Therapy"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "FGF4 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:1377935",
+        "PMID:26845137",
+        "PMID:33241025"
+      ],
+      "titles": [
+        "Linkage map of a region of human chromosome band 11q13 amplified in breast and squamous cell tumors",
+        "Fibroblast Growth Factor Receptor (FGFR): A New Target for Non-small Cell Lung Cancer Therapy",
+        "Unique genomic features and prognostic value of COSMIC mutational signature 4 in lung adenocarcinoma and lung squamous cell carcinoma"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "FOXL2 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:36846934",
+        "PMID:15492844",
+        "PMID:23599765"
+      ],
+      "titles": [
+        "Forkhead box L2 is a target of miR-133b and plays an important role in the pathogenesis of non-small cell lung cancer",
+        "Human FOX gene family (Review)",
+        "Abnormal methylation of seven genes and their associations with clinical characteristics in early stage non-small cell lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "GATA2 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34093794",
+        "PMID:24503571",
+        "PMID:37907644"
+      ],
+      "titles": [
+        "Comprehensive Analysis of Expression and Prognostic Value of GATAs in Lung Cancer",
+        "Abnormal gene expression and gene fusion in lung adenocarcinoma with high-throughput RNA sequencing",
+        "Tumor-associated neutrophils upregulate PANoptosis to foster an immunosuppressive microenvironment of non-small cell lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "GSK3B amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:33767989",
+        "PMID:17972518",
+        "PMID:24618715"
+      ],
+      "titles": [
+        "Glycogen Synthase Kinase-3 Beta Expression Correlates With Worse Overall Survival in Non-Small Cell Lung Cancer-A Clinicopathological Series",
+        "Phosphorylated GSK3beta-ser9 and EGFR are good prognostic factors for lung carcinomas",
+        "GSK3β overexpression indicates poor prognosis and its inhibition reduces cell proliferation and survival of non-small cell lung cancer cells"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "INPPL1 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 2,
+      "citation_ids": [
+        "PMID:36820830",
+        "PMID:10610720"
+      ],
+      "titles": [
+        "Genome-wide CRISPR/Cas9 screens reveal shared and cell-specific mechanisms of resistance to SHP2 inhibition",
+        "The mouse SHIP2 (Inppl1) gene: complementary DNA, genomic structure, promoter analysis, and gene expression in the embryo and adult mouse"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MAP3K13 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:33799513",
+        "PMID:35469134",
+        "PMID:41857410"
+      ],
+      "titles": [
+        "New Therapeutic Opportunities for the Treatment of Squamous Cell Carcinomas: A Focus on Novel Driver Kinases",
+        "Genetic Alteration and Their Significance on Clinical Events in Small Cell Lung Cancer",
+        "S1P-S1PR1 signaling impairs CD8+ T cell metabolism and effector function in tumors"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "PIK3CA amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:18757405",
+        "PMID:15317667",
+        "PMID:26536195"
+      ],
+      "titles": [
+        "PIK3CA mutations and copy number gains in human lung cancers",
+        "Early involvement of the phosphatidylinositol 3-kinase/Akt pathway in lung cancer progression",
+        "Clinicopathological and Survival Analysis of Japanese Patients with Resected Non-Small-Cell Lung Cancer Harboring NKX2-1, SETDB1, MET, HER2, SOX2, FGFR1, or PIK3CA Gene Amplification"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "PIK3CB amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:15317667",
+        "PMID:35780638",
+        "PMID:41567019"
+      ],
+      "titles": [
+        "Early involvement of the phosphatidylinositol 3-kinase/Akt pathway in lung cancer progression",
+        "The expression and prognostic significance of PIK3CB in lung adenocarcinoma",
+        "HERC1 attenuates gemcitabine resistance of lung cancer cells by inhibiting autophagy through KAT2A ubiquitination"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "PRKCI amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32992230",
+        "PMID:26484266",
+        "PMID:26754874"
+      ],
+      "titles": [
+        "Recurrent copy number gains drive PKCι expression and PKCι-dependent oncogenic signaling in human cancers",
+        "Global gene expression profiling reveals a suppressed immune response pathway associated with 3q amplification in squamous carcinoma of the lung",
+        "The chromosome 3q26 OncCassette: A multigenic driver of human cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "SOX2 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:21334718",
+        "PMID:26536195",
+        "PMID:21460799"
+      ],
+      "titles": [
+        "SOX2 amplification is a common event in squamous cell carcinomas of different organ sites",
+        "Clinicopathological and Survival Analysis of Japanese Patients with Resected Non-Small-Cell Lung Cancer Harboring NKX2-1, SETDB1, MET, HER2, SOX2, FGFR1, or PIK3CA Gene Amplification",
+        "SOX2 gene amplification and protein overexpression are associated with better outcome in squamous cell lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "TP63 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:15363316",
+        "PMID:26003479",
+        "PMID:24299561"
+      ],
+      "titles": [
+        "[Evaluation of p63 expression in lung cancer by use of complementary DNA and tissue microarray]",
+        "Genomic Copy Number Signatures Uncovered a Genetically Distinct Group from Adenocarcinoma and Squamous Cell Carcinoma in Non-Small Cell Lung Cancer",
+        "Integrated molecular portrait of non-small cell lung cancers"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "WWTR1 amplification lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34859143",
+        "PMID:23959471",
+        "PMID:27628948"
+      ],
+      "titles": [
+        "Simplifying cancer: binary pan-cancer superclasses stratified by opposite YAP/TEAD effects",
+        "TR1 promotes cell proliferation and inhibits apoptosis through cyclin A and CTGF regulation in non-small cell lung cancer",
+        "The Emerging Role of the Hippo Pathway in Lung Cancers: Clinical Implications"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=MED12,MGA;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MED12 MGA co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31869450",
+        "PMID:31072327",
+        "PMID:26813965"
+      ],
+      "titles": [
+        "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics",
+        "MED12 exerts an emerging role in actin-mediated cytokinesis via LIMK2/cofilin pathway in NSCLC",
+        "A Computational Protein Phenotype Prediction Approach to Analyze the Deleterious Mutations of Human MED12 Gene"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=MED12,RB1;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26168399"
+      ],
+      "titles": [
+        "Comprehensive genomic profiles of small cell lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MED12 RB1 co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31869450",
+        "PMID:31072327",
+        "PMID:33198513"
+      ],
+      "titles": [
+        "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics",
+        "MED12 exerts an emerging role in actin-mediated cytokinesis via LIMK2/cofilin pathway in NSCLC",
+        "Association of clinico-genomic characteristics with tumor mutational burden in small cell lung cancer patients"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=MED12,TP53;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27158780"
+      ],
+      "titles": [
+        "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MED12 TP53 co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:26350096",
+        "PMID:31869450",
+        "PMID:39073402"
+      ],
+      "titles": [
+        "RAS signaling and anti-RAS therapy: lessons learned from genetically engineered mouse models, human cancer cells, and patient-related studies",
+        "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics",
+        "Multiomics analysis of homologous recombination deficiency across cancer types"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=MGA,RB1;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26168399"
+      ],
+      "titles": [
+        "Comprehensive genomic profiles of small cell lung cancer"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "MGA RB1 co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31917104",
+        "PMID:33927616",
+        "PMID:31959344"
+      ],
+      "titles": [
+        "Rapid progressive lung cancers harbouring multiple clonal driver mutations with big bang evolution model",
+        "MGA Mutation as a Novel Biomarker for Immune Checkpoint Therapies in Non-Squamous Non-Small Cell Lung Cancer",
+        "Genome-wide profiling of non-smoking-related lung cancer cells reveals common RB1 rearrangements associated with histopathologic transformation in EGFR-mutant tumors"
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "NOT_FOUND",
+      "query_text": "gene-search-v1 MED12 MGA",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 MED12 RB1",
+      "item_count": 2,
+      "citation_ids": [
+        "PMID:41430146",
+        "PMID:36739576"
+      ],
+      "titles": [
+        "Clinical characteristics and treatment of EGFR exon 19 L747 mutation in advanced NSCLC: a retrospective study.",
+        "Frequently mutated genes in predicting the relapse of stage I lung adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 MED12 TP53",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:41430146",
+        "PMID:36739576",
+        "PMID:39637336"
+      ],
+      "titles": [
+        "Clinical characteristics and treatment of EGFR exon 19 L747 mutation in advanced NSCLC: a retrospective study.",
+        "Frequently mutated genes in predicting the relapse of stage I lung adenocarcinoma.",
+        "Genomic Landscape of Malignant Phyllodes Tumors Identifies Subsets for Targeted Therapy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 MGA RB1",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:31917104",
+        "PMID:41345544",
+        "PMID:32361787"
+      ],
+      "titles": [
+        "Rapid progressive lung cancers harbouring multiple clonal driver mutations with big bang evolution model.",
+        "Genomic and transcriptomic dynamics in the stepwise progression of lung adenocarcinoma.",
+        "EGFR-mutant lung adenocarcinoma harboring co-mutational tumor suppressor genes predicts poor prognosis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 PMS1",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:28687356",
+        "PMID:30056163",
+        "PMID:31545419"
+      ],
+      "titles": [
+        "Germline mutations in DNA repair genes predispose asbestos-exposed patients to malignant pleural mesothelioma.",
+        "Mismatch Repair Protein Defects and Microsatellite Instability in Malignant Pleural Mesothelioma.",
+        "Role of evaluating tumor‑infiltrating lymphocytes, programmed death‑1 ligand 1 and mismatch repair proteins expression in malignant mesothelioma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 TP53BP1",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:33125142",
+        "PMID:30705370",
+        "PMID:33299035"
+      ],
+      "titles": [
+        "miR‑7/SP1/TP53BP1 axis may play a pivotal role in NSCLC radiosensitivity.",
+        "Identification of recurrent fusion genes across multiple cancer types.",
+        "Pan-cancer analysis of genomic properties and clinical outcome associated with tumor tertiary lymphoid structure."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 EPHB1",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:16596241",
+        "PMID:22491060",
+        "PMID:33246647"
+      ],
+      "titles": [
+        "Comparative integromics on Eph family.",
+        "Genetic and epigenetic analysis of non-small cell lung cancer with NotI-microarrays.",
+        "PDL1 high expression without TP53, KEAP1 and EPHA5 mutations could better predict survival for patients with NSCLC receiving atezolizumab."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 FGF3",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:40612688",
+        "PMID:37922313",
+        "PMID:40971820"
+      ],
+      "titles": [
+        "Genomic and Transcriptomic Profiles in Smokers and Never-Smokers Lung Squamous Cell Carcinoma Patients.",
+        "Functional screening of amplification outlier oncogenes in organoid models of early tumorigenesis.",
+        "Predicting response and survival of lung adenocarcinoma under anti-programmed death-1 therapy using biological deep learning."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 FGF4",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:37081749",
+        "PMID:40612688",
+        "PMID:43116283"
+      ],
+      "titles": [
+        "TP53 mutations predict poor response to immunotherapy in patients with metastatic solid tumors.",
+        "Genomic and Transcriptomic Profiles in Smokers and Never-Smokers Lung Squamous Cell Carcinoma Patients.",
+        "Longitudinal molecular profiling of acquired resistance during sequential ALK-TKI therapy in ALK-rearranged non-small cell lung cancer: a case report."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 GATA2",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34089740",
+        "PMID:38991192",
+        "PMID:35941833"
+      ],
+      "titles": [
+        "Pulmonary Manifestations of GATA2 Deficiency.",
+        "Germ line ERG haploinsufficiency defines a new syndrome with cytopenia and hematological malignancy predisposition.",
+        "Cancer cell-derived exosomal miR-425-3p induces white adipocyte atrophy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 GSK3B",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34593624",
+        "PMID:35821283",
+        "PMID:30623445"
+      ],
+      "titles": [
+        "Targeting the coronavirus nucleocapsid protein through GSK-3 inhibition.",
+        "Circ-GSK3B up-regulates GSK3B to suppress the progression of lung adenocarcinoma.",
+        "Pseudogene CHIAP2 inhibits proliferation and invasion of lung adenocarcinoma cells by means of the WNT pathway."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 MAP3K13",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34654328",
+        "PMID:39933019",
+        "PMID:35469134"
+      ],
+      "titles": [
+        "Head and Neck Malignant Paragangliomas: Experience from a Single Institution.",
+        "Targeting c-MYC and gain-of-function p53 through inhibition or degradation of the kinase LZK suppresses the growth of HNSCC tumors.",
+        "Genetic Alteration and Their Significance on Clinical Events in Small Cell Lung Cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 27158780",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27158780"
+      ],
+      "titles": [
+        "Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26168399",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26168399"
+      ],
+      "titles": [
+        "Comprehensive genomic profiles of small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 22960745",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22960745"
+      ],
+      "titles": [
+        "Comprehensive genomic characterization of squamous cell lung cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23249563",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23249563"
+      ],
+      "titles": [
+        "ATRX: the case of a peculiar chromatin remodeler."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26646632",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26646632"
+      ],
+      "titles": [
+        "Emerging roles of ATRX in cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31374064",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31374064"
+      ],
+      "titles": [
+        "Expression and prognostic impact of alpha thalassemia/mental retardation X-linked and death domain-associated protein in human lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31150281",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31150281"
+      ],
+      "titles": [
+        "BCOR involvement in cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32161069",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32161069"
+      ],
+      "titles": [
+        "Gene of the month: BCOR."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30380541",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30380541"
+      ],
+      "titles": [
+        "A Pan-Cancer Landscape Analysis Reveals a Subset of Endometrial Stromal and Pediatric Tumors Defined by Internal Tandem Duplications of BCOR."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31342438",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31342438"
+      ],
+      "titles": [
+        "The Implication of mRNA Degradation Disorders on Human DISease: Focus on DIS3 and DIS3-Like Enzymes."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24123310",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24123310"
+      ],
+      "titles": [
+        "Mutated ephrin receptor genes in non-small cell lung carcinoma and their occurrence with driver mutations-targeted resequencing study on formalin-fixed, paraffin-embedded tumor material of 81 patients."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32368295",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32368295"
+      ],
+      "titles": [
+        "Ligand-independent EphB1 signaling mediates TGF-β-activated CDH2 and promotes lung cancer cell invasion and migration."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 10037197",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:10037197"
+      ],
+      "titles": [
+        "Coexpression of transcripts encoding EPHB receptor protein tyrosine kinases and their ephrin-B ligands in human small cell lung carcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32659251",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32659251"
+      ],
+      "titles": [
+        "ETV6 gene aberrations in non-haematological malignancies: A review highlighting ETV6 associated fusion genes in solid tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 37251917",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:37251917"
+      ],
+      "titles": [
+        "Intragenic β-synuclein rearrangements in malignancy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 22578774",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22578774"
+      ],
+      "titles": [
+        "ETV6 fusion genes in hematological malignancies: a review."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33848143",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33848143"
+      ],
+      "titles": [
+        "Computational Saturation Screen Reveals the Landscape of Mutations in Human Fumarate Hydratase."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 29339836",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:29339836"
+      ],
+      "titles": [
+        "The role of metabolic enzymes in mesenchymal tumors and tumor syndromes: genetics, pathology, and molecular mechanisms."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 40840015",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:40840015"
+      ],
+      "titles": [
+        "A novel fumarate hydratase frameshift mutation in lung adenocarcinoma: A case report."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32576270",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32576270"
+      ],
+      "titles": [
+        "Loss-of-function mutations in KEAP1 drive lung cancer progression via KEAP1/NRF2 pathway activation."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30009666",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30009666"
+      ],
+      "titles": [
+        "\"Keaping\" a lid on lung cancer: the Keap1-Nrf2 pathway."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 22348534",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22348534"
+      ],
+      "titles": [
+        "Somatic mutations of the KEAP1 gene in common solid cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31869450",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31869450"
+      ],
+      "titles": [
+        "The emerging role of mediator complex subunit 12 in tumorigenesis and response to chemotherapeutics."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 27050271",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27050271"
+      ],
+      "titles": [
+        "Comprehensive analysis of the transcriptional profile of the Mediator complex across human cancer types."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23836153",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23836153"
+      ],
+      "titles": [
+        "MED12 mutations in human diseases."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34236315",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34236315"
+      ],
+      "titles": [
+        "Loss of MGA repression mediated by an atypical polycomb complex promotes tumor progression and invasiveness."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24362264",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24362264"
+      ],
+      "titles": [
+        "MAX inactivation in small cell lung cancer disrupts MYC-SWI/SNF programs and is synthetic lethal with BRG1."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 18293376",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:18293376"
+      ],
+      "titles": [
+        "Frequent mutations in the neurotrophic tyrosine receptor kinase gene family in large cell neuroendocrine carcinoma of the lung."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 28174090",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:28174090"
+      ],
+      "titles": [
+        "Targeting TRK family proteins in cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31738428",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31738428"
+      ],
+      "titles": [
+        "Identifying patients with NTRK fusion cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 21739480",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:21739480"
+      ],
+      "titles": [
+        "Potentially functional polymorphisms in DNA repair genes and non-small-cell lung cancer survival: a pathway-based analysis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33303966",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33303966"
+      ],
+      "titles": [
+        "Identification of MLH2/hPMS1 dominant mutations that prevent DNA mismatch repair function."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31959344",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31959344"
+      ],
+      "titles": [
+        "Genome-wide profiling of non-smoking-related lung cancer cells reveals common RB1 rearrangements associated with histopathologic transformation in EGFR-mutant tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 43013682",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:43013682"
+      ],
+      "titles": [
+        "Osimertinib, platinum, and etoposide for patients with metastatic EGFR/TP53/RB1-mutant lung cancers at risk for histological transformation."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34359636",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34359636"
+      ],
+      "titles": [
+        "Targeting RB1 Loss in Cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 21771581",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:21771581"
+      ],
+      "titles": [
+        "SDH mutations in cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30289269",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30289269"
+      ],
+      "titles": [
+        "Succinate Dehydrogenase Complex: An Updated Review."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33153035",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33153035"
+      ],
+      "titles": [
+        "Succinate Dehydrogenase and Ribonucleic Acid Networks in Cancer and Other Diseases."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32231741",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32231741"
+      ],
+      "titles": [
+        "Histone methyltransferase SETD2: a potential tumor suppressor in solid cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 28202515",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:28202515"
+      ],
+      "titles": [
+        "Systematic In Vivo Inactivation of Chromatin-Regulating Enzymes Identifies Setd2 as a Potent Tumor Suppressor in Lung Adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31599770",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31599770"
+      ],
+      "titles": [
+        "Novel molecular targets for the treatment of lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24069550",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24069550"
+      ],
+      "titles": [
+        "SOCS, inflammation, and cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30761449",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30761449"
+      ],
+      "titles": [
+        "SOCS1 and its Potential Clinical Role in Tumor."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 42291336",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:42291336"
+      ],
+      "titles": [
+        "Pathological and molecular characterization of a four-component combined small cell lung carcinoma: a case report."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 9379505",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:9379505"
+      ],
+      "titles": [
+        "Association between p53 mutation and clinicopathological features of non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 2554494",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:2554494"
+      ],
+      "titles": [
+        "p53: a frequent target for genetic abnormalities in lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 1324794",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:1324794"
+      ],
+      "titles": [
+        "Aberrations of the p53 tumor suppressor gene in human non-small cell carcinomas of the lung."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34413128",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34413128"
+      ],
+      "titles": [
+        "ATR Inhibitor M6620 (VX-970) Enhances the Effect of Radiation in Non-Small Cell Lung Cancer Brain Metastasis Patient-Derived Xenografts."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33369669",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33369669"
+      ],
+      "titles": [
+        "Differences in Genomic Alterations Between Brain Metastases and Primary Tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26438152",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26438152"
+      ],
+      "titles": [
+        "Functional analyses of ATM, ATR and Fanconi anemia proteins in lung carcinoma : ATM, ATR and FA in lung carcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 22491060",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:22491060"
+      ],
+      "titles": [
+        "Genetic and epigenetic analysis of non-small cell lung cancer with NotI-microarrays."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 27881582",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27881582"
+      ],
+      "titles": [
+        "The Expanding Role of the BCL6 Oncoprotein as a Cancer Therapeutic Target."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32234966",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32234966"
+      ],
+      "titles": [
+        "Immediate Adaptation Analysis Implicates BCL6 as an EGFR-TKI Combination Therapy Target in NSCLC."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26055143",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26055143"
+      ],
+      "titles": [
+        "Association of CCND1 overexpression with KRAS and PTEN alterations in specific subtypes of non-small cell lung carcinoma and its influence on patients' outcome."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 8562333",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:8562333"
+      ],
+      "titles": [
+        "Prognostic significance of CCND1 (cyclin D1) overexpression in primary resected non-small-cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31302234",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31302234"
+      ],
+      "titles": [
+        "SWOG S1400C (NCT02154490)-A Phase II Study of Palbociclib for Previously Treated Cell Cycle Gene Alteration-Positive Patients with Stage IV Squamous Cell Lung Cancer (Lung-MAP Substudy)."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 38885797",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38885797"
+      ],
+      "titles": [
+        "DCUN1D1 and neddylation: Potential targets for cancer therapy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34869305",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34869305"
+      ],
+      "titles": [
+        "Expression and Functional Roles of Eukaryotic Initiation Factor 4A Family Proteins in Human Cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23867391",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23867391"
+      ],
+      "titles": [
+        "Downregulation of EIF4A2 in non-small-cell lung cancer associates with poor prognosis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 11596034",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:11596034"
+      ],
+      "titles": [
+        "Expression of eukaryotic translation initiation factors 4E and 2alpha is increased frequently in bronchioloalveolar but not in squamous cell carcinomas of the lung."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32111983",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32111983"
+      ],
+      "titles": [
+        "Enhanced autocrine FGF19/FGFR4 signaling drives the progression of lung squamous cell carcinoma, which responds to mTOR inhibitor AZD2104."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 35463335",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:35463335"
+      ],
+      "titles": [
+        "FGF19 Is Coamplified With CCND1 to Promote Proliferation in Lung Squamous Cell Carcinoma and Their Combined Inhibition Shows Improved Efficacy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26943773",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26943773"
+      ],
+      "titles": [
+        "Identification of FGF19 as a prognostic marker and potential driver gene of lung squamous cell carcinomas in Chinese smoking patients."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 16329133",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:16329133"
+      ],
+      "titles": [
+        "Co-overexpression of fibroblast growth factor 3 and epidermal growth factor receptor is correlated with the development of nonsmall cell lung carcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23400671",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23400671"
+      ],
+      "titles": [
+        "Determining the profiles and parameters for gene amplification testing of growth factor receptors in lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26845137",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26845137"
+      ],
+      "titles": [
+        "Fibroblast Growth Factor Receptor (FGFR): A New Target for Non-small Cell Lung Cancer Therapy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 15492844",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:15492844"
+      ],
+      "titles": [
+        "Human FOX gene family (Review)."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23599765",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23599765"
+      ],
+      "titles": [
+        "Abnormal methylation of seven genes and their associations with clinical characteristics in early stage non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 35469134",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:35469134"
+      ],
+      "titles": [
+        "Genetic Alteration and Their Significance on Clinical Events in Small Cell Lung Cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 35780638",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:35780638"
+      ],
+      "titles": [
+        "The expression and prognostic significance of PIK3CB in lung adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32992230",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32992230"
+      ],
+      "titles": [
+        "Recurrent copy number gains drive PKCι expression and PKCι-dependent oncogenic signaling in human cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31072327",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31072327"
+      ],
+      "titles": [
+        "MED12 exerts an emerging role in actin-mediated cytokinesis via LIMK2/cofilin pathway in NSCLC."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26813965",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26813965"
+      ],
+      "titles": [
+        "A Computational Protein Phenotype Prediction Approach to Analyze the Deleterious Mutations of Human MED12 Gene."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33198513",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33198513"
+      ],
+      "titles": [
+        "Association of clinico-genomic characteristics with tumor mutational burden in small cell lung cancer patients."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26350096",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26350096"
+      ],
+      "titles": [
+        "RAS signaling and anti-RAS therapy: lessons learned from genetically engineered mouse models, human cancer cells, and patient-related studies."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 39073402",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:39073402"
+      ],
+      "titles": [
+        "Multiomics analysis of homologous recombination deficiency across cancer types."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31917104",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31917104"
+      ],
+      "titles": [
+        "Rapid progressive lung cancers harbouring multiple clonal driver mutations with big bang evolution model."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33927616",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33927616"
+      ],
+      "titles": [
+        "MGA Mutation as a Novel Biomarker for Immune Checkpoint Therapies in Non-Squamous Non-Small Cell Lung Cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 41430146",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:41430146"
+      ],
+      "titles": [
+        "Clinical characteristics and treatment of EGFR exon 19 L747 mutation in advanced NSCLC: a retrospective study."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 36739576",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:36739576"
+      ],
+      "titles": [
+        "Frequently mutated genes in predicting the relapse of stage I lung adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 39637336",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:39637336"
+      ],
+      "titles": [
+        "Genomic Landscape of Malignant Phyllodes Tumors Identifies Subsets for Targeted Therapy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 41345544",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:41345544"
+      ],
+      "titles": [
+        "Genomic and transcriptomic dynamics in the stepwise progression of lung adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32361787",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32361787"
+      ],
+      "titles": [
+        "EGFR-mutant lung adenocarcinoma harboring co-mutational tumor suppressor genes predicts poor prognosis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 28687356",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:28687356"
+      ],
+      "titles": [
+        "Germline mutations in DNA repair genes predispose asbestos-exposed patients to malignant pleural mesothelioma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30056163",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30056163"
+      ],
+      "titles": [
+        "Mismatch Repair Protein Defects and Microsatellite Instability in Malignant Pleural Mesothelioma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31545419",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31545419"
+      ],
+      "titles": [
+        "Role of evaluating tumor‑infiltrating lymphocytes, programmed death‑1 ligand 1 and mismatch repair proteins expression in malignant mesothelioma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33125142",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33125142"
+      ],
+      "titles": [
+        "miR‑7/SP1/TP53BP1 axis may play a pivotal role in NSCLC radiosensitivity."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30705370",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30705370"
+      ],
+      "titles": [
+        "Identification of recurrent fusion genes across multiple cancer types."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33299035",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33299035"
+      ],
+      "titles": [
+        "Pan-cancer analysis of genomic properties and clinical outcome associated with tumor tertiary lymphoid structure."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 16596241",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:16596241"
+      ],
+      "titles": [
+        "Comparative integromics on Eph family."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33246647",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33246647"
+      ],
+      "titles": [
+        "PDL1 high expression without TP53, KEAP1 and EPHA5 mutations could better predict survival for patients with NSCLC receiving atezolizumab."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 40612688",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:40612688"
+      ],
+      "titles": [
+        "Genomic and Transcriptomic Profiles in Smokers and Never-Smokers Lung Squamous Cell Carcinoma Patients."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 37922313",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:37922313"
+      ],
+      "titles": [
+        "Functional screening of amplification outlier oncogenes in organoid models of early tumorigenesis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 40971820",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:40971820"
+      ],
+      "titles": [
+        "Predicting response and survival of lung adenocarcinoma under anti-programmed death-1 therapy using biological deep learning."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 37081749",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:37081749"
+      ],
+      "titles": [
+        "TP53 mutations predict poor response to immunotherapy in patients with metastatic solid tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 43116283",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:43116283"
+      ],
+      "titles": [
+        "Longitudinal molecular profiling of acquired resistance during sequential ALK-TKI therapy in ALK-rearranged non-small cell lung cancer: a case report."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34089740",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34089740"
+      ],
+      "titles": [
+        "Pulmonary Manifestations of GATA2 Deficiency."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 38991192",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38991192"
+      ],
+      "titles": [
+        "Germ line ERG haploinsufficiency defines a new syndrome with cytopenia and hematological malignancy predisposition."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 35941833",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:35941833"
+      ],
+      "titles": [
+        "Cancer cell-derived exosomal miR-425-3p induces white adipocyte atrophy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34593624",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34593624"
+      ],
+      "titles": [
+        "Targeting the coronavirus nucleocapsid protein through GSK-3 inhibition."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 35821283",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:35821283"
+      ],
+      "titles": [
+        "Circ-GSK3B up-regulates GSK3B to suppress the progression of lung adenocarcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30623445",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30623445"
+      ],
+      "titles": [
+        "Pseudogene CHIAP2 inhibits proliferation and invasion of lung adenocarcinoma cells by means of the WNT pathway."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34654328",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34654328"
+      ],
+      "titles": [
+        "Head and Neck Malignant Paragangliomas: Experience from a Single Institution."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 39933019",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:39933019"
+      ],
+      "titles": [
+        "Targeting c-MYC and gain-of-function p53 through inhibition or degradation of the kinase LZK suppresses the growth of HNSCC tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 1377935",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:1377935"
+      ],
+      "titles": [
+        "Linkage map of a region of human chromosome band 11q13 amplified in breast and squamous cell tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33241025",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33241025"
+      ],
+      "titles": [
+        "Unique genomic features and prognostic value of COSMIC mutational signature 4 in lung adenocarcinoma and lung squamous cell carcinoma."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 36846934",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:36846934"
+      ],
+      "titles": [
+        "Forkhead box L2 is a target of miR-133b and plays an important role in the pathogenesis of non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34093794",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34093794"
+      ],
+      "titles": [
+        "Comprehensive Analysis of Expression and Prognostic Value of GATAs in Lung Cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24503571",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24503571"
+      ],
+      "titles": [
+        "Abnormal gene expression and gene fusion in lung adenocarcinoma with high-throughput RNA sequencing."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 37907644",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:37907644"
+      ],
+      "titles": [
+        "Tumor-associated neutrophils upregulate PANoptosis to foster an immunosuppressive microenvironment of non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33767989",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33767989"
+      ],
+      "titles": [
+        "Glycogen Synthase Kinase-3 Beta Expression Correlates With Worse Overall Survival in Non-Small Cell Lung Cancer-A Clinicopathological Series."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 17972518",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:17972518"
+      ],
+      "titles": [
+        "Phosphorylated GSK3beta-ser9 and EGFR are good prognostic factors for lung carcinomas."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24618715",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24618715"
+      ],
+      "titles": [
+        "GSK3β overexpression indicates poor prognosis and its inhibition reduces cell proliferation and survival of non-small cell lung cancer cells."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 36820830",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:36820830"
+      ],
+      "titles": [
+        "Genome-wide CRISPR/Cas9 screens reveal shared and cell-specific mechanisms of resistance to SHP2 inhibition."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 10610720",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:10610720"
+      ],
+      "titles": [
+        "The mouse SHIP2 (Inppl1) gene: complementary DNA, genomic structure, promoter analysis, and gene expression in the embryo and adult mouse."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33799513",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33799513"
+      ],
+      "titles": [
+        "New Therapeutic Opportunities for the Treatment of Squamous Cell Carcinomas: A Focus on Novel Driver Kinases."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 41857410",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:41857410"
+      ],
+      "titles": [
+        "S1P-S1PR1 signaling impairs CD8+ T cell metabolism and effector function in tumors."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 18757405",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:18757405"
+      ],
+      "titles": [
+        "PIK3CA mutations and copy number gains in human lung cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 15317667",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:15317667"
+      ],
+      "titles": [
+        "Early involvement of the phosphatidylinositol 3-kinase/Akt pathway in lung cancer progression."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26536195",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26536195"
+      ],
+      "titles": [
+        "Clinicopathological and Survival Analysis of Japanese Patients with Resected Non-Small-Cell Lung Cancer Harboring NKX2-1, SETDB1, MET, HER2, SOX2, FGFR1, or PIK3CA Gene Amplification."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 41567019",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:41567019"
+      ],
+      "titles": [
+        "HERC1 attenuates gemcitabine resistance of lung cancer cells by inhibiting autophagy through KAT2A ubiquitination."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26484266",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26484266"
+      ],
+      "titles": [
+        "Global gene expression profiling reveals a suppressed immune response pathway associated with 3q amplification in squamous carcinoma of the lung."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26754874",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26754874"
+      ],
+      "titles": [
+        "The chromosome 3q26 OncCassette: A multigenic driver of human cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 21334718",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:21334718"
+      ],
+      "titles": [
+        "SOX2 amplification is a common event in squamous cell carcinomas of different organ sites."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 21460799",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:21460799"
+      ],
+      "titles": [
+        "SOX2 gene amplification and protein overexpression are associated with better outcome in squamous cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 15363316",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:15363316"
+      ],
+      "titles": [
+        "[Evaluation of p63 expression in lung cancer by use of complementary DNA and tissue microarray]."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 26003479",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:26003479"
+      ],
+      "titles": [
+        "Genomic Copy Number Signatures Uncovered a Genetically Distinct Group from Adenocarcinoma and Squamous Cell Carcinoma in Non-Small Cell Lung Cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24299561",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24299561"
+      ],
+      "titles": [
+        "Integrated molecular portrait of non-small cell lung cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34859143",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34859143"
+      ],
+      "titles": [
+        "Simplifying cancer: binary pan-cancer superclasses stratified by opposite YAP/TEAD effects."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 23959471",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:23959471"
+      ],
+      "titles": [
+        "TR1 promotes cell proliferation and inhibits apoptosis through cyclin A and CTGF regulation in non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 27628948",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:27628948"
+      ],
+      "titles": [
+        "The Emerging Role of the Hippo Pathway in Lung Cancers: Clinical Implications."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Genomic Assessment of Lung Cancer Subtype - AR-002</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 17mm 16mm;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #111111;
+  background: #ffffff;
+  font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.48;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+@media screen {
+  body {
+    background: #e4e6eb;
+    padding: 9mm 0 14mm;
+  }
+  .a4-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 16mm 14mm;
+    background: #ffffff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .a4-sheet:last-child {
+    margin-bottom: 0;
+  }
+}
+@media print {
+  body { background: #ffffff; padding: 0; }
+  .a4-sheet {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    display: block;
+  }
+  .a4-sheet.appendix-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .page-header, .page-footer, .no-print { display: none !important; }
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.8px solid #111111;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+}
+.page-header b {
+  font: bold 13.5pt Georgia, serif;
+  letter-spacing: 2px;
+  color: #111111;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.8px solid #111111;
+  padding-top: 1.8mm;
+  margin-top: 6mm;
+  font-family: Arial, sans-serif;
+  font-size: 8.2pt;
+  color: #111111;
+}
+.page-footer b { font-weight: 700; }
+h1 {
+  text-align: center;
+  margin: 0.5mm 0 3.2mm;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15.5pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: #000000;
+}
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.7px solid #555555;
+  border-bottom: 1.2px solid #111111;
+  padding: 2mm 0;
+  font-size: 8.8pt;
+  margin-bottom: 3.2mm;
+}
+.hero-summary {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 5mm;
+  align-items: center;
+  border-bottom: 1.2px solid #111111;
+  padding: 2.2mm 0 3.2mm;
+  break-inside: avoid;
+}
+.hero-left .lbl { font-size: 8.4pt; color: #444444; }
+.hero-left .subtype-main {
+  font-size: 13.2pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1mm 0 1.4mm;
+  color: #000000;
+}
+.hero-left .subtype-abbr { font-size: 10.5pt; font-weight: 700; margin-left: 2mm; }
+.hero-left .conf-line { font-size: 9pt; margin: 0.8mm 0; }
+.hero-left .decision-line { font-size: 8.2pt; color: #333333; margin: 0.6mm 0 1.4mm; }
+.risk-box {
+  display: inline-block;
+  border: 1px solid #111111;
+  padding: 0.9mm 2.2mm;
+  font-size: 8.1pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.6mm;
+}
+.risk-box.alert { border-width: 1.5px; background: #f2f2f2; }
+.hero-right { border-left: 0.9px solid #888888; padding-left: 4.5mm; }
+.hero-right .bars-title { font-size: 8.8pt; font-weight: 700; margin-bottom: 1.8mm; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 43mm 1fr 12mm;
+  align-items: center;
+  gap: 2mm;
+  margin: 1.3mm 0;
+  font-size: 8.6pt;
+}
+.bar-row b { text-align: right; }
+.bar-track { background: #eaeaea; height: 2.3mm; width: 100%; }
+.bar-ink { background: #141414; height: 100%; }
+.small-note {
+  font-size: 7.8pt;
+  color: #444444;
+  margin: 1.6mm 0 2.4mm;
+  line-height: 1.4;
+}
+h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin: 3.8mm 0 2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  break-after: avoid;
+}
+h2 b { font-family: Georgia, serif; font-size: 10.7pt; }
+h2::after { content: ""; height: 0.7px; flex: 1; background: #555555; }
+p { margin: 1.3mm 0; text-align: justify; overflow-wrap: anywhere; }
+p strong.lead { margin-right: 2.4mm; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  text-align: left;
+  border-top: 1.3px solid #111111;
+  border-bottom: 1.3px solid #111111;
+  margin: 1.4mm 0 2mm;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 1.4mm 1.3mm; vertical-align: top; overflow-wrap: anywhere; }
+th { border-bottom: 0.9px solid #111111; font-weight: 700; background: #ffffff; }
+td { border-top: 0.5px solid #bbbbbb; }
+.mono { font-family: Consolas, 'Courier New', monospace; font-size: 8pt; }
+.subtag { display: block; font-size: 7.4pt; color: #444444; margin-top: 0.4mm; }
+.eid-badge { font-family: Consolas, monospace; font-size: 7.6pt; color: #333333; }
+sup.cites { font-size: 7.2pt; margin-left: 1mm; }
+ol.review-list { margin: 1mm 0 2mm; padding-left: 5mm; }
+ol.review-list li { margin: 0.9mm 0; }
+.disclaimer {
+  margin-top: 2.8mm;
+  padding-top: 1.6mm;
+  border-top: 0.6px dashed #888888;
+  font-size: 7.6pt;
+  color: #444444;
+}
+.biomarker-box {
+  margin: 2.4mm 0 1.8mm;
+  padding: 2mm 2.6mm;
+  border: 0.9px solid #222222;
+  background: #fafafa;
+  break-inside: avoid;
+}
+.biomarker-box .bm-head {
+  font-size: 8.4pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #111111;
+}
+.biomarker-box ul {
+  margin: 0.8mm 0 1mm;
+  padding-left: 4.5mm;
+  font-size: 8pt;
+  line-height: 1.4;
+}
+.biomarker-box li {
+  margin: 0.5mm 0;
+}
+.biomarker-box .bm-alert {
+  font-size: 8pt;
+  font-weight: 700;
+  margin: 0.8mm 0;
+}
+.biomarker-box .bm-note {
+  font-size: 7.3pt;
+  color: #444444;
+  margin-top: 1mm;
+  line-height: 1.35;
+}
+.ref-item {
+  display: grid;
+  grid-template-columns: 7.5mm 1fr;
+  gap: 1mm;
+  margin: 1.5mm 0;
+  font-size: 8pt;
+  line-height: 1.38;
+  break-inside: avoid;
+}
+.ref-item .ref-meta { color: #333333; font-size: 7.5pt; margin-top: 0.4mm; }
+a.ref-link {
+  color: #111111;
+  font-family: Consolas, 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 7.8pt;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<article class="a4-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>Genomic Assessment of Lung Cancer Subtype</h1>
+    <div class="meta-bar"><span>Case ID　<b>AR-002</b></span><span>37 reported events (36 genes)</span><span>Issued　2026-12-28</span></div>
+    
+<div class="hero-summary">
+  <div class="hero-left">
+    <div class="lbl">Predicted subtype</div>
+    <div class="subtype-main">Lung squamous cell carcinoma <span class="subtype-abbr">(LUSC)</span></div>
+    <div class="conf-line">Calibrated confidence　<b>97.2%</b></div>
+    <div class="decision-line">Threshold status: Passed reporting threshold</div>
+    <div class="risk-box alert">Pathology review advised · Limited independent subtyping evidence</div>
+  </div>
+  <div class="hero-right">
+    <div class="bars-title">Model output by subtype</div>
+    <div class="bar-row"><span>Adenocarcinoma (LUAD)</span><div class="bar-track"><div class="bar-ink" style="width:0.92%"></div></div><b>0.9%</b></div><div class="bar-row"><span>Squamous cell (LUSC)</span><div class="bar-track"><div class="bar-ink" style="width:93.42%"></div></div><b>93.4%</b></div><div class="bar-row"><span>Small cell (SCLC)</span><div class="bar-track"><div class="bar-ink" style="width:5.66%"></div></div><b>5.7%</b></div>
+  </div>
+</div>
+<p class="small-note">Calibrated confidence estimates the probability that the top prediction is correct and is shown separately from the three-class outputs. Passing the reporting threshold and an independent review notice can coexist; evidence audit does not alter model outputs.</p>
+    
+<h2><b>01</b>Prediction and independent evidence</h2>
+<p><strong class="lead">Model</strong>The CLADE model favours LUSC (93.4%) over SCLC (5.7%) with 97.2% calibrated confidence, passing the reporting threshold; molecular signal is limited while lineage signals are concordant, and independent subtyping evidence is sparse, so histopathology and IHC should lead interpretation.</p>
+<p><strong class="lead">Independent evidence</strong>Frozen independent literature contains no locus-level subtype-diagnostic evidence for any event in this case; all usable data are gene- or region-level: PIK3CA, TP63, SOX2 and CCND1 amplification are enriched in squamous carcinoma but not exclusive, and RB1 inactivation is near-universal in SCLC yet also reported in LUSC and post-resistance transformation.</p>
+<p><strong class="lead">Differential & co-detection</strong>Removing the RB1 splice-site variant enlarges the top1 lead, i.e. relative preference for SCLC, and warrants priority review; TP53 truncation is non-specific across all three subtypes; small negative-delta events (BCOR, GATA2, FOXL2) and the MED12-MGA co-detection have no combination-level or synergy evidence.</p>
+    
+<h2><b>02</b>Key molecular findings</h2>
+<table class="key-evidence-table"><thead><tr>
+  <th style="width:24%">Molecular finding (ID)</th>
+  <th style="width:14%">Model</th>
+  <th style="width:17%">Literature</th>
+  <th>Case relevance and caveats</th>
+</tr></thead><tbody><tr>
+      <td><b>RB1 p.splice_site (splice-site)</b> <span class="eid-badge">(A12)</span></td>
+      <td>Opposes top<span class="subtag">Exact LOO</span></td>
+      <td>Favors other subtype<span class="subtag">Gene · Diagnostic/mixed</span></td>
+      <td>Removing this variant enlarges the top1 lead, indicating relative preference for SCLC; RB1 inactivation is near-universal in SCLC and also reported in LUSC and in EGFR-mutant LUAD after resistance transformation, all at gene level without locus specificity.<sup class="cites">[1] [2] [3]</sup><span class="subtag">Population: Whole-genome sequencing of 110 SCLC, TCGA profiling of 178 LUSC, and EGFR-mutant LUAD transformation studies; gene/inactivation-level RB1 evidence, not specific to this splice site.</span></td>
+    </tr><tr>
+      <td><b>PIK3CA amplification</b> <span class="eid-badge">(A32)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Supports top<span class="subtag">Gene · Diagnostic</span></td>
+      <td>The amplification supports LUSC here (its removal narrows the top1 lead); literature shows squamous enrichment (33%-70%) versus lower adenocarcinoma rates (6%-19%), with conflicting SCLC estimates partly derived from cell lines, so it is not subtype-exclusive.<sup class="cites">[4] [5]</sup><span class="subtag">Population: 691 resected NSCLC tumours, a FISH cohort of 242 invasive plus 43 preinvasive lung cancers, and cell lines; SCLC data partly from cell lines only.</span></td>
+    </tr><tr>
+      <td><b>TP63 amplification</b> <span class="eid-badge">(A36)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Supports top<span class="subtag">Gene · Diagnostic</span></td>
+      <td>Supports LUSC here; reported as part of the frequent 3q26-29 gain in lung SCC with a different adenocarcinoma copy-number profile, but evidence is region-level, small and exploratory, and SCLC was not included, so no SCLC-related subtype discrimination evidence exists.<sup class="cites">[6] [7]</sup><span class="subtag">Population: Primary NSCLC specimens (25 SCC and 22 AC by aCGH; 123 paired tumour/non-tumour samples); retrieved studies did not include SCLC.</span></td>
+    </tr><tr>
+      <td><b>SOX2 amplification</b> <span class="eid-badge">(A35)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Supports top<span class="subtag">Gene · Diagnostic</span></td>
+      <td>Supports LUSC here; high-level amplification is frequent in SCC and absent in adenocarcinoma, yet SOX2 amplification also occurs in SCLC/neuroendocrine lung cancers and low-level gains are common, so support is enrichment-based, not exclusive.<sup class="cites">[8] [9]</sup><span class="subtag">Population: FISH/immunohistochemistry study of 891 lung SCC and adenocarcinoma samples from two population cohorts, and a FISH study of lung neuroendocrine tumours including SCLC.</span></td>
+    </tr><tr>
+      <td><b>CCND1 amplification</b> <span class="eid-badge">(A20)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Supports top<span class="subtag">Gene · Diagnostic/mixed</span></td>
+      <td>Supports LUSC here; reported within the smoking-associated 11q13 amplicon, while SCLC reports describe rearrangement-driven overexpression rather than amplification and LUAD lacks amplification data; the palbociclib trial is therapeutic evidence and not diagnostic.<sup class="cites">[10] [1] [11]</sup><span class="subtag">Population: Amplification profiling of 21 never-smoker and 16 smoker LSCC, whole-genome sequencing of 110 SCLC, and a phase II palbociclib trial in LUSC; no LUAD amplification comparator.</span></td>
+    </tr><tr>
+      <td><b>TP53 p.L35Ffs*8 (frameshift)</b> <span class="eid-badge">(A17)</span></td>
+      <td>Opposes top<span class="subtag">Exact LOO</span></td>
+      <td>Non-specific<span class="subtag">Gene · Diagnostic</span></td>
+      <td>Its removal slightly enlarges the top1 lead; TP53 truncating inactivation is near-universal in SCLC and LUSC and also frequent in LUAD, a non-specific event shared by all three subtypes without locus-level evidence.<sup class="cites">[1] [2] [12]</sup><span class="subtag">Population: Single-subtype genomic landscapes of 110 SCLC, 178 LUSC and 954 LUAD; within-subtype frequencies only, without cross-subtype comparison.</span></td>
+    </tr></tbody></table>
+    
+<h2><b>03</b>Review points and limitations</h2>
+<ol class="review-list"><li>A12 (RB1 splice site) is an opposing leave-one-out event and should be reviewed together with histomorphology, considering an SCLC component or combined carcinoma.</li><li>Amplification evidence for A32, A35, A36 and A20 is gene- or region-level and non-exclusive, so it cannot serve as exclusive molecular proof of LUSC.</li><li>Add p40, CK5/6 and INSM1, Synaptophysin, Chromogranin A, Ki-67 immunohistochemistry, and verify tumour cellularity and panel coverage.</li><li>Fusion testing was not provided; unencoded events remain unknown and cannot be treated as negative.</li></ol>
+<p><strong class="lead">Targeted IHC</strong>Squamous lineage (LUSC)：p40 / CK5/6；Neuroendocrine lineage (SCLC)：INSM1 / Synaptophysin / Chromogranin A / Ki-67</p>
+<p><strong class="lead">Limitations</strong>Fusion testing and full panel coverage were unavailable, as were sequencing depth, VAF, copy-number ratios and clonality; unencoded items remain unknown and cannot be treated as negative; literature appraisal was limited to title/abstract level.</p>
+<div class="biomarker-box">
+  <div class="bm-head">Actionable Driver Biomarker Context (Strictly Separate from Subtyping)</div>
+  <p style="font-size:8pt;margin:0.6mm 0 0.8mm;">No canonical Tier-1 actionable driver detected; NTRK3 p.Q177L represent non-canonical or non-fusion alterations in driver genes and cannot be matched to standard first-line targeted monotherapy.</p>
+  
+  <ul><li><b>NTRK3 p.Q177L</b> <span class="eid-badge">(A10)</span> — Non-fusion NTRK3 alteration (not a fusion target): No standard Tier-1 fusion targeted indication</li></ul>
+  <div class="bm-note">This section provides deterministic, locus-level guideline context for actionable therapeutic biomarkers strictly separate from histologic subtyping evidence and does not replace histopathologic confirmation or staging; targeted monotherapy versus multimodal therapy depends on clinical stage (I–IV), performance status, prior treatment history, and MDT review.</div>
+</div>
+<div class="disclaimer">This research report is generated by an auxiliary analysis workflow for research review only and does not replace histopathologic diagnosis or the original laboratory report.</div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-002 &nbsp;/&nbsp; 01 &middot; 02</b></div>
+</article>
+<article class="a4-sheet appendix-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>Appendix · Variant Record and Evidence Sources</h1>
+    <div class="meta-bar"><span>Case ID　<b>AR-002</b></span><span>37 reported events (36 genes)</span><span>Issued　2026-12-28</span></div>
+    
+<h2><b>04</b>Complete source record / 36 genes, 37 events</h2>
+<table class="raw-events-table"><thead><tr>
+  <th style="width:9%">ID</th>
+  <th style="width:16%">Gene</th>
+  <th style="width:13%">Category</th>
+  <th style="width:27%">Original record</th>
+  <th style="width:22%">Detail</th>
+  <th style="width:13%">Encoded</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td><b><i>ATRX</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">ATRX_p.R418L</td>
+      <td>p.R418L</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td><b><i>BCOR</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">BCOR_p.Q430K</td>
+      <td>p.Q430K</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td><b><i>DIS3</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">DIS3_p.A768P</td>
+      <td>p.A768P</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td><b><i>EPHB1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EPHB1_p.S576C</td>
+      <td>p.S576C</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td><b><i>ETV6</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">ETV6_p.Y344C</td>
+      <td>p.Y344C</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td><b><i>FH</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">FH_p.S351P</td>
+      <td>p.S351P</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td><b><i>KEAP1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">KEAP1_p.R320W</td>
+      <td>p.R320W</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td><b><i>MED12</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">MED12_p.E237*</td>
+      <td>p.E237*</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td><b><i>MGA</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">MGA_p.K1953*</td>
+      <td>p.K1953*</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td><b><i>NTRK3</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">NTRK3_p.Q177L</td>
+      <td>p.Q177L</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td><b><i>PMS1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">PMS1_p.E911A</td>
+      <td>p.E911A</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td><b><i>RB1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">RB1_p.splice_site</td>
+      <td>p.splice_site</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td><b><i>SDHD</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SDHD_p.H116R</td>
+      <td>p.H116R</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A14</td>
+      <td><b><i>SETD2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SETD2_p.R2122G</td>
+      <td>p.R2122G</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A15</td>
+      <td><b><i>SOCS1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SOCS1_p.R181H</td>
+      <td>p.R181H</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A16</td>
+      <td><b><i>TP53BP1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53BP1_p.R1243S</td>
+      <td>p.R1243S</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A17</td>
+      <td><b><i>TP53</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53_p.L35Ffs*8</td>
+      <td>p.L35Ffs*8</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A18</td>
+      <td><b><i>ATR</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">ATR (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A19</td>
+      <td><b><i>BCL6</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">BCL6 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A20</td>
+      <td><b><i>CCND1</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">CCND1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A21</td>
+      <td><b><i>DCUN1D1</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">DCUN1D1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A22</td>
+      <td><b><i>EIF4A2</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">EIF4A2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A23</td>
+      <td><b><i>EPHB1</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">EPHB1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A24</td>
+      <td><b><i>FGF19</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">FGF19 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A25</td>
+      <td><b><i>FGF3</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">FGF3 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A26</td>
+      <td><b><i>FGF4</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">FGF4 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A27</td>
+      <td><b><i>FOXL2</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">FOXL2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A28</td>
+      <td><b><i>GATA2</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">GATA2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A29</td>
+      <td><b><i>GSK3B</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">GSK3B (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A30</td>
+      <td><b><i>INPPL1</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">INPPL1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A31</td>
+      <td><b><i>MAP3K13</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">MAP3K13 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A32</td>
+      <td><b><i>PIK3CA</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">PIK3CA (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A33</td>
+      <td><b><i>PIK3CB</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">PIK3CB (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A34</td>
+      <td><b><i>PRKCI</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">PRKCI (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A35</td>
+      <td><b><i>SOX2</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">SOX2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A36</td>
+      <td><b><i>TP63</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">TP63 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A37</td>
+      <td><b><i>WWTR1</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">WWTR1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Not encoded</td>
+    </tr></tbody></table>
+<p class="small-note">Source lists 37 raw events across 36 genes; per-event vocabulary mapping verified 30 encoded and 7 not encoded. Complete gene panel list, VAF, sequencing depth, copy-number ratios, breakpoints, and transcript IDs were unavailable; unlisted genes remain unknown.</p>
+    
+<h2><b>05</b>Cross-reference and exact leave-one-out gap change</h2>
+<table class="xref-table"><thead><tr>
+  <th style="width:9%">ID</th>
+  <th style="width:25%">Source record</th>
+  <th style="width:32%">Page-1 finding</th>
+  <th style="width:22%">LOO gap change</th>
+  <th style="width:12%">Refs</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td class="mono">ATRX_p.R418L</td>
+      <td>—</td>
+      <td><span class="mono">-0.018</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td class="mono">BCOR_p.Q430K</td>
+      <td>—</td>
+      <td><span class="mono">-0.061</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td class="mono">DIS3_p.A768P</td>
+      <td>—</td>
+      <td><span class="mono">-0.031</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td class="mono">EPHB1_p.S576C</td>
+      <td>—</td>
+      <td><span class="mono">+0.048</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td class="mono">ETV6_p.Y344C</td>
+      <td>—</td>
+      <td><span class="mono">-0.019</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td class="mono">FH_p.S351P</td>
+      <td>—</td>
+      <td><span class="mono">-0.038</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td class="mono">KEAP1_p.R320W</td>
+      <td>—</td>
+      <td><span class="mono">+0.177</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td class="mono">MED12_p.E237*</td>
+      <td>—</td>
+      <td><span class="mono">-0.031</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td class="mono">MGA_p.K1953*</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td class="mono">NTRK3_p.Q177L</td>
+      <td>—</td>
+      <td><span class="mono">-0.020</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td class="mono">PMS1_p.E911A</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td class="mono">RB1_p.splice_site</td>
+      <td>RB1 p.splice_site (splice-site)</td>
+      <td><span class="mono">-1.521</span><span class="subtag">(SCLC +0.962)</span></td>
+      <td class="mono">[1] [2] [3]</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td class="mono">SDHD_p.H116R</td>
+      <td>—</td>
+      <td><span class="mono">-0.058</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A14</td>
+      <td class="mono">SETD2_p.R2122G</td>
+      <td>—</td>
+      <td><span class="mono">-0.053</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A15</td>
+      <td class="mono">SOCS1_p.R181H</td>
+      <td>—</td>
+      <td><span class="mono">-0.045</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A16</td>
+      <td class="mono">TP53BP1_p.R1243S</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A17</td>
+      <td class="mono">TP53_p.L35Ffs*8</td>
+      <td>TP53 p.L35Ffs*8 (frameshift)</td>
+      <td><span class="mono">-0.111</span></td>
+      <td class="mono">[1] [2] [12]</td>
+    </tr><tr>
+      <td class="mono">A18</td>
+      <td class="mono">ATR (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.060</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A19</td>
+      <td class="mono">BCL6 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.062</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A20</td>
+      <td class="mono">CCND1 (CNV_AMP)</td>
+      <td>CCND1 amplification</td>
+      <td><span class="mono">+0.321</span></td>
+      <td class="mono">[10] [1] [11]</td>
+    </tr><tr>
+      <td class="mono">A21</td>
+      <td class="mono">DCUN1D1 (CNV_AMP)</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A22</td>
+      <td class="mono">EIF4A2 (CNV_AMP)</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A23</td>
+      <td class="mono">EPHB1 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.180</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A24</td>
+      <td class="mono">FGF19 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.032</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A25</td>
+      <td class="mono">FGF3 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.219</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A26</td>
+      <td class="mono">FGF4 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.102</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A27</td>
+      <td class="mono">FOXL2 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.091</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A28</td>
+      <td class="mono">GATA2 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.115</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A29</td>
+      <td class="mono">GSK3B (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.002</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A30</td>
+      <td class="mono">INPPL1 (CNV_AMP)</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A31</td>
+      <td class="mono">MAP3K13 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.112</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A32</td>
+      <td class="mono">PIK3CA (CNV_AMP)</td>
+      <td>PIK3CA amplification</td>
+      <td><span class="mono">+1.353</span></td>
+      <td class="mono">[4] [5]</td>
+    </tr><tr>
+      <td class="mono">A33</td>
+      <td class="mono">PIK3CB (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.050</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A34</td>
+      <td class="mono">PRKCI (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.186</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A35</td>
+      <td class="mono">SOX2 (CNV_AMP)</td>
+      <td>SOX2 amplification</td>
+      <td><span class="mono">+0.428</span></td>
+      <td class="mono">[8] [9]</td>
+    </tr><tr>
+      <td class="mono">A36</td>
+      <td class="mono">TP63 (CNV_AMP)</td>
+      <td>TP63 amplification</td>
+      <td><span class="mono">+0.523</span></td>
+      <td class="mono">[6] [7]</td>
+    </tr><tr>
+      <td class="mono">A37</td>
+      <td class="mono">WWTR1 (CNV_AMP)</td>
+      <td>—</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">—</td>
+    </tr></tbody></table>
+<p class="small-note">Leave-one-out (LOO) gap change equals the full LUSC−SCLC score gap minus the gap after removing that single record (positive favors LUSC, negative shifts toward SCLC; parenthetical values note &gt;+0.50 shift on the third class). Unencoded or sole encoded events are not assigned numeric LOO deltas.</p>
+    <h2><b>06</b>References and source verification</h2><div class="ref-item">
+      <b>[1]</b>
+      <div>George J et al. (2015). Comprehensive genomic profiles of small cell lung cancer. Nature. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/26168399/">PMID:26168399</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: Whole-genome sequencing of 110 SCLCs showed bi-allelic inactivation of TP53 and RB1 in nearly all tumours, described as obligatory in SCLC. ｜ Caveat: Gene/inactivation-level evidence in SCLC that is not specific to this splice site and cannot serve as a discriminating conclusion for LUAD or LUSC.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[2]</b>
+      <div>Cancer Genome Atlas Research Network (2012). Comprehensive genomic characterization of squamous cell lung cancers. Nature. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/22960745/">PMID:22960745</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In 178 lung squamous cell carcinomas, TCGA analysis showed significantly altered NFE2L2 and KEAP1 pathways in 34% of tumors, a pathway-level rather than codon-level observation. ｜ Caveat: Pathway-level data in a single subtype (lung squamous) without direct adenocarcinoma comparison or codon-level detail, so diagnostic specificity is not established.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[3]</b>
+      <div>(2020) Genome-wide profiling of non-smoking-related lung cancer cells reveals common RB1 rearrangements associated with histopathologic transformation in EGFR-mutant tumors. Ann Oncol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/31959344/">PMID:31959344</a>
+        <div class="ref-meta">Type: Therapeutic ｜ Supports: Analysis of non-smoking LUAD models and independent primary LUAD cohorts found inactivating RB1 alterations (mostly complex rearrangements) over-represented in EGFR-mutant tumours, with SCLC/LuSCC histological transformation at resistance re-biopsy. ｜ Caveat: Mechanistic/observational work in cell models and validation cohorts focused on histological transformation after resistance; RB1 inactivation is not validated as a subtype diagnostic marker.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[4]</b>
+      <div>(2008) PIK3CA mutations and copy number gains in human lung cancers. Cancer Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/18757405/">PMID:18757405</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: This study reports that PIK3CA copy-number gains were more frequent in squamous cell carcinoma (33.1%) than in adenocarcinoma (6.2%) or SCLC cell lines (4.7%). ｜ Caveat: Copy-number gain (not uniformly high-level amplification) was assessed; SCLC data came from cell lines rather than tumours; no diagnostic accuracy metrics are provided and the functional experiments are mechanism/therapy-oriented.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[5]</b>
+      <div>(2004) Early involvement of the phosphatidylinositol 3-kinase/Akt pathway in lung cancer progression. Am J Respir Crit Care Med. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/15317667/">PMID:15317667</a>
+        <div class="ref-meta">Type: Prognostic ｜ Supports: This FISH study reported PIK3CA amplification in 70% of squamous carcinomas, 38% of large cell carcinomas, 19% of adenocarcinomas and 67% of small cell lung cancers, with neither copy number nor phosphorylated Akt being prognostically significant. ｜ Caveat: Mixed-histology cohort including preinvasive lesions with amplification cut-offs not specified in the abstract; the paper focuses on early PI3K/Akt pathway involvement in lung cancer progression without diagnostic validation, and its high SCLC proportion conflicts with cell-line data.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[6]</b>
+      <div>(2015) Genomic Copy Number Signatures Uncovered a Genetically Distinct Group from Adenocarcinoma and Squamous Cell Carcinoma in Non-Small Cell Lung Cancer. Hum Pathol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/26003479/">PMID:26003479</a>
+        <div class="ref-meta">Type: Prognostic ｜ Supports: In an aCGH analysis of 22 adenocarcinomas and 25 squamous cell carcinomas, the most frequent gain was located at 3q26-29 including TP63 in SCCs. ｜ Caveat: Small aCGH study of 47 NSCLC cases without SCLC; the authors state that further study is needed on the usefulness of these CNAs as diagnostic markers, and prognostic associations are also discussed.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[7]</b>
+      <div>(2013) Integrated molecular portrait of non-small cell lung cancers. BMC Med Genomics. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/24299561/">PMID:24299561</a>
+        <div class="ref-meta">Type: Diagnostic ｜ Supports: In an integrated genomic analysis of 123 paired NSCLC tissues, genes such as TP63 showed different aberration profiles between AC and SCC. ｜ Caveat: Integrated-omics subtype discrimination study not including SCLC; markers are exploratory without external validation and the work also covers prognostic and mechanistic analyses.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[8]</b>
+      <div>(2011) SOX2 gene amplification and protein overexpression are associated with better outcome in squamous cell lung cancer. Mod Pathol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/21460799/">PMID:21460799</a>
+        <div class="ref-meta">Type: Prognostic ｜ Supports: In this two-cohort study, SOX2 amplification in lung squamous cell carcinoma comprised 8% high-level plus 68% and 65% low-level events, whereas no high-level amplification and 6% low-level amplification were found in adenocarcinomas. ｜ Caveat: FISH/immunohistochemistry study focused on histological distribution and prognosis (high expression associated with longer overall survival in squamous carcinoma) without diagnostic performance analysis, and the high proportion of low-level gains lowers specificity.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[9]</b>
+      <div>(2011) SOX2 amplification is a common event in squamous cell carcinomas of different organ sites. Hum Pathol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/21334718/">PMID:21334718</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: This FISH study showed that among lung cancers with neuroendocrine differentiation, only small cell cancers and large cell cancers exhibited SOX2 or TTF1 amplifications at significant frequencies. ｜ Caveat: The focus was the ubiquity of SOX2 amplification across organ-site squamous carcinomas; the SCLC portion is a descriptive summary without clinical comparison, the &#39;dedifferentiated squamous&#39; interpretation is speculative, and no SCLC diagnostic performance or detailed denominators are given.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[10]</b>
+      <div>(2016) Identification of FGF19 as a prognostic marker and potential driver gene of lung squamous cell carcinomas in Chinese smoking patients. Oncotarget. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/26943773/">PMID:26943773</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In LSCC, an amplification region containing FGF19, FGF3, FGF4 and CCND1 was five times more frequent in smoker than in never-smoker tumours. ｜ Caveat: Comparison is within LSCC between smokers and never-smokers (21 never-smokers, 16 smokers) without LUAD or SCLC comparison; gene/region-level rather than locus-level evidence.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[11]</b>
+      <div>(2019) SWOG S1400C (NCT02154490)-A Phase II Study of Palbociclib for Previously Treated Cell Cycle Gene Alteration-Positive Patients with Stage IV Squamous Cell Lung Cancer (Lung-MAP Substudy). J Thorac Oncol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/31302234/">PMID:31302234</a>
+        <div class="ref-meta">Type: Therapeutic ｜ Supports: In the Lung-MAP S1400C phase II trial in LUSC, CDK4 or CCND1/CCND2/CCND3 amplification was the eligibility criterion for palbociclib, and palbociclib monotherapy failed to meet prespecified efficacy criteria. ｜ Caveat: Therapeutic (drug-sensitivity) evidence only: enrolment was gated on amplification, no LUAD/SCLC comparison is included, and it provides no diagnostic evidence for CCND1 amplification.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[12]</b>
+      <div>(2025) Genomic and transcriptomic dynamics in the stepwise progression of lung adenocarcinoma. Cell Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/41345544/">PMID:41345544</a>
+        <div class="ref-meta">Type: Therapeutic ｜ Supports: In the LUAD cohort, TP53 was among the most frequently mutated genes after EGFR, with TP53 mutation frequency increasing at higher pathological stages. ｜ Caveat: LUAD-only cohort (954 patients, 1008 samples) without LUSC/SCLC comparison and without p.L35Ffs*8 locus-level data.</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-002 &nbsp;/&nbsp; 02 &middot; 02</b></div>
+</article>
+</body>
+</html>

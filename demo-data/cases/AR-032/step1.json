@@ -1,0 +1,140 @@
+{
+  "case_uid": "AR-032",
+  "assay_view": "V1_FULL",
+  "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+  "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+  "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+  "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+  "events": [
+    {
+      "event_id": "A01",
+      "modality": "SNV_INDEL",
+      "gene": "EGFR",
+      "partner_genes": [
+        "EGFR"
+      ],
+      "detail": "p.L718Q",
+      "raw_record": "EGFR_p.L718Q"
+    },
+    {
+      "event_id": "A02",
+      "modality": "SNV_INDEL",
+      "gene": "EGFR",
+      "partner_genes": [
+        "EGFR"
+      ],
+      "detail": "p.L858R",
+      "raw_record": "EGFR_p.L858R"
+    },
+    {
+      "event_id": "A03",
+      "modality": "SNV_INDEL",
+      "gene": "EPAS1",
+      "partner_genes": [
+        "EPAS1"
+      ],
+      "detail": "p.Q591H",
+      "raw_record": "EPAS1_p.Q591H"
+    },
+    {
+      "event_id": "A04",
+      "modality": "SNV_INDEL",
+      "gene": "EPHA3",
+      "partner_genes": [
+        "EPHA3"
+      ],
+      "detail": "p.L901F",
+      "raw_record": "EPHA3_p.L901F"
+    },
+    {
+      "event_id": "A05",
+      "modality": "SNV_INDEL",
+      "gene": "MSH4",
+      "partner_genes": [
+        "MSH4"
+      ],
+      "detail": "p.R886K",
+      "raw_record": "MSH4_p.R886K"
+    },
+    {
+      "event_id": "A06",
+      "modality": "SNV_INDEL",
+      "gene": "MUC16",
+      "partner_genes": [
+        "MUC16"
+      ],
+      "detail": "p.A3523V",
+      "raw_record": "MUC16_p.A3523V"
+    },
+    {
+      "event_id": "A07",
+      "modality": "SNV_INDEL",
+      "gene": "PARK2",
+      "partner_genes": [
+        "PARK2"
+      ],
+      "detail": "p.V3L",
+      "raw_record": "PARK2_p.V3L"
+    },
+    {
+      "event_id": "A08",
+      "modality": "SNV_INDEL",
+      "gene": "RHBDF2",
+      "partner_genes": [
+        "RHBDF2"
+      ],
+      "detail": "p.R478Q",
+      "raw_record": "RHBDF2_p.R478Q"
+    },
+    {
+      "event_id": "A09",
+      "modality": "SNV_INDEL",
+      "gene": "SHOC2",
+      "partner_genes": [
+        "SHOC2"
+      ],
+      "detail": "p.L444I",
+      "raw_record": "SHOC2_p.L444I"
+    },
+    {
+      "event_id": "A10",
+      "modality": "SNV_INDEL",
+      "gene": "SRC",
+      "partner_genes": [
+        "SRC"
+      ],
+      "detail": "p.D94V",
+      "raw_record": "SRC_p.D94V"
+    },
+    {
+      "event_id": "A11",
+      "modality": "SNV_INDEL",
+      "gene": "TP53",
+      "partner_genes": [
+        "TP53"
+      ],
+      "detail": "p.C135Y",
+      "raw_record": "TP53_p.C135Y"
+    },
+    {
+      "event_id": "A12",
+      "modality": "SNV_INDEL",
+      "gene": "WRN",
+      "partner_genes": [
+        "WRN"
+      ],
+      "detail": "p.splice",
+      "raw_record": "WRN_p.splice"
+    },
+    {
+      "event_id": "A13",
+      "modality": "CNV_DEL",
+      "gene": "MTAP",
+      "partner_genes": [
+        "MTAP"
+      ],
+      "detail": "Deletion",
+      "raw_record": "MTAP (CNV_DEL)"
+    }
+  ]
+}

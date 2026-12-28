@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>肺癌基因组亚型辅助判读报告 - AR-032</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 17mm 16mm;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #111111;
+  background: #ffffff;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.48;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+@media screen {
+  body {
+    background: #e4e6eb;
+    padding: 9mm 0 14mm;
+  }
+  .a4-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 16mm 14mm;
+    background: #ffffff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .a4-sheet:last-child {
+    margin-bottom: 0;
+  }
+}
+@media print {
+  body { background: #ffffff; padding: 0; }
+  .a4-sheet {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    display: block;
+  }
+  .a4-sheet.appendix-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .page-header, .page-footer, .no-print { display: none !important; }
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.8px solid #111111;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+}
+.page-header b {
+  font: bold 13.5pt Georgia, serif;
+  letter-spacing: 2px;
+  color: #111111;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.8px solid #111111;
+  padding-top: 1.8mm;
+  margin-top: 6mm;
+  font-family: Arial, sans-serif;
+  font-size: 8.2pt;
+  color: #111111;
+}
+.page-footer b { font-weight: 700; }
+h1 {
+  text-align: center;
+  margin: 0.5mm 0 3.2mm;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'SimHei', sans-serif;
+  font-size: 15.5pt;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #000000;
+}
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.7px solid #555555;
+  border-bottom: 1.2px solid #111111;
+  padding: 2mm 0;
+  font-size: 8.8pt;
+  margin-bottom: 3.2mm;
+}
+.hero-summary {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 5mm;
+  align-items: center;
+  border-bottom: 1.2px solid #111111;
+  padding: 2.2mm 0 3.2mm;
+  break-inside: avoid;
+}
+.hero-left .lbl { font-size: 8.4pt; color: #444444; }
+.hero-left .subtype-main {
+  font-size: 15.5pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1mm 0 1.4mm;
+  color: #000000;
+}
+.hero-left .subtype-abbr { font-size: 10.5pt; font-weight: 700; margin-left: 2mm; }
+.hero-left .conf-line { font-size: 9pt; margin: 0.8mm 0; }
+.hero-left .decision-line { font-size: 8.2pt; color: #333333; margin: 0.6mm 0 1.4mm; }
+.risk-box {
+  display: inline-block;
+  border: 1px solid #111111;
+  padding: 0.9mm 2.2mm;
+  font-size: 8.1pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.6mm;
+}
+.risk-box.alert { border-width: 1.5px; background: #f2f2f2; }
+.hero-right { border-left: 0.9px solid #888888; padding-left: 4.5mm; }
+.hero-right .bars-title { font-size: 8.8pt; font-weight: 700; margin-bottom: 1.8mm; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 35mm 1fr 12mm;
+  align-items: center;
+  gap: 2mm;
+  margin: 1.3mm 0;
+  font-size: 8.6pt;
+}
+.bar-row b { text-align: right; }
+.bar-track { background: #eaeaea; height: 2.3mm; width: 100%; }
+.bar-ink { background: #141414; height: 100%; }
+.small-note {
+  font-size: 7.8pt;
+  color: #444444;
+  margin: 1.6mm 0 2.4mm;
+  line-height: 1.4;
+}
+h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin: 3.8mm 0 2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  break-after: avoid;
+}
+h2 b { font-family: Georgia, serif; font-size: 10.7pt; }
+h2::after { content: ""; height: 0.7px; flex: 1; background: #555555; }
+p { margin: 1.3mm 0; text-align: justify; overflow-wrap: anywhere; }
+p strong.lead { margin-right: 2.4mm; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  text-align: left;
+  border-top: 1.3px solid #111111;
+  border-bottom: 1.3px solid #111111;
+  margin: 1.4mm 0 2mm;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 1.4mm 1.3mm; vertical-align: top; overflow-wrap: anywhere; }
+th { border-bottom: 0.9px solid #111111; font-weight: 700; background: #ffffff; }
+td { border-top: 0.5px solid #bbbbbb; }
+.mono { font-family: Consolas, 'Courier New', monospace; font-size: 8pt; }
+.subtag { display: block; font-size: 7.4pt; color: #444444; margin-top: 0.4mm; }
+.eid-badge { font-family: Consolas, monospace; font-size: 7.6pt; color: #333333; }
+sup.cites { font-size: 7.2pt; margin-left: 1mm; }
+ol.review-list { margin: 1mm 0 2mm; padding-left: 5mm; }
+ol.review-list li { margin: 0.9mm 0; }
+.disclaimer {
+  margin-top: 2.8mm;
+  padding-top: 1.6mm;
+  border-top: 0.6px dashed #888888;
+  font-size: 7.6pt;
+  color: #444444;
+}
+.biomarker-box {
+  margin: 2.4mm 0 1.8mm;
+  padding: 2mm 2.6mm;
+  border: 0.9px solid #222222;
+  background: #fafafa;
+  break-inside: avoid;
+}
+.biomarker-box .bm-head {
+  font-size: 8.4pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #111111;
+}
+.biomarker-box ul {
+  margin: 0.8mm 0 1mm;
+  padding-left: 4.5mm;
+  font-size: 8pt;
+  line-height: 1.4;
+}
+.biomarker-box li {
+  margin: 0.5mm 0;
+}
+.biomarker-box .bm-alert {
+  font-size: 8pt;
+  font-weight: 700;
+  margin: 0.8mm 0;
+}
+.biomarker-box .bm-note {
+  font-size: 7.3pt;
+  color: #444444;
+  margin-top: 1mm;
+  line-height: 1.35;
+}
+.ref-item {
+  display: grid;
+  grid-template-columns: 7.5mm 1fr;
+  gap: 1mm;
+  margin: 1.5mm 0;
+  font-size: 8pt;
+  line-height: 1.38;
+  break-inside: avoid;
+}
+.ref-item .ref-meta { color: #333333; font-size: 7.5pt; margin-top: 0.4mm; }
+a.ref-link {
+  color: #111111;
+  font-family: Consolas, 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 7.8pt;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<article class="a4-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>肺癌基因组亚型辅助判读报告</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-032</b></span><span>记录事件　13 项（12 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<div class="hero-summary">
+  <div class="hero-left">
+    <div class="lbl">模型首选亚型</div>
+    <div class="subtype-main">肺腺癌<span class="subtype-abbr">LUAD</span></div>
+    <div class="conf-line">校准置信度　<b>95.2%</b></div>
+    <div class="decision-line">模型状态：通过报告阈值</div>
+    <div class="risk-box alert">建议结合病理复核 · 独立分型证据有限</div>
+  </div>
+  <div class="hero-right">
+    <div class="bars-title">三分类模型输出</div>
+    <div class="bar-row"><span>肺腺癌　LUAD</span><div class="bar-track"><div class="bar-ink" style="width:86.93%"></div></div><b>86.9%</b></div><div class="bar-row"><span>肺鳞癌　LUSC</span><div class="bar-track"><div class="bar-ink" style="width:5.46%"></div></div><b>5.5%</b></div><div class="bar-row"><span>小细胞肺癌　SCLC</span><div class="bar-track"><div class="bar-ink" style="width:7.61%"></div></div><b>7.6%</b></div>
+  </div>
+</div>
+<p class="small-note">校准置信度为模型基于历史校准资料估计的首选判断正确概率，与三类模型输出分列。模型通过阈值与独立证据建议复核可以同时成立；证据审核不改写模型输出。</p>
+    
+<h2><b>01</b>模型判读与独立证据对照</h2>
+<p><strong class="lead">模型判读</strong>CLADE 模型首选 LUAD（86.9%），次选 SCLC（7.6%），校准置信度 95.2%，已达报告阈值。分子信号有限但谱系方向一致；该分型不排除其他亚型，宜以组织形态学与免疫组化为主导。</p>
+<p><strong class="lead">独立证据</strong>独立文献仅 EGFR p.L858R 提供位点级支持：EGFR 突变富集于腺癌、鳞癌为 0，但未纳入 SCLC；其余位点多仅有基因层面或治疗学证据，缺乏反证不等于支持，且无 SCLC 亚型鉴别证据。</p>
+<p><strong class="lead">鉴别与共检出</strong>EGFR p.L858R 为强正向；TP53 p.C135Y、EGFR p.L718Q 等多为小幅负向；MSH4 p.R886K、PARK2 p.V3L 未编码；EGFR 双突变与 MTAP 缺失仅共检出（非协同）。</p>
+    
+<h2><b>02</b>关键分子证据</h2>
+<table class="key-evidence-table"><thead><tr>
+  <th style="width:24%">分子事件（附录编号）</th>
+  <th style="width:14%">模型方向</th>
+  <th style="width:17%">文献证据</th>
+  <th>病例含义与证据限制</th>
+</tr></thead><tbody><tr>
+      <td><b>EGFR p.L858R</b> <span class="eid-badge">(A02)</span></td>
+      <td>支持首选<span class="subtag">逐项删除</span></td>
+      <td>支持首选<span class="subtag">位点级 · 诊断</span></td>
+      <td>逐项删除分差明显正向，移除后首选优势大幅缩小；文献示 EGFR 突变富集于腺癌、鳞癌为 0，未纳入 SCLC，属位点级诊断支持。<sup class="cites">[1]</sup><span class="subtag">适用人群：中国 NSCLC 手术人群（腺癌、大细胞癌、鳞癌）</span></td>
+    </tr><tr>
+      <td><b>EGFR p.L718Q</b> <span class="eid-badge">(A01)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>证据不足<span class="subtag">位点级 · 仅治疗/预后</span></td>
+      <td>逐项删除分差为负，移除后首选优势反而扩大；文献仅为第三代 TKI 耐药与阿法替尼敏感性等治疗学证据，不构成亚型诊断依据。<sup class="cites">[2]</sup><span class="subtag">适用人群：EGFR 突变阳性肺腺癌，第三代 TKI 耐药后（病例报告）</span></td>
+    </tr><tr>
+      <td><b>TP53 p.C135Y</b> <span class="eid-badge">(A11)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>本例负向逐项删除分差最大；TP53 突变在 LUAD 与 LUSC 均常见，属基因层面非特异证据，且无 SCLC 亚型鉴别证据。<sup class="cites">[3]</sup><span class="subtag">适用人群：TCGA/CPTAC 非小细胞肺癌队列（腺癌与鳞癌）</span></td>
+    </tr><tr>
+      <td><b>MTAP 缺失（拷贝数缺失）</b> <span class="eid-badge">(A13)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>逐项删除分差为小幅负向；MTAP 缺失在腺癌与鳞癌均可出现，属非特异分布且未报告 SCLC；证据仅对应缺失方向，不适用于扩增。<sup class="cites">[4]</sup><span class="subtag">适用人群：晚期非小细胞肺癌综合基因组检测队列（腺癌与鳞癌）</span></td>
+    </tr><tr>
+      <td><b>EGFR 双突变伴 MTAP 缺失</b> <span class="eid-badge">(A01, A02, A13)</span></td>
+      <td>共检出<span class="subtag">仅共检出</span></td>
+      <td>无亚型特异性<span class="subtag">组合级 · 仅治疗/预后</span></td>
+      <td>仅同标本共检出，无显式交互或功能协同证据；文献亦仅报告共检出频率，未涉及本例具体位点与组织学亚型鉴别。<sup class="cites">[5]</sup><span class="subtag">适用人群：EGFR 突变型 NSCLC 综合基因组检测队列</span></td>
+    </tr></tbody></table>
+    
+<h2><b>03</b>复核要点与资料局限</h2>
+<ol class="review-list"><li>独立分型证据有限，建议病理复核：请核查样本肿瘤细胞含量、panel 覆盖范围及未检模态（未知≠阴性），并以组织形态学与免疫组化作为主导判读依据。</li><li>EGFR p.L858R 为唯一强支持项，但其文献未纳入 SCLC，故目前无 SCLC 相关亚型鉴别证据；该支持不支持外推为排除其他亚型。</li><li>TP53 p.C135Y、EGFR p.L718Q 等多位点逐项删除分差为小幅负向，提示当前分子信号偏弱，不代表否定任何亚型。</li><li>EGFR p.L718Q 的文献证据仅为 TKI 耐药治疗学信息，不得用作亚型诊断或用药依据；EGFR 双突变伴 MTAP 缺失仅属共检出，不能视为协同。</li></ol>
+<p><strong class="lead">定向 IHC 核对</strong>腺癌谱系（LUAD）：TTF-1 / Napsin A；神经内分泌谱系（SCLC）：INSM1 / Synaptophysin / Chromogranin A / Ki-67</p>
+<p><strong class="lead">资料局限</strong>未提供完整基因清单、测序深度、VAF、转录本编号与阴性核实记录；未列出项目不可推定为阴性。多数位点仅有基因层面或治疗学文献，不可外推为位点级诊断证据。</p>
+<div class="biomarker-box">
+  <div class="bm-head">临床可靶向驱动位点背景（严格独立于上方亚型分型）</div>
+  <p style="font-size:8pt;margin:0.6mm 0 0.8mm;">检出经典 I 级可靶向驱动位点（EGFR p.L858R），同时存在伴随警示项，请重点核查下方位点分层。</p>
+  <div class="bm-alert">警示：经典敏感位点合并耐药相关变异（EGFR p.L718Q）</div>
+  <ul><li><b>EGFR p.L858R</b> <span class="eid-badge">(A02)</span> — 经典 I 级可靶向突变（临床常称“黄金突变”）：Erlotinib / Gefitinib / Afatinib / Dacomitinib（EGFR 酪氨酸激酶抑制剂） [CIViC AID5 Tier I-A, CIViC AID105 Tier I-A]</li><li><b>EGFR p.L718Q</b> <span class="eid-badge">(A01)</span> — 三代 EGFR-TKI 耐药相关位点：Osimertinib 耐药相关（须结合既往 TKI 用药史） [CIViC EID8052 Level C]</li></ul>
+  <div class="bm-note">本栏仅基于精确变异位点与类型提供指南可靶向生物标志物分层背景，严格独立于上方组织学亚型分型证据，不替代组织病理确诊与分期评估；是否单药靶向或联合手术、放化疗及免疫治疗，须由临床结合分期（I–IV 期）、体能状态、既往用药史及 MDT 综合决定。</div>
+</div>
+<div class="disclaimer">本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。</div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-032 &nbsp;/&nbsp; 01 &middot; 02</b></div>
+</article>
+<article class="a4-sheet appendix-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>附录　病例原始记录与证据来源</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-032</b></span><span>记录事件　13 项（12 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<h2><b>04</b>原始资料所列全部变异　/　12 个基因，13 条记录</h2>
+<table class="raw-events-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:16%">基因</th>
+  <th style="width:13%">类别</th>
+  <th style="width:27%">原始变异记录</th>
+  <th style="width:22%">蛋白/变异描述</th>
+  <th style="width:13%">模型编码</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td><b><i>EGFR</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EGFR_p.L718Q</td>
+      <td>p.L718Q</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td><b><i>EGFR</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EGFR_p.L858R</td>
+      <td>p.L858R</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td><b><i>EPAS1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EPAS1_p.Q591H</td>
+      <td>p.Q591H</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td><b><i>EPHA3</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EPHA3_p.L901F</td>
+      <td>p.L901F</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td><b><i>MSH4</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">MSH4_p.R886K</td>
+      <td>p.R886K</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td><b><i>MUC16</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">MUC16_p.A3523V</td>
+      <td>p.A3523V</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td><b><i>PARK2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">PARK2_p.V3L</td>
+      <td>p.V3L</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td><b><i>RHBDF2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">RHBDF2_p.R478Q</td>
+      <td>p.R478Q</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td><b><i>SHOC2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SHOC2_p.L444I</td>
+      <td>p.L444I</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td><b><i>SRC</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SRC_p.D94V</td>
+      <td>p.D94V</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td><b><i>TP53</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53_p.C135Y</td>
+      <td>p.C135Y</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td><b><i>WRN</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">WRN_p.splice</td>
+      <td>p.splice</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td><b><i>MTAP</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr></tbody></table>
+<p class="small-note">本次资料共列出 13 条原始事件（涉及 12 个基因）；经逐事件模型词表核验，其中 11 条进入模型编码，2 条未进入模型编码。 未提供完整检测基因清单、VAF、测序深度、拷贝数倍数、融合断点或转录本编号；未列出项目状态未知，不推定为阴性。</p>
+    
+<h2><b>05</b>正文解读与逐项删除分差对照</h2>
+<table class="xref-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:25%">原始记录</th>
+  <th style="width:32%">首页对应条目</th>
+  <th style="width:22%">逐项删除分差</th>
+  <th style="width:12%">文献编号</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td class="mono">EGFR_p.L718Q</td>
+      <td>EGFR p.L718Q；EGFR 双突变伴 MTAP 缺失</td>
+      <td><span class="mono">-0.074</span></td>
+      <td class="mono">[2] [5]</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td class="mono">EGFR_p.L858R</td>
+      <td>EGFR p.L858R；EGFR 双突变伴 MTAP 缺失</td>
+      <td><span class="mono">+1.694</span></td>
+      <td class="mono">[1] [5]</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td class="mono">EPAS1_p.Q591H</td>
+      <td>—</td>
+      <td><span class="mono">-0.034</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td class="mono">EPHA3_p.L901F</td>
+      <td>—</td>
+      <td><span class="mono">-0.043</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td class="mono">MSH4_p.R886K</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td class="mono">MUC16_p.A3523V</td>
+      <td>—</td>
+      <td><span class="mono">-0.033</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td class="mono">PARK2_p.V3L</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td class="mono">RHBDF2_p.R478Q</td>
+      <td>—</td>
+      <td><span class="mono">-0.034</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td class="mono">SHOC2_p.L444I</td>
+      <td>—</td>
+      <td><span class="mono">-0.020</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td class="mono">SRC_p.D94V</td>
+      <td>—</td>
+      <td><span class="mono">+0.034</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td class="mono">TP53_p.C135Y</td>
+      <td>TP53 p.C135Y</td>
+      <td><span class="mono">-0.091</span></td>
+      <td class="mono">[3]</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td class="mono">WRN_p.splice</td>
+      <td>—</td>
+      <td><span class="mono">-0.027</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>MTAP 缺失（拷贝数缺失）；EGFR 双突变伴 MTAP 缺失</td>
+      <td><span class="mono">-0.009</span></td>
+      <td class="mono">[4] [5]</td>
+    </tr></tbody></table>
+<p class="small-note">逐项删除分差为完整输入下的 LUAD−SCLC 评分差减去移除该条记录后的评分差（正值表示支持 LUAD 方向，负值表示相对偏向 SCLC；括号内标出对第三类超过 +0.50 的显著正向推动）。未编码或唯一编码事件不计算分差，严禁按零填充。</p>
+    <h2><b>06</b>参考文献与证据核验</h2><div class="ref-item">
+      <b>[1]</b>
+      <div>(2008) [Status of gene mutation and copy number of EGFR in 290 cases of non-small cell lung carcinoma]. Zhonghua Bing Li Xue Za Zhi. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/19094482/">PMID:19094482</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 290 例中国 NSCLC 中 EGFR 突变率在腺癌、大细胞癌与鳞癌分别为 48.4%、16.7% 与 0，且 121 例突变中 92 例为 19 缺失与 L858R。 ｜ 限制: 单一中国队列、仅外显子 19/21 热点检测，未纳入 SCLC。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[2]</b>
+      <div>(2025) Acquired multiple EGFR mutations‑mediated resistance to a third‑generation tyrosine kinase inhibitor in a patient with lung adenocarcinoma who responded to afatinib: A case report and literature review. Oncol Lett. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/39655272/">PMID:39655272</a>
+        <div class="ref-meta">类型: 治疗/药敏 ｜ 支持断言: 该病例报告描述肺腺癌患者并存包括 EGFR L718Q 的多重耐药突变并对他汀类/阿法替尼敏感性不同。 ｜ 限制: 单一病例、仅探讨 TKI 耐药与用药选择，无亚型鉴别对照。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[3]</b>
+      <div>(2024) Unveiling the distinctive variations in multi-omics triggered by TP53 mutation in lung cancer subtypes: An insight from interaction among intratumoral microbiota, tumor microenvironment, and pathology. Comput Biol Chem. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/39531992/">PMID:39531992</a>
+        <div class="ref-meta">类型: 治疗/药敏 ｜ 支持断言: TP53 突变是 NSCLC 最常见突变之一，在肺腺癌与肺鳞癌的发生、发展与预后中均起重要作用。 ｜ 限制: 为基因层面多组学/预后描述，未针对 p.C135Y 位点，也不提供亚型诊断鉴别。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[4]</b>
+      <div>(2023) Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency. Cancer Med. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/35747993/">PMID:35747993</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 29,379 例晚期 NSCLC 中 13.4% 存在 MTAP 缺失，分布于腺癌 59%、鳞癌 22% 及其他亚型。 ｜ 限制: 晚期检测队列、以治疗与合成致死为导向，频率分布不能用于亚型鉴别，且未涉及 SCLC。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[5]</b>
+      <div>(2026) MTAP loss is frequent in oncogene-driven NSCLC and may confer sensitivity to combined PRMT5 inhibitors and targeted therapies. Ann Oncol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/41833902/">PMID:41833902</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在逾 13,000 例 NSCLC 中 MTAP 缺失在 EGFR 突变型 NSCLC 为 NGS 17%–24%、IHC 24%–29%，且 98% 伴 CDKN2A 共缺失。 ｜ 限制: 为共检出频率与 PRMT5 治疗导向研究，未涉及 EGFR L718Q/L858R 具体位点，也无组织学亚型鉴别。</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-032 &nbsp;/&nbsp; 02 &middot; 02</b></div>
+</article>
+</body>
+</html>

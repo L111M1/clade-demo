@@ -1,0 +1,380 @@
+{
+  "case_uid": "AR-002",
+  "assay_view": "SNV_INDEL_AMP_DEL",
+  "assay_scope_summary_zh": "本例资料包含点突变/小片段插入缺失、拷贝数扩增与拷贝数缺失记录（未提供基因融合检测结果及完整 panel 范围，未列出项目按未知处理）",
+  "assay_scope_summary_en": "Provided records cover SNV/indel, copy-number amplification, and copy-number deletion; gene fusions and complete panel coverage are unavailable and treated as unknown.",
+  "assay_limitations_zh": "未提供基因融合（如 ALK/RET/ROS1 等）检测结果，且缺少完整检测基因清单、测序深度、VAF、拷贝数倍数及克隆归属信息；未列出项目状态未知，不可推定为阴性。",
+  "assay_limitations_en": "Gene fusion testing (e.g., ALK/RET/ROS1), complete panel coverage, sequencing depth, VAF, exact copy-number ratios, and clonality were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+  "events": [
+    {
+      "event_id": "A01",
+      "modality": "SNV_INDEL",
+      "gene": "ATRX",
+      "partner_genes": [
+        "ATRX"
+      ],
+      "detail": "p.R418L",
+      "raw_record": "ATRX_p.R418L"
+    },
+    {
+      "event_id": "A02",
+      "modality": "SNV_INDEL",
+      "gene": "BCOR",
+      "partner_genes": [
+        "BCOR"
+      ],
+      "detail": "p.Q430K",
+      "raw_record": "BCOR_p.Q430K"
+    },
+    {
+      "event_id": "A03",
+      "modality": "SNV_INDEL",
+      "gene": "DIS3",
+      "partner_genes": [
+        "DIS3"
+      ],
+      "detail": "p.A768P",
+      "raw_record": "DIS3_p.A768P"
+    },
+    {
+      "event_id": "A04",
+      "modality": "SNV_INDEL",
+      "gene": "EPHB1",
+      "partner_genes": [
+        "EPHB1"
+      ],
+      "detail": "p.S576C",
+      "raw_record": "EPHB1_p.S576C"
+    },
+    {
+      "event_id": "A05",
+      "modality": "SNV_INDEL",
+      "gene": "ETV6",
+      "partner_genes": [
+        "ETV6"
+      ],
+      "detail": "p.Y344C",
+      "raw_record": "ETV6_p.Y344C"
+    },
+    {
+      "event_id": "A06",
+      "modality": "SNV_INDEL",
+      "gene": "FH",
+      "partner_genes": [
+        "FH"
+      ],
+      "detail": "p.S351P",
+      "raw_record": "FH_p.S351P"
+    },
+    {
+      "event_id": "A07",
+      "modality": "SNV_INDEL",
+      "gene": "KEAP1",
+      "partner_genes": [
+        "KEAP1"
+      ],
+      "detail": "p.R320W",
+      "raw_record": "KEAP1_p.R320W"
+    },
+    {
+      "event_id": "A08",
+      "modality": "SNV_INDEL",
+      "gene": "MED12",
+      "partner_genes": [
+        "MED12"
+      ],
+      "detail": "p.E237*",
+      "raw_record": "MED12_p.E237*"
+    },
+    {
+      "event_id": "A09",
+      "modality": "SNV_INDEL",
+      "gene": "MGA",
+      "partner_genes": [
+        "MGA"
+      ],
+      "detail": "p.K1953*",
+      "raw_record": "MGA_p.K1953*"
+    },
+    {
+      "event_id": "A10",
+      "modality": "SNV_INDEL",
+      "gene": "NTRK3",
+      "partner_genes": [
+        "NTRK3"
+      ],
+      "detail": "p.Q177L",
+      "raw_record": "NTRK3_p.Q177L"
+    },
+    {
+      "event_id": "A11",
+      "modality": "SNV_INDEL",
+      "gene": "PMS1",
+      "partner_genes": [
+        "PMS1"
+      ],
+      "detail": "p.E911A",
+      "raw_record": "PMS1_p.E911A"
+    },
+    {
+      "event_id": "A12",
+      "modality": "SNV_INDEL",
+      "gene": "RB1",
+      "partner_genes": [
+        "RB1"
+      ],
+      "detail": "p.splice_site",
+      "raw_record": "RB1_p.splice_site"
+    },
+    {
+      "event_id": "A13",
+      "modality": "SNV_INDEL",
+      "gene": "SDHD",
+      "partner_genes": [
+        "SDHD"
+      ],
+      "detail": "p.H116R",
+      "raw_record": "SDHD_p.H116R"
+    },
+    {
+      "event_id": "A14",
+      "modality": "SNV_INDEL",
+      "gene": "SETD2",
+      "partner_genes": [
+        "SETD2"
+      ],
+      "detail": "p.R2122G",
+      "raw_record": "SETD2_p.R2122G"
+    },
+    {
+      "event_id": "A15",
+      "modality": "SNV_INDEL",
+      "gene": "SOCS1",
+      "partner_genes": [
+        "SOCS1"
+      ],
+      "detail": "p.R181H",
+      "raw_record": "SOCS1_p.R181H"
+    },
+    {
+      "event_id": "A16",
+      "modality": "SNV_INDEL",
+      "gene": "TP53BP1",
+      "partner_genes": [
+        "TP53BP1"
+      ],
+      "detail": "p.R1243S",
+      "raw_record": "TP53BP1_p.R1243S"
+    },
+    {
+      "event_id": "A17",
+      "modality": "SNV_INDEL",
+      "gene": "TP53",
+      "partner_genes": [
+        "TP53"
+      ],
+      "detail": "p.L35Ffs*8",
+      "raw_record": "TP53_p.L35Ffs*8"
+    },
+    {
+      "event_id": "A18",
+      "modality": "CNV_AMP",
+      "gene": "ATR",
+      "partner_genes": [
+        "ATR"
+      ],
+      "detail": "Amplification",
+      "raw_record": "ATR (CNV_AMP)"
+    },
+    {
+      "event_id": "A19",
+      "modality": "CNV_AMP",
+      "gene": "BCL6",
+      "partner_genes": [
+        "BCL6"
+      ],
+      "detail": "Amplification",
+      "raw_record": "BCL6 (CNV_AMP)"
+    },
+    {
+      "event_id": "A20",
+      "modality": "CNV_AMP",
+      "gene": "CCND1",
+      "partner_genes": [
+        "CCND1"
+      ],
+      "detail": "Amplification",
+      "raw_record": "CCND1 (CNV_AMP)"
+    },
+    {
+      "event_id": "A21",
+      "modality": "CNV_AMP",
+      "gene": "DCUN1D1",
+      "partner_genes": [
+        "DCUN1D1"
+      ],
+      "detail": "Amplification",
+      "raw_record": "DCUN1D1 (CNV_AMP)"
+    },
+    {
+      "event_id": "A22",
+      "modality": "CNV_AMP",
+      "gene": "EIF4A2",
+      "partner_genes": [
+        "EIF4A2"
+      ],
+      "detail": "Amplification",
+      "raw_record": "EIF4A2 (CNV_AMP)"
+    },
+    {
+      "event_id": "A23",
+      "modality": "CNV_AMP",
+      "gene": "EPHB1",
+      "partner_genes": [
+        "EPHB1"
+      ],
+      "detail": "Amplification",
+      "raw_record": "EPHB1 (CNV_AMP)"
+    },
+    {
+      "event_id": "A24",
+      "modality": "CNV_AMP",
+      "gene": "FGF19",
+      "partner_genes": [
+        "FGF19"
+      ],
+      "detail": "Amplification",
+      "raw_record": "FGF19 (CNV_AMP)"
+    },
+    {
+      "event_id": "A25",
+      "modality": "CNV_AMP",
+      "gene": "FGF3",
+      "partner_genes": [
+        "FGF3"
+      ],
+      "detail": "Amplification",
+      "raw_record": "FGF3 (CNV_AMP)"
+    },
+    {
+      "event_id": "A26",
+      "modality": "CNV_AMP",
+      "gene": "FGF4",
+      "partner_genes": [
+        "FGF4"
+      ],
+      "detail": "Amplification",
+      "raw_record": "FGF4 (CNV_AMP)"
+    },
+    {
+      "event_id": "A27",
+      "modality": "CNV_AMP",
+      "gene": "FOXL2",
+      "partner_genes": [
+        "FOXL2"
+      ],
+      "detail": "Amplification",
+      "raw_record": "FOXL2 (CNV_AMP)"
+    },
+    {
+      "event_id": "A28",
+      "modality": "CNV_AMP",
+      "gene": "GATA2",
+      "partner_genes": [
+        "GATA2"
+      ],
+      "detail": "Amplification",
+      "raw_record": "GATA2 (CNV_AMP)"
+    },
+    {
+      "event_id": "A29",
+      "modality": "CNV_AMP",
+      "gene": "GSK3B",
+      "partner_genes": [
+        "GSK3B"
+      ],
+      "detail": "Amplification",
+      "raw_record": "GSK3B (CNV_AMP)"
+    },
+    {
+      "event_id": "A30",
+      "modality": "CNV_AMP",
+      "gene": "INPPL1",
+      "partner_genes": [
+        "INPPL1"
+      ],
+      "detail": "Amplification",
+      "raw_record": "INPPL1 (CNV_AMP)"
+    },
+    {
+      "event_id": "A31",
+      "modality": "CNV_AMP",
+      "gene": "MAP3K13",
+      "partner_genes": [
+        "MAP3K13"
+      ],
+      "detail": "Amplification",
+      "raw_record": "MAP3K13 (CNV_AMP)"
+    },
+    {
+      "event_id": "A32",
+      "modality": "CNV_AMP",
+      "gene": "PIK3CA",
+      "partner_genes": [
+        "PIK3CA"
+      ],
+      "detail": "Amplification",
+      "raw_record": "PIK3CA (CNV_AMP)"
+    },
+    {
+      "event_id": "A33",
+      "modality": "CNV_AMP",
+      "gene": "PIK3CB",
+      "partner_genes": [
+        "PIK3CB"
+      ],
+      "detail": "Amplification",
+      "raw_record": "PIK3CB (CNV_AMP)"
+    },
+    {
+      "event_id": "A34",
+      "modality": "CNV_AMP",
+      "gene": "PRKCI",
+      "partner_genes": [
+        "PRKCI"
+      ],
+      "detail": "Amplification",
+      "raw_record": "PRKCI (CNV_AMP)"
+    },
+    {
+      "event_id": "A35",
+      "modality": "CNV_AMP",
+      "gene": "SOX2",
+      "partner_genes": [
+        "SOX2"
+      ],
+      "detail": "Amplification",
+      "raw_record": "SOX2 (CNV_AMP)"
+    },
+    {
+      "event_id": "A36",
+      "modality": "CNV_AMP",
+      "gene": "TP63",
+      "partner_genes": [
+        "TP63"
+      ],
+      "detail": "Amplification",
+      "raw_record": "TP63 (CNV_AMP)"
+    },
+    {
+      "event_id": "A37",
+      "modality": "CNV_AMP",
+      "gene": "WWTR1",
+      "partner_genes": [
+        "WWTR1"
+      ],
+      "detail": "Amplification",
+      "raw_record": "WWTR1 (CNV_AMP)"
+    }
+  ]
+}

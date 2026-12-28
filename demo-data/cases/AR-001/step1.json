@@ -1,0 +1,31 @@
+{
+  "case_uid": "AR-001",
+  "assay_view": "V1_FULL",
+  "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+  "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+  "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+  "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+  "events": [
+    {
+      "event_id": "A01",
+      "modality": "SNV_INDEL",
+      "gene": "JAK1",
+      "partner_genes": [
+        "JAK1"
+      ],
+      "detail": "p.D576N",
+      "raw_record": "JAK1_p.D576N"
+    },
+    {
+      "event_id": "A02",
+      "modality": "FUSION_REPORTED",
+      "gene": "EML4::ALK",
+      "partner_genes": [
+        "EML4",
+        "ALK"
+      ],
+      "detail": "Fusion (EML4::ALK)",
+      "raw_record": "EML4::ALK"
+    }
+  ]
+}

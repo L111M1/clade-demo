@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>肺癌基因组亚型辅助判读报告 - AR-004</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 17mm 16mm;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #111111;
+  background: #ffffff;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.48;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+@media screen {
+  body {
+    background: #e4e6eb;
+    padding: 9mm 0 14mm;
+  }
+  .a4-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 16mm 14mm;
+    background: #ffffff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .a4-sheet:last-child {
+    margin-bottom: 0;
+  }
+}
+@media print {
+  body { background: #ffffff; padding: 0; }
+  .a4-sheet {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    display: block;
+  }
+  .a4-sheet.appendix-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .page-header, .page-footer, .no-print { display: none !important; }
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.8px solid #111111;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+}
+.page-header b {
+  font: bold 13.5pt Georgia, serif;
+  letter-spacing: 2px;
+  color: #111111;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.8px solid #111111;
+  padding-top: 1.8mm;
+  margin-top: 6mm;
+  font-family: Arial, sans-serif;
+  font-size: 8.2pt;
+  color: #111111;
+}
+.page-footer b { font-weight: 700; }
+h1 {
+  text-align: center;
+  margin: 0.5mm 0 3.2mm;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'SimHei', sans-serif;
+  font-size: 15.5pt;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #000000;
+}
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.7px solid #555555;
+  border-bottom: 1.2px solid #111111;
+  padding: 2mm 0;
+  font-size: 8.8pt;
+  margin-bottom: 3.2mm;
+}
+.hero-summary {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 5mm;
+  align-items: center;
+  border-bottom: 1.2px solid #111111;
+  padding: 2.2mm 0 3.2mm;
+  break-inside: avoid;
+}
+.hero-left .lbl { font-size: 8.4pt; color: #444444; }
+.hero-left .subtype-main {
+  font-size: 15.5pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1mm 0 1.4mm;
+  color: #000000;
+}
+.hero-left .subtype-abbr { font-size: 10.5pt; font-weight: 700; margin-left: 2mm; }
+.hero-left .conf-line { font-size: 9pt; margin: 0.8mm 0; }
+.hero-left .decision-line { font-size: 8.2pt; color: #333333; margin: 0.6mm 0 1.4mm; }
+.risk-box {
+  display: inline-block;
+  border: 1px solid #111111;
+  padding: 0.9mm 2.2mm;
+  font-size: 8.1pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.6mm;
+}
+.risk-box.alert { border-width: 1.5px; background: #f2f2f2; }
+.hero-right { border-left: 0.9px solid #888888; padding-left: 4.5mm; }
+.hero-right .bars-title { font-size: 8.8pt; font-weight: 700; margin-bottom: 1.8mm; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 35mm 1fr 12mm;
+  align-items: center;
+  gap: 2mm;
+  margin: 1.3mm 0;
+  font-size: 8.6pt;
+}
+.bar-row b { text-align: right; }
+.bar-track { background: #eaeaea; height: 2.3mm; width: 100%; }
+.bar-ink { background: #141414; height: 100%; }
+.small-note {
+  font-size: 7.8pt;
+  color: #444444;
+  margin: 1.6mm 0 2.4mm;
+  line-height: 1.4;
+}
+h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin: 3.8mm 0 2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  break-after: avoid;
+}
+h2 b { font-family: Georgia, serif; font-size: 10.7pt; }
+h2::after { content: ""; height: 0.7px; flex: 1; background: #555555; }
+p { margin: 1.3mm 0; text-align: justify; overflow-wrap: anywhere; }
+p strong.lead { margin-right: 2.4mm; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  text-align: left;
+  border-top: 1.3px solid #111111;
+  border-bottom: 1.3px solid #111111;
+  margin: 1.4mm 0 2mm;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 1.4mm 1.3mm; vertical-align: top; overflow-wrap: anywhere; }
+th { border-bottom: 0.9px solid #111111; font-weight: 700; background: #ffffff; }
+td { border-top: 0.5px solid #bbbbbb; }
+.mono { font-family: Consolas, 'Courier New', monospace; font-size: 8pt; }
+.subtag { display: block; font-size: 7.4pt; color: #444444; margin-top: 0.4mm; }
+.eid-badge { font-family: Consolas, monospace; font-size: 7.6pt; color: #333333; }
+sup.cites { font-size: 7.2pt; margin-left: 1mm; }
+ol.review-list { margin: 1mm 0 2mm; padding-left: 5mm; }
+ol.review-list li { margin: 0.9mm 0; }
+.disclaimer {
+  margin-top: 2.8mm;
+  padding-top: 1.6mm;
+  border-top: 0.6px dashed #888888;
+  font-size: 7.6pt;
+  color: #444444;
+}
+.biomarker-box {
+  margin: 2.4mm 0 1.8mm;
+  padding: 2mm 2.6mm;
+  border: 0.9px solid #222222;
+  background: #fafafa;
+  break-inside: avoid;
+}
+.biomarker-box .bm-head {
+  font-size: 8.4pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #111111;
+}
+.biomarker-box ul {
+  margin: 0.8mm 0 1mm;
+  padding-left: 4.5mm;
+  font-size: 8pt;
+  line-height: 1.4;
+}
+.biomarker-box li {
+  margin: 0.5mm 0;
+}
+.biomarker-box .bm-alert {
+  font-size: 8pt;
+  font-weight: 700;
+  margin: 0.8mm 0;
+}
+.biomarker-box .bm-note {
+  font-size: 7.3pt;
+  color: #444444;
+  margin-top: 1mm;
+  line-height: 1.35;
+}
+.ref-item {
+  display: grid;
+  grid-template-columns: 7.5mm 1fr;
+  gap: 1mm;
+  margin: 1.5mm 0;
+  font-size: 8pt;
+  line-height: 1.38;
+  break-inside: avoid;
+}
+.ref-item .ref-meta { color: #333333; font-size: 7.5pt; margin-top: 0.4mm; }
+a.ref-link {
+  color: #111111;
+  font-family: Consolas, 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 7.8pt;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<article class="a4-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>肺癌基因组亚型辅助判读报告</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-004</b></span><span>记录事件　31 项（31 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<div class="hero-summary">
+  <div class="hero-left">
+    <div class="lbl">模型首选亚型</div>
+    <div class="subtype-main">肺鳞癌<span class="subtype-abbr">LUSC</span></div>
+    <div class="conf-line">校准置信度　<b>75.3%</b></div>
+    <div class="decision-line">模型状态：通过报告阈值</div>
+    <div class="risk-box alert">建议病理复核 · 存在跨谱系或冲突证据</div>
+  </div>
+  <div class="hero-right">
+    <div class="bars-title">三分类模型输出</div>
+    <div class="bar-row"><span>肺腺癌　LUAD</span><div class="bar-track"><div class="bar-ink" style="width:24.75%"></div></div><b>24.8%</b></div><div class="bar-row"><span>肺鳞癌　LUSC</span><div class="bar-track"><div class="bar-ink" style="width:64.50%"></div></div><b>64.5%</b></div><div class="bar-row"><span>小细胞肺癌　SCLC</span><div class="bar-track"><div class="bar-ink" style="width:10.74%"></div></div><b>10.7%</b></div>
+  </div>
+</div>
+<p class="small-note">校准置信度为模型基于历史校准资料估计的首选判断正确概率，与三类模型输出分列。模型通过阈值与独立证据建议复核可以同时成立；证据审核不改写模型输出。</p>
+    
+<h2><b>01</b>模型判读与独立证据对照</h2>
+<p><strong class="lead">模型判读</strong>CLADE 模型首选 LUSC（64.5%，次选 LUAD 24.8%），置信度 75.3%。TP63 扩增支持首选；RBM10 缺失、SLX4、CCNE1 移除后优势扩大，提示跨谱系冲突。</p>
+<p><strong class="lead">独立证据</strong>独立文献仅见 RAD52 局灶扩增见于 464 例 LUSC 与 TP63 扩增关联鳞状表型，均缺 LUAD/SCLC 对照，不能鉴别；其余事件证据限于基因级，多为治疗/预后或非特异，且无 LUSC 位点级直接支持。</p>
+<p><strong class="lead">鉴别与共检出</strong>各事件均为同标本共检出，无显式交互证据，不构成协同；FGF3/FGF4/FGF19、CCND1、BCL6 等小幅支持首选，ARAF、AKT2 等略偏向次选；无双谱系标志共检出，不提示混合或转化。</p>
+    
+<h2><b>02</b>关键分子证据</h2>
+<table class="key-evidence-table"><thead><tr>
+  <th style="width:24%">分子事件（附录编号）</th>
+  <th style="width:14%">模型方向</th>
+  <th style="width:17%">文献证据</th>
+  <th>病例含义与证据限制</th>
+</tr></thead><tbody><tr>
+      <td><b>RBM10 拷贝数缺失</b> <span class="eid-badge">(A30)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>移除此事件后首选优势扩大，提示其相对偏向 LUAD；文献仅为未分层 NSCLC 队列中缺失频率最高的基因之一，无 LUSC/SCLC 亚型鉴别数据。<sup class="cites">[1] [2]</sup><span class="subtag">适用人群：206 例中国 NSCLC 靶向 NGS 拷贝数描述（未按组织学分层）；230 例肺腺癌分子图谱（突变层面）</span></td>
+    </tr><tr>
+      <td><b>SLX4 p.T537Dfs*39（移码）</b> <span class="eid-badge">(A06)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>证据不足<span class="subtag">基因级 · 不足</span></td>
+      <td>移除该移码事件后首选优势明显扩大，是本例最显著的负向贡献之一；现有文献仅有泛癌截短突变与细胞系药敏数据，无亚型诊断证据。<sup class="cites">[3] [4]</sup><span class="subtag">适用人群：泛癌种生物信息学分析与 NCI-60 细胞系药敏关联研究，无肺癌亚型分层</span></td>
+    </tr><tr>
+      <td><b>CCNE1 拷贝数扩增</b> <span class="eid-badge">(A13)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 仅治疗/预后</span></td>
+      <td>移除后首选优势扩大；文献仅有 SCLC 与神经内分泌肿瘤中的预后或描述性数据，属治疗/预后层面，不能用于亚型鉴别。<sup class="cites">[5] [6]</sup><span class="subtag">适用人群：3,600 例真实世界 SCLC 队列生存分析；320 例神经内分泌肿瘤 ctDNA 队列（非肺癌亚型对照）</span></td>
+    </tr><tr>
+      <td><b>TP63 拷贝数扩增</b> <span class="eid-badge">(A26)</span></td>
+      <td>支持首选<span class="subtag">逐项删除</span></td>
+      <td>支持首选<span class="subtag">基因级 · 诊断</span></td>
+      <td>移除后首选优势缩小，是支持 LUSC 的最大贡献；文献将 SOX2/TP63 扩增列为鳞状表型特征，但缺 LUAD/SCLC 对照，仅属表型描述。<sup class="cites">[7] [8]</sup><span class="subtag">适用人群：泛鳞癌（含 LUSC）分子分型与 59 对 LUSC 增强子/多组学分析，无 LUAD/SCLC 对照</span></td>
+    </tr><tr>
+      <td><b>RAD52 12p13.33 局灶扩增</b> <span class="eid-badge">(A25)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>支持首选<span class="subtag">位点级 · 诊断</span></td>
+      <td>移除后首选优势扩大，与文献方向相反；文献在 464 例 LUSC 中见 12p13.33 位点层面局灶扩增伴表达升高，但无 LUAD/SCLC 对照，不足以独立分型。<sup class="cites">[9]</sup><span class="subtag">适用人群：464 例 LUSC 与 374 例上消化道鳞癌的体细胞拷贝数分析，无 LUAD/SCLC 对照</span></td>
+    </tr><tr>
+      <td><b>TP53 p.H168Lfs*5（移码）</b> <span class="eid-badge">(A07)</span></td>
+      <td>支持首选<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>移除后首选优势缩小，方向同时偏向 LUSC 与 SCLC；但 p53 突变在腺癌与鳞癌中同样常见，SCLC 亦非全部伴 TP53 失活，属无鉴别力事件。<sup class="cites">[10] [11]</sup><span class="subtag">适用人群：38 例初治 NSCLC（19 例腺癌、19 例鳞癌）与 SCLC 的 RB1/TP53 共失活队列研究</span></td>
+    </tr></tbody></table>
+    
+<h2><b>03</b>复核要点与资料局限</h2>
+<ol class="review-list"><li>以 HE 形态与定向 IHC（TTF-1/Napsin A 对 p40、CK5/6）为主导判读，排除腺鳞癌或复合/转化型肿瘤。</li><li>核查肿瘤细胞含量、panel 覆盖范围与未检模态；未列出项目状态未知，不能视为阴性。</li><li>RBM10 缺失、SLX4 截短与 CCNE1 扩增在逐项删除中均偏向次选，为跨谱系冲突的主要来源。</li><li>冻结文献整体缺乏 LUSC 直接支持，多数事件亦无 SCLC 相关亚型鉴别证据，不宜仅凭分子结果定型。</li></ol>
+<p><strong class="lead">定向 IHC 核对</strong>腺癌谱系（LUAD）：TTF-1 / Napsin A；鳞癌谱系（LUSC）：p40 / CK5/6</p>
+<p><strong class="lead">资料局限</strong>未提供基因融合检测、完整 panel 清单、测序深度、VAF、拷贝数倍数与克隆归属，未列出项目状态未知（不可视为阴性）；检索基于摘要快照，部分事件为基因级或本地受限匹配。</p>
+
+<div class="disclaimer">本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。</div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-004 &nbsp;/&nbsp; 01 &middot; 02</b></div>
+</article>
+<article class="a4-sheet appendix-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>附录　病例原始记录与证据来源</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-004</b></span><span>记录事件　31 项（31 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<h2><b>04</b>原始资料所列全部变异　/　31 个基因，31 条记录</h2>
+<table class="raw-events-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:16%">基因</th>
+  <th style="width:13%">类别</th>
+  <th style="width:27%">原始变异记录</th>
+  <th style="width:22%">蛋白/变异描述</th>
+  <th style="width:13%">模型编码</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td><b><i>KIT</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">KIT_p.splice_site</td>
+      <td>p.splice_site</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td><b><i>MITF</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">MITF_p.A38S</td>
+      <td>p.A38S</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td><b><i>NEGR1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">NEGR1_p.M48K</td>
+      <td>p.M48K</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td><b><i>NOTCH3</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">NOTCH3_p.G385V</td>
+      <td>p.G385V</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td><b><i>RECQL4</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">RECQL4_p.A34V</td>
+      <td>p.A34V</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td><b><i>SLX4</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">SLX4_p.T537Dfs*39</td>
+      <td>p.T537Dfs*39</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td><b><i>TP53</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53_p.H168Lfs*5</td>
+      <td>p.H168Lfs*5</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td><b><i>WHSC1L1</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">WHSC1L1_p.Q493del</td>
+      <td>p.Q493del</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td><b><i>AKT2</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">AKT2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td><b><i>BCL6</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">BCL6 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td><b><i>CCND1</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CCND1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td><b><i>CCND2</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CCND2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td><b><i>CCNE1</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CCNE1 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A14</td>
+      <td><b><i>CDKN1B</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CDKN1B (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A15</td>
+      <td><b><i>CEBPA</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CEBPA (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A16</td>
+      <td><b><i>CRKL</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CRKL (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A17</td>
+      <td><b><i>EIF4A2</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">EIF4A2 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A18</td>
+      <td><b><i>ETV6</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">ETV6 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A19</td>
+      <td><b><i>FGF19</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">FGF19 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A20</td>
+      <td><b><i>FGF3</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">FGF3 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A21</td>
+      <td><b><i>FGF4</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">FGF4 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A22</td>
+      <td><b><i>KDM5A</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">KDM5A (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A23</td>
+      <td><b><i>KMT2B</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">KMT2B (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A24</td>
+      <td><b><i>MAP3K13</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">MAP3K13 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A25</td>
+      <td><b><i>RAD52</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">RAD52 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A26</td>
+      <td><b><i>TP63</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">TP63 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A27</td>
+      <td><b><i>ARAF</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">ARAF (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A28</td>
+      <td><b><i>FGFR3</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">FGFR3 (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A29</td>
+      <td><b><i>GATA1</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">GATA1 (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A30</td>
+      <td><b><i>RBM10</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">RBM10 (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A31</td>
+      <td><b><i>WHSC1</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">WHSC1 (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>未编码</td>
+    </tr></tbody></table>
+<p class="small-note">本次资料共列出 31 条原始事件（涉及 31 个基因）；经逐事件模型词表核验，其中 26 条进入模型编码，5 条未进入模型编码。 未提供完整检测基因清单、VAF、测序深度、拷贝数倍数、融合断点或转录本编号；未列出项目状态未知，不推定为阴性。</p>
+    
+<h2><b>05</b>正文解读与逐项删除分差对照</h2>
+<table class="xref-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:25%">原始记录</th>
+  <th style="width:32%">首页对应条目</th>
+  <th style="width:22%">逐项删除分差</th>
+  <th style="width:12%">文献编号</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td class="mono">KIT_p.splice_site</td>
+      <td>—</td>
+      <td><span class="mono">+0.015</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td class="mono">MITF_p.A38S</td>
+      <td>—</td>
+      <td><span class="mono">-0.019</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td class="mono">NEGR1_p.M48K</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td class="mono">NOTCH3_p.G385V</td>
+      <td>—</td>
+      <td><span class="mono">+0.083</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td class="mono">RECQL4_p.A34V</td>
+      <td>—</td>
+      <td><span class="mono">+0.028</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td class="mono">SLX4_p.T537Dfs*39</td>
+      <td>SLX4 p.T537Dfs*39（移码）</td>
+      <td><span class="mono">-0.411</span></td>
+      <td class="mono">[3] [4]</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td class="mono">TP53_p.H168Lfs*5</td>
+      <td>TP53 p.H168Lfs*5（移码）</td>
+      <td><span class="mono">+0.373</span></td>
+      <td class="mono">[10] [11]</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td class="mono">WHSC1L1_p.Q493del</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td class="mono">AKT2 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.047</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A10</td>
+      <td class="mono">BCL6 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.200</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A11</td>
+      <td class="mono">CCND1 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.349</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A12</td>
+      <td class="mono">CCND2 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.005</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A13</td>
+      <td class="mono">CCNE1 (CNV_AMP)</td>
+      <td>CCNE1 拷贝数扩增</td>
+      <td><span class="mono">-0.150</span></td>
+      <td class="mono">[5] [6]</td>
+    </tr><tr>
+      <td class="mono">A14</td>
+      <td class="mono">CDKN1B (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.087</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A15</td>
+      <td class="mono">CEBPA (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.048</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A16</td>
+      <td class="mono">CRKL (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.016</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A17</td>
+      <td class="mono">EIF4A2 (CNV_AMP)</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A18</td>
+      <td class="mono">ETV6 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.021</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A19</td>
+      <td class="mono">FGF19 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.103</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A20</td>
+      <td class="mono">FGF3 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.225</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A21</td>
+      <td class="mono">FGF4 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.116</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A22</td>
+      <td class="mono">KDM5A (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.055</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A23</td>
+      <td class="mono">KMT2B (CNV_AMP)</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A24</td>
+      <td class="mono">MAP3K13 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.234</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A25</td>
+      <td class="mono">RAD52 (CNV_AMP)</td>
+      <td>RAD52 12p13.33 局灶扩增</td>
+      <td><span class="mono">-0.089</span></td>
+      <td class="mono">[9]</td>
+    </tr><tr>
+      <td class="mono">A26</td>
+      <td class="mono">TP63 (CNV_AMP)</td>
+      <td>TP63 拷贝数扩增</td>
+      <td><span class="mono">+0.847</span></td>
+      <td class="mono">[7] [8]</td>
+    </tr><tr>
+      <td class="mono">A27</td>
+      <td class="mono">ARAF (CNV_DEL)</td>
+      <td>—</td>
+      <td><span class="mono">-0.137</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A28</td>
+      <td class="mono">FGFR3 (CNV_DEL)</td>
+      <td>—</td>
+      <td><span class="mono">+0.277</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A29</td>
+      <td class="mono">GATA1 (CNV_DEL)</td>
+      <td>—</td>
+      <td><span class="mono">-0.024</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A30</td>
+      <td class="mono">RBM10 (CNV_DEL)</td>
+      <td>RBM10 拷贝数缺失</td>
+      <td><span class="mono">-1.000</span><span class="subtag">(LUAD +0.570)</span></td>
+      <td class="mono">[1] [2]</td>
+    </tr><tr>
+      <td class="mono">A31</td>
+      <td class="mono">WHSC1 (CNV_DEL)</td>
+      <td>—</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">—</td>
+    </tr></tbody></table>
+<p class="small-note">逐项删除分差为完整输入下的 LUSC−LUAD 评分差减去移除该条记录后的评分差（正值表示支持 LUSC 方向，负值表示相对偏向 LUAD；括号内标出对第三类超过 +0.50 的显著正向推动）。未编码或唯一编码事件不计算分差，严禁按零填充。</p>
+    <h2><b>06</b>参考文献与证据核验</h2><div class="ref-item">
+      <b>[1]</b>
+      <div>(2021) Targeted next-generation sequencing for cancer-associated gene mutation and copy number detection in 206 patients with non-small-cell lung cancer. Bioengineered. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/33629637/">PMID:33629637</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在206例中国NSCLC的拷贝数分析中，BCORL1与ARAF表现为最高频的拷贝数扩增，提示该队列中ARAF方向为扩增而非缺失。 ｜ 限制: 为泛NSCLC队列、未按LUAD/LUSC/SCLC分层，且未给出ARAF缺失频次；扩增证据不可外推至本例缺失事件。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[2]</b>
+      <div>(2014) Comprehensive molecular profiling of lung adenocarcinoma. Nature. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/25079552/">PMID:25079552</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 230 例手术切除肺腺癌的分子图谱显示 RBM10 突变在男性中更常见（属突变层面发现）。 ｜ 限制: 仅为 LUAD 且为突变层面结果，不能套用于拷贝数缺失；无亚型鉴别分析。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[3]</b>
+      <div>(2024) In silico analysis of several frequent SLX4 mutations appearing in human cancers. MicroPubl Biol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/38828439/">PMID:38828439</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 基于 COSMIC 的泛癌种分析显示 SLX4 突变几乎见于所有癌种，且多为截短蛋白的突变，属生物信息学层面的基因级观察。 ｜ 限制: 仅计算机模拟分析、泛癌种覆盖，未按肺癌亚型分层，未验证本例移码位点。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[4]</b>
+      <div>(2015) Alterations of DNA repair genes in the NCI-60 cell lines and their predictive value for anticancer drug activity. DNA Repair (Amst). <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/25758781/">PMID:25758781</a>
+        <div class="ref-meta">类型: 治疗/药敏 ｜ 支持断言: 在 NCI-60 细胞系中，SLX4（FANCP/BTBD12）缺陷与 DNA 合成及拓扑异构酶抑制剂敏感性显著相关，属药物敏感性（治疗）证据。 ｜ 限制: 细胞系药物敏感性关联研究，非组织学亚型诊断证据，未涉及本例移码位点或肺癌三亚型。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[5]</b>
+      <div>(2023) Integrative Analysis of a Large Real-World Cohort of Small Cell Lung Cancer Identifies Distinct Genetic Subtypes and Insights into Histologic Transformation. Cancer Discov. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/37062002/">PMID:37062002</a>
+        <div class="ref-meta">类型: 预后 ｜ 支持断言: 在 3,600 例真实世界小细胞肺癌病例中，CCNE1 扩增与总生存降低相关，而 4q12 基因扩增与总生存改善相关。 ｜ 限制: 为真实世界队列的预后关联分析，非组织学鉴别研究，且未涉及 LUAD/LUSC 中的 CCNE1 扩增。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[6]</b>
+      <div>(2020) Blood-based next-generation sequencing analysis of neuroendocrine neoplasms. Oncotarget. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/32477464/">PMID:32477464</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在 320 例神经内分泌肿瘤患者的 338 份血浆 ctDNA 样本中，CCNE1 改变见于 28 例（10%）。 ｜ 限制: 队列以胰腺 NET 与胃肠 NEC 为主，仅含 21 例肺大细胞神经内分泌癌，未区分扩增与序列改变，属液体活检可行性研究。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[7]</b>
+      <div>(2023) A pan-cancer analysis shows immunoevasive characteristics in NRF2 hyperactive squamous malignancies. Redox Biol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/36867945/">PMID:36867945</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在肺等鳞状恶性肿瘤中，NRF2高活性分子表型以SOX2/TP63扩增、TP53突变和CDKN2A缺失为组成特征，提示TP63扩增与鳞状分化表型相关。 ｜ 限制: 为泛鳞癌分子分型研究，跨器官比较鳞癌与非鳞癌（未单列LUAD/SCLC对照组），属表型描述而非诊断性能评估，且扩增为SOX2/TP63区域并列陈述。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[8]</b>
+      <div>(2025) Enhancer Reprogramming Reveals the Tumorigenic Role of PTPRZ1 in Lung Squamous Cell Carcinoma. Adv Sci (Weinh). <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/40899632/">PMID:40899632</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在59对LUSC肿瘤与癌旁组织中，肿瘤特异性增强子富集SOX2、TP63、KLF5、GRHL2等主控转录因子，提示TP63参与LUSC的鳞系转录网络。 ｜ 限制: 仅表观/转录层面，未检测TP63拷贝数扩增，不能作为TP63扩增证据，且无LUAD/SCLC对照。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[9]</b>
+      <div>(2015) The 12p13.33/RAD52 locus and genetic susceptibility to squamous cell cancers of upper aerodigestive tract. PLoS One. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/25793373/">PMID:25793373</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在上消化道鳞癌（n=374）与肺鳞癌（n=464）肿瘤中，12p13.33/RAD52位点被鉴定为显著体细胞局灶拷贝数扩增（LUSC q=0.007）并与RAD52表达升高相关。 ｜ 限制: 为易感位点与肿瘤发生学研究，只报告LUSC与上消化道鳞癌，未设LUAD或SCLC对照，也未评估诊断性能；扩增为位点层面（含多个基因）而非RAD52单基因验证。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[10]</b>
+      <div>(1999) Inactivation of the INK4A/ARF locus frequently coexists with TP53 mutations in non-small cell lung cancer. Oncogene. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/10557071/">PMID:10557071</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在 38 例 NSCLC（其中 19 例腺癌、19 例鳞癌）中，p53 突变见于 18 例（47%）并与 p16/p14ARF 失活常并存，提示 TP53 失活覆盖腺癌与鳞癌两型。 ｜ 限制: 小样本组织水平突变分析，未按组织学亚型分别报告突变频率，未涉及 p.H168Lfs*5 位点，摘要亦未报告 SCLC 数据。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[11]</b>
+      <div>(2025) Chromothripsis-Mediated Small Cell Lung Carcinoma. Cancer Discov. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/39185963/">PMID:39185963</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: SCLC 典型伴随烟草暴露与 RB1、TP53 失活，但存在不伴 RB1/TP53 共失活的非典型 SCLC 亚群，提示 TP53 失活并非鉴别全部 SCLC 的充分标志。 ｜ 限制: 研究聚焦非典型 SCLC 亚群，属基因组/病理学描述，未涉及 p.H168Lfs*5 位点，也未提供 LUAD 或 LUSC 的直接对照频率。</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-004 &nbsp;/&nbsp; 02 &middot; 02</b></div>
+</article>
+</body>
+</html>

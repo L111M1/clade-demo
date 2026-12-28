@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>肺癌基因组亚型辅助判读报告 - AR-003</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 17mm 16mm;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #111111;
+  background: #ffffff;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.48;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+@media screen {
+  body {
+    background: #e4e6eb;
+    padding: 9mm 0 14mm;
+  }
+  .a4-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 16mm 14mm;
+    background: #ffffff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .a4-sheet:last-child {
+    margin-bottom: 0;
+  }
+}
+@media print {
+  body { background: #ffffff; padding: 0; }
+  .a4-sheet {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    display: block;
+  }
+  .a4-sheet.appendix-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .page-header, .page-footer, .no-print { display: none !important; }
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.8px solid #111111;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+}
+.page-header b {
+  font: bold 13.5pt Georgia, serif;
+  letter-spacing: 2px;
+  color: #111111;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.8px solid #111111;
+  padding-top: 1.8mm;
+  margin-top: 6mm;
+  font-family: Arial, sans-serif;
+  font-size: 8.2pt;
+  color: #111111;
+}
+.page-footer b { font-weight: 700; }
+h1 {
+  text-align: center;
+  margin: 0.5mm 0 3.2mm;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'SimHei', sans-serif;
+  font-size: 15.5pt;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #000000;
+}
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.7px solid #555555;
+  border-bottom: 1.2px solid #111111;
+  padding: 2mm 0;
+  font-size: 8.8pt;
+  margin-bottom: 3.2mm;
+}
+.hero-summary {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 5mm;
+  align-items: center;
+  border-bottom: 1.2px solid #111111;
+  padding: 2.2mm 0 3.2mm;
+  break-inside: avoid;
+}
+.hero-left .lbl { font-size: 8.4pt; color: #444444; }
+.hero-left .subtype-main {
+  font-size: 15.5pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1mm 0 1.4mm;
+  color: #000000;
+}
+.hero-left .subtype-abbr { font-size: 10.5pt; font-weight: 700; margin-left: 2mm; }
+.hero-left .conf-line { font-size: 9pt; margin: 0.8mm 0; }
+.hero-left .decision-line { font-size: 8.2pt; color: #333333; margin: 0.6mm 0 1.4mm; }
+.risk-box {
+  display: inline-block;
+  border: 1px solid #111111;
+  padding: 0.9mm 2.2mm;
+  font-size: 8.1pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.6mm;
+}
+.risk-box.alert { border-width: 1.5px; background: #f2f2f2; }
+.hero-right { border-left: 0.9px solid #888888; padding-left: 4.5mm; }
+.hero-right .bars-title { font-size: 8.8pt; font-weight: 700; margin-bottom: 1.8mm; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 35mm 1fr 12mm;
+  align-items: center;
+  gap: 2mm;
+  margin: 1.3mm 0;
+  font-size: 8.6pt;
+}
+.bar-row b { text-align: right; }
+.bar-track { background: #eaeaea; height: 2.3mm; width: 100%; }
+.bar-ink { background: #141414; height: 100%; }
+.small-note {
+  font-size: 7.8pt;
+  color: #444444;
+  margin: 1.6mm 0 2.4mm;
+  line-height: 1.4;
+}
+h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin: 3.8mm 0 2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  break-after: avoid;
+}
+h2 b { font-family: Georgia, serif; font-size: 10.7pt; }
+h2::after { content: ""; height: 0.7px; flex: 1; background: #555555; }
+p { margin: 1.3mm 0; text-align: justify; overflow-wrap: anywhere; }
+p strong.lead { margin-right: 2.4mm; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  text-align: left;
+  border-top: 1.3px solid #111111;
+  border-bottom: 1.3px solid #111111;
+  margin: 1.4mm 0 2mm;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 1.4mm 1.3mm; vertical-align: top; overflow-wrap: anywhere; }
+th { border-bottom: 0.9px solid #111111; font-weight: 700; background: #ffffff; }
+td { border-top: 0.5px solid #bbbbbb; }
+.mono { font-family: Consolas, 'Courier New', monospace; font-size: 8pt; }
+.subtag { display: block; font-size: 7.4pt; color: #444444; margin-top: 0.4mm; }
+.eid-badge { font-family: Consolas, monospace; font-size: 7.6pt; color: #333333; }
+sup.cites { font-size: 7.2pt; margin-left: 1mm; }
+ol.review-list { margin: 1mm 0 2mm; padding-left: 5mm; }
+ol.review-list li { margin: 0.9mm 0; }
+.disclaimer {
+  margin-top: 2.8mm;
+  padding-top: 1.6mm;
+  border-top: 0.6px dashed #888888;
+  font-size: 7.6pt;
+  color: #444444;
+}
+.biomarker-box {
+  margin: 2.4mm 0 1.8mm;
+  padding: 2mm 2.6mm;
+  border: 0.9px solid #222222;
+  background: #fafafa;
+  break-inside: avoid;
+}
+.biomarker-box .bm-head {
+  font-size: 8.4pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #111111;
+}
+.biomarker-box ul {
+  margin: 0.8mm 0 1mm;
+  padding-left: 4.5mm;
+  font-size: 8pt;
+  line-height: 1.4;
+}
+.biomarker-box li {
+  margin: 0.5mm 0;
+}
+.biomarker-box .bm-alert {
+  font-size: 8pt;
+  font-weight: 700;
+  margin: 0.8mm 0;
+}
+.biomarker-box .bm-note {
+  font-size: 7.3pt;
+  color: #444444;
+  margin-top: 1mm;
+  line-height: 1.35;
+}
+.ref-item {
+  display: grid;
+  grid-template-columns: 7.5mm 1fr;
+  gap: 1mm;
+  margin: 1.5mm 0;
+  font-size: 8pt;
+  line-height: 1.38;
+  break-inside: avoid;
+}
+.ref-item .ref-meta { color: #333333; font-size: 7.5pt; margin-top: 0.4mm; }
+a.ref-link {
+  color: #111111;
+  font-family: Consolas, 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 7.8pt;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<article class="a4-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>肺癌基因组亚型辅助判读报告</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-003</b></span><span>记录事件　9 项（10 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<div class="hero-summary">
+  <div class="hero-left">
+    <div class="lbl">模型首选亚型</div>
+    <div class="subtype-main">肺腺癌<span class="subtype-abbr">LUAD</span></div>
+    <div class="conf-line">校准置信度　<b>95.1%</b></div>
+    <div class="decision-line">模型状态：通过报告阈值</div>
+    <div class="risk-box alert">建议结合病理复核 · 独立分型证据有限</div>
+  </div>
+  <div class="hero-right">
+    <div class="bars-title">三分类模型输出</div>
+    <div class="bar-row"><span>肺腺癌　LUAD</span><div class="bar-track"><div class="bar-ink" style="width:88.41%"></div></div><b>88.4%</b></div><div class="bar-row"><span>肺鳞癌　LUSC</span><div class="bar-track"><div class="bar-ink" style="width:7.86%"></div></div><b>7.9%</b></div><div class="bar-row"><span>小细胞肺癌　SCLC</span><div class="bar-track"><div class="bar-ink" style="width:3.73%"></div></div><b>3.7%</b></div>
+  </div>
+</div>
+<p class="small-note">校准置信度为模型基于历史校准资料估计的首选判断正确概率，与三类模型输出分列。模型通过阈值与独立证据建议复核可以同时成立；证据审核不改写模型输出。</p>
+    
+<h2><b>01</b>模型判读与独立证据对照</h2>
+<p><strong class="lead">模型判读</strong>CLADE 模型首选 LUAD 88.4%、次选 LUSC 7.9%、SCLC 3.7%，校准置信度 95.1%，通过阈值。首选优势几乎全靠 EGFR p.N771dup（A01），移除后即易位。</p>
+<p><strong class="lead">独立证据</strong>位点级文献对 EGFR p.N771dup（A01）与 EXT2 p.V476L（A02）无命中；TP53 p.C275Y（A03）与 CDKN2A 缺失（A06）仅具基因层面资料，在 LUAD/LUSC 均常见，不区分首选与次选。</p>
+<p><strong class="lead">鉴别与共检出</strong>未提供显式分析交互。首选支持主要来自 EGFR p.N771dup；TP53 p.C275Y（A03）、CDKN2A 缺失（A06）、CCND3 扩增逐项删除分差为负，即移除后首选优势增大；CDKN2A/2B 同段共缺失仅为共检出。</p>
+    
+<h2><b>02</b>关键分子证据</h2>
+<table class="key-evidence-table"><thead><tr>
+  <th style="width:24%">分子事件（附录编号）</th>
+  <th style="width:14%">模型方向</th>
+  <th style="width:17%">文献证据</th>
+  <th>病例含义与证据限制</th>
+</tr></thead><tbody><tr>
+      <td><b>TP53 p.C275Y</b> <span class="eid-badge">(A03)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>逐项删除分差为负，移除后首选优势反而扩大，提示相对偏向次选。TP53 突变在 LUAD（28%）与 LUSC（41%）均高频，基因层面不具两型鉴别力，且无位点级数据。<sup class="cites">[1] [2]</sup><span class="subtag">适用人群：260 例中国手术 NSCLC 队列（含 LUAD 与 LUSC）及 178 例 TCGA 肺鳞癌图谱；无 p.C275Y 位点数据与 SCLC 对照。</span></td>
+    </tr><tr>
+      <td><b>CDKN2A 缺失（CNV_DEL）</b> <span class="eid-badge">(A06)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 诊断</span></td>
+      <td>逐项删除分差为负，移除后首选优势扩大。CDKN2A 缺失是 LUAD 与 LUSC 共同最常见的缺失事件，不区分首选与次选；SCLC 细胞系中少见，但无临床鉴别验证。<sup class="cites">[3] [4]</sup><span class="subtag">适用人群：TCGA LUAD 与 LUSC SNP 阵列队列（含生存分析）及 32 个 NSCLC、16 个 SCLC 细胞系；缺乏临床标本的亚型鉴别效能验证。</span></td>
+    </tr><tr>
+      <td><b>EGFR p.N771dup（外显子20重复）</b> <span class="eid-badge">(A01)</span></td>
+      <td>支持首选<span class="subtag">逐项删除</span></td>
+      <td>证据不足<span class="subtag">证据不足 · 不足</span></td>
+      <td>逐项删除分差为正且移除后首选即易位，是首选最主要支持事件。文献仅有 EGFR 基因层面背景（122 例 SCLC 中 5 例突变，多见复合亚型），无位点级证据，不可外推至本例位点。<sup class="cites">[5] [6]</sup><span class="subtag">适用人群：命中文献为 EGFR 外显子 19/21 突变选择的 NSCLC 治疗队列、122 例 SCLC 队列及 EGFR 体细胞突变数据库汇总；均未涉及 p.N771dup 或外显子 20 重复。</span></td>
+    </tr><tr>
+      <td><b>TPK1::TMPRSS2 融合</b> <span class="eid-badge">(A09)</span></td>
+      <td>支持首选<span class="subtag">逐项删除</span></td>
+      <td>证据不足<span class="subtag">证据不足 · 不足</span></td>
+      <td>逐项删除分差为小幅正向，影响有限。该融合未命中任何肺癌亚型诊断文献，其诊断意义暂属证据不足。<span class="subtag">适用人群：位点与基因均未命中肺癌亚型诊断文献。</span></td>
+    </tr><tr>
+      <td><b>CDKN2B / MTAP 缺失（9p21 邻近区段）</b> <span class="eid-badge">(A07, A08)</span></td>
+      <td>反向<span class="subtag">逐项删除</span></td>
+      <td>无亚型特异性<span class="subtag">基因级 · 不足</span></td>
+      <td>两者逐项删除分差均为小幅负向，与 CDKN2A 缺失同属 9p21 邻近区段，仅属共检出而非协同；CDKN2B 缺失在 LUAD/LUSC 共有，MTAP 缺失非亚型特异且无 SCLC 数据。<sup class="cites">[3] [7] [8] [9]</sup><span class="subtag">适用人群：NSCLC/SCLC 细胞系与 TCGA LUAD/LUSC 的 9p 缺失分析、晚期 NSCLC 全面基因组检测（MTAP）及 15 例 NSCLC 表达研究。</span></td>
+    </tr><tr>
+      <td><b>EXT2 p.V476L</b> <span class="eid-badge">(A02)</span></td>
+      <td>未编码<span class="subtag">未计算</span></td>
+      <td>证据不足<span class="subtag">证据不足 · 不足</span></td>
+      <td>未纳入模型编码，故无逐项删除分差；未编码不等于无医学意义。位点级文献无命中，仅基因层面胚系易感与预后资料，不能用于亚型鉴别；胚系/体细胞归属待核实。<sup class="cites">[10] [11]</sup><span class="subtag">适用人群：位点无命中；仅 EXT2 基因层面资料（1,026 例 NSCLC 胚系易感面板、191 例肺高级别神经内分泌癌预后队列）。</span></td>
+    </tr></tbody></table>
+    
+<h2><b>03</b>复核要点与资料局限</h2>
+<ol class="review-list"><li>以组织病理形态与免疫组化为主导判读依据：腺癌谱系 TTF-1、Napsin A；鳞癌谱系 p40、CK5/6。</li><li>核查样本肿瘤细胞含量、panel 覆盖范围与未检模态；拷贝数或融合状态未知不等于阴性。</li><li>结合原始报告核实 EGFR p.N771dup 与 EXT2 p.V476L 的转录本信息及胚系/体细胞归属。</li><li>可靶向驱动位点的临床意义见报告独立分区，本评阅不作为亚型诊断或用药依据。</li></ol>
+<p><strong class="lead">定向 IHC 核对</strong>腺癌谱系（LUAD）：TTF-1 / Napsin A；鳞癌谱系（LUSC）：p40 / CK5/6</p>
+<p><strong class="lead">资料局限</strong>缺完整基因清单、测序深度、VAF、转录本与阴性核实记录，未列出项目不可视为阴性；EXT2 p.V476L 胚系/体细胞归属未知；SCLC 证据多来自细胞系；基因层面证据不可外推至非热点位点。</p>
+<div class="biomarker-box">
+  <div class="bm-head">临床可靶向驱动位点背景（严格独立于上方亚型分型）</div>
+  <p style="font-size:8pt;margin:0.6mm 0 0.8mm;">未检出经典 EGFR 19del/L858R 或 ALK/ROS1/RET 融合，但检出需专用方案或原始注释核实的靶向相关位点（EGFR p.N771dup）。</p>
+  
+  <ul><li><b>EGFR p.N771dup</b> <span class="eid-badge">(A01)</span> — EGFR 20 号外显子插入（非经典敏感型）：Amivantamab / Mobocertinib / Chemotherapy / Sunvozertinib（20ins 专用靶向/联合方案） [CIViC EID11227 Level A, CIViC EID11228 Level A]</li></ul>
+  <div class="bm-note">本栏仅基于精确变异位点与类型提供指南可靶向生物标志物分层背景，严格独立于上方组织学亚型分型证据，不替代组织病理确诊与分期评估；是否单药靶向或联合手术、放化疗及免疫治疗，须由临床结合分期（I–IV 期）、体能状态、既往用药史及 MDT 综合决定。</div>
+</div>
+<div class="disclaimer">本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。</div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-003 &nbsp;/&nbsp; 01 &middot; 02</b></div>
+</article>
+<article class="a4-sheet appendix-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>附录　病例原始记录与证据来源</h1>
+    <div class="meta-bar"><span>病例编号　<b>AR-003</b></span><span>记录事件　9 项（10 个基因）</span><span>生成日期　2026-12-28</span></div>
+    
+<h2><b>04</b>原始资料所列全部变异　/　10 个基因，9 条记录</h2>
+<table class="raw-events-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:16%">基因</th>
+  <th style="width:13%">类别</th>
+  <th style="width:27%">原始变异记录</th>
+  <th style="width:22%">蛋白/变异描述</th>
+  <th style="width:13%">模型编码</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td><b><i>EGFR</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EGFR_p.N771dup</td>
+      <td>p.N771dup</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td><b><i>EXT2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EXT2_p.V476L</td>
+      <td>p.V476L</td>
+      <td>未编码</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td><b><i>TP53</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53_p.C275Y</td>
+      <td>p.C275Y</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td><b><i>CCND3</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">CCND3 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td><b><i>VEGFA</i></b></td>
+      <td>CNV 扩增</td>
+      <td class="mono">VEGFA (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td><b><i>CDKN2A</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">CDKN2A (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td><b><i>CDKN2B</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">CDKN2B (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td><b><i>MTAP</i></b></td>
+      <td>CNV 缺失</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>已编码</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td><b><i>TPK1::TMPRSS2</i></b></td>
+      <td>基因融合</td>
+      <td class="mono">TPK1::TMPRSS2</td>
+      <td>Fusion (TPK1::TMPRSS2)</td>
+      <td>已编码</td>
+    </tr></tbody></table>
+<p class="small-note">本次资料共列出 9 条原始事件（涉及 10 个基因）；经逐事件模型词表核验，其中 8 条进入模型编码，1 条未进入模型编码。 未提供完整检测基因清单、VAF、测序深度、拷贝数倍数、融合断点或转录本编号；未列出项目状态未知，不推定为阴性。</p>
+    
+<h2><b>05</b>正文解读与逐项删除分差对照</h2>
+<table class="xref-table"><thead><tr>
+  <th style="width:9%">编号</th>
+  <th style="width:25%">原始记录</th>
+  <th style="width:32%">首页对应条目</th>
+  <th style="width:22%">逐项删除分差</th>
+  <th style="width:12%">文献编号</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td class="mono">EGFR_p.N771dup</td>
+      <td>EGFR p.N771dup（外显子20重复）</td>
+      <td><span class="mono">+2.979</span></td>
+      <td class="mono">[5] [6]</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td class="mono">EXT2_p.V476L</td>
+      <td>EXT2 p.V476L</td>
+      <td>未编码（不适用）</td>
+      <td class="mono">[10] [11]</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td class="mono">TP53_p.C275Y</td>
+      <td>TP53 p.C275Y</td>
+      <td><span class="mono">-0.231</span></td>
+      <td class="mono">[1] [2]</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td class="mono">CCND3 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.012</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td class="mono">VEGFA (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.075</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td class="mono">CDKN2A (CNV_DEL)</td>
+      <td>CDKN2A 缺失（CNV_DEL）</td>
+      <td><span class="mono">-0.528</span></td>
+      <td class="mono">[3] [4]</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td class="mono">CDKN2B (CNV_DEL)</td>
+      <td>CDKN2B / MTAP 缺失（9p21 邻近区段）</td>
+      <td><span class="mono">-0.058</span></td>
+      <td class="mono">[3] [7] [8] [9]</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>CDKN2B / MTAP 缺失（9p21 邻近区段）</td>
+      <td><span class="mono">-0.110</span></td>
+      <td class="mono">[3] [7] [8] [9]</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td class="mono">TPK1::TMPRSS2</td>
+      <td>TPK1::TMPRSS2 融合</td>
+      <td><span class="mono">+0.102</span></td>
+      <td class="mono">—</td>
+    </tr></tbody></table>
+<p class="small-note">逐项删除分差为完整输入下的 LUAD−LUSC 评分差减去移除该条记录后的评分差（正值表示支持 LUAD 方向，负值表示相对偏向 LUSC；括号内标出对第三类超过 +0.50 的显著正向推动）。未编码或唯一编码事件不计算分差，严禁按零填充。</p>
+    <h2><b>06</b>参考文献与证据核验</h2><div class="ref-item">
+      <b>[1]</b>
+      <div>(2022) Characterization of driver mutations in Chinese non-small cell lung cancer patients using a novel targeted sequencing panel. J Thorac Dis. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/36647494/">PMID:36647494</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在260例中国NSCLC手术队列中，TP53为LUAD（28%）和LUSC（41%）中最常见的驱动改变基因之一。 ｜ 限制: 为驱动基因频率描述，未报告TP53 p.C275Y等具体位点，也未提供组织学亚型诊断效能（区分度）评估。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[2]</b>
+      <div>Cancer Genome Atlas Research Network (2012). Comprehensive genomic characterization of squamous cell lung cancers. Nature. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/22960745/">PMID:22960745</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 178例肺鳞癌TCGA图谱显示TP53突变出现在几乎所有标本中，并存在11个基因的显著复发性突变。 ｜ 限制: 仅针对LUSC单一亚型，未与LUAD或SCLC做诊断性比较，且为基因层面而非p.C275Y位点。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[3]</b>
+      <div>(1998) Association of CDKN2A(p16)/CDKN2B(p15) alterations and homozygous chromosome arm 9p deletions in human lung carcinoma. Genes Chromosomes Cancer. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/9624535/">PMID:9624535</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在细胞系中CDKN2A于32个NSCLC细胞系中的20个（63%）发生突变或纯合缺失，而9p纯合缺失及CDKN2A、CDKN2B改变在SCLC细胞系中少见。 ｜ 限制: 仅基于细胞系（32 NSCLC、16 SCLC），CDKN2A与CDKN2B改变常同时出现，未在临床标本中验证亚型诊断效能。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[4]</b>
+      <div>(2023) Common and distinct patterns of acquired uniparental disomy and homozygous deletions between lung squamous cell carcinomas and lung adenocarcinoma. Neoplasia. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/37801862/">PMID:37801862</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在TCGA的LUAD与LUSC中，CDKN2A/B区域是最常见的获得性单亲二体与纯合缺失位点。 ｜ 限制: 为拷贝数/等位基因层面比较（含预后分析），非诊断试验；CDKN2A/B为相邻共缺失区段，无法区分LUAD与LUSC。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[5]</b>
+      <div>(2008) Epidermal growth factor receptor mutations in small cell lung cancer. Clin Cancer Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/18829487/">PMID:18829487</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在122例SCLC单中心队列中，EGFR突变仅在5例（4%）检出，且患者以轻度吸烟者及组织学复合亚型为主。 ｜ 限制: 为SCLC总体基因水平检测，仅讨论EGFR突变是否存在，未涉及外显子20重复（p.N771dup）等具体位点，也非亚型诊断效能研究。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[6]</b>
+      <div>(2007) Database of somatic mutations in EGFR with analyses revealing indel hotspots but no smoking-associated signature. Hum Mutat. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/17429853/">PMID:17429853</a>
+        <div class="ref-meta">类型: 治疗/药敏 ｜ 支持断言: 在809个已报道EGFR体细胞突变中，四个超级热点占全部突变的70%，而三分之二的独特突变仅被报道过一次。 ｜ 限制: 为变异数据库汇总，重点在外显子19微小缺失/插入及TKI反应，未专门给出外显子20 N771重复的诊断或亚型意义。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[7]</b>
+      <div>(2017) Genetic defects of the IRF1-mediated major histocompatibility complex class I antigen presentation pathway occur prevalently in the JAK2 gene in non-small cell lung cancer. Oncotarget. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/28977839/">PMID:28977839</a>
+        <div class="ref-meta">类型: 治疗/药敏 ｜ 支持断言: 在TCGA的1,016例LUAD与LUSC中，JAK2缺失常（但非总是）伴随CD274、PDCD1LG2、PTPRD及CDKN2A/CDKN2B的9p24.1-9p21.3区段缺失。 ｜ 限制: 聚焦IFNγ-IRF1通路缺陷与免疫表型，未评估CDKN2B缺失的亚型诊断效能，且为区段性共缺失描述。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[8]</b>
+      <div>(2023) Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency. Cancer Med. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/35747993/">PMID:35747993</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在 29,379 例晚期 NSCLC 全面基因组检测中，MTAP 缺失分布于腺癌（59%）与鳞状细胞癌（22%）等组织学类型，未被描述为某一亚型特异。 ｜ 限制: 队列为晚期 NSCLC（摘要所列组织学为腺癌、鳞癌、NSCLC NOS 及个别大细胞神经内分泌癌、肉瘤样癌、腺鳞癌），未报告 SCLC；所给比例是 MTAP 缺失病例内部的构成比而非各亚型内发生率；研究以 PRMT5 合成致死等治疗策略为主要目的。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[9]</b>
+      <div>(2004) [Expression and clinical significance of methylthioadenosine phosphorylase gene in patients with non-small cell lung cancer]. Zhonghua Yi Xue Za Zhi. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/15329275/">PMID:15329275</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在 15 例 NSCLC（8 例鳞癌、7 例腺癌）中，MTAP 低表达率在肺腺癌与鳞癌之间无显著差异。 ｜ 限制: 样本量极小（15 例患者、30 份标本），检测的是 MTAP mRNA/蛋白表达水平而非拷贝数缺失，仅涉分化程度相关性，未涉及 SCLC，亦未评估亚型诊断效能。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[10]</b>
+      <div>(2020) The contribution of hereditary cancer-related germline mutations to lung cancer susceptibility. Transl Lung Cancer Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/32676327/">PMID:32676327</a>
+        <div class="ref-meta">类型: 生物学 ｜ 支持断言: 在1,026例NSCLC患者的58基因胚系面板中，可能致病性胚系变异最常见于NTRK1和EXT2。 ｜ 限制: 为胚系易感性研究，未报告EXT2 p.V476L这一具体变异，也不涉及组织学亚型鉴别诊断；胚系与体细胞归属在本例中未知。</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[11]</b>
+      <div>(2024) Prognostic Model for High-Grade Neuroendocrine Carcinoma of the Lung Incorporating Genomic Profiling and Poly (ADP-ribose) Polymerase-1 Expression. JCO Precis Oncol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/38635931/">PMID:38635931</a>
+        <div class="ref-meta">类型: 预后 ｜ 支持断言: 在191例肺高级别神经内分泌癌中，EXT2等12个基因的突变被识别为生存预后因素并纳入Cox模型。 ｜ 限制: 属预后模型研究（HGNEC混合人群），非亚型诊断证据，且为基因层面而非具体位点p.V476L。</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-003 &nbsp;/&nbsp; 02 &middot; 02</b></div>
+</article>
+</body>
+</html>

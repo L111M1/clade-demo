@@ -1,0 +1,482 @@
+{
+  "case_uid": "AR-001",
+  "tool_calls": 24,
+  "network_errors": 0,
+  "verified_pmids": 5,
+  "latency_s": 108.296,
+  "deterministic_passed": true,
+  "bilingual_passed": true,
+  "llm_auditor_passed": true,
+  "auditor_note": "确定性数值、事件回溯、引文原文、反向覆盖与禁词核查全部通过；独立审计：全部5条PMID均在冻结快照中且引文原句逐字一致；LOO方向、概率、分型与决策未被改写。EML4::ALK诊断论证使用诊断性队列/荟萃分析，治疗证据已显式隔离，A01强制披露到位，无非阻塞外问题。仅4项低级别编辑提示。",
+  "papers": [
+    {
+      "citation_id": "PMID:34808341",
+      "title": "The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015",
+      "journal_or_db": "J Thorac Oncol",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34808341/",
+      "evidence_type": "PATHOLOGY_RULE",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC",
+        "SCLC"
+      ]
+    },
+    {
+      "citation_id": "PMID:34587898",
+      "title": "The expression landscape of JAK1 and its potential as a biomarker for prognosis and immune infiltrates in NSCLC",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34587898/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:28989534",
+      "title": "Activation of Janus kinase 1 confers poor prognosis in patients with non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28989534/",
+      "evidence_type": "PROGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:18559588",
+      "title": "Somatic mutations of JAK1 and JAK3 in acute leukemias and solid cancers",
+      "journal_or_db": "PubMed",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18559588/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:32047559",
+      "title": "Comparison of EML4-ALK fusion gene positive rate in different detection methods and samples of non-small cell lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32047559/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:18166835",
+      "title": "EML4-ALK fusion is linked to histological characteristics in a subset of lung cancers",
+      "journal_or_db": "PubMed",
+      "year": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18166835/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:24346098",
+      "title": "Preselection based on clinical characteristics in German non-small-cell lung cancer patients screened for EML4-ALK translocation",
+      "journal_or_db": "PubMed",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24346098/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:33946519",
+      "title": "Genomic Characterization of Concurrent Alterations in Non-Small Cell Lung Cancer (NSCLC) Harboring Actionable Mutations",
+      "journal_or_db": "PubMed",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33946519/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:30885334",
+      "title": "A study of ALK-positive pulmonary squamous-cell carcinoma: From diagnostic methodologies to clinical efficacy",
+      "journal_or_db": "PubMed",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30885334/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:24942490",
+      "title": "ALK fusion and its association with other driver gene mutations in Finnish non-small cell lung cancer patients",
+      "journal_or_db": "PubMed",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24942490/",
+      "evidence_type": "PREDICTIVE",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:25706305",
+      "title": "Clinicopathological characteristics of patients with non-small-cell lung cancer who harbor EML4-ALK fusion gene: a meta-analysis",
+      "journal_or_db": "PubMed",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25706305/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:19032370",
+      "title": "Non-solid oncogenes in solid tumors: EML4-ALK fusion genes in lung cancer",
+      "journal_or_db": "PubMed",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19032370/",
+      "evidence_type": "BIOLOGY",
+      "subtype_hints": []
+    },
+    {
+      "citation_id": "PMID:31924369",
+      "title": "Transformation of EML4-ALK fusion-positive adenocarcinoma into squamous cell carcinoma in association with acquired resistance to crizotinib",
+      "journal_or_db": "PubMed",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31924369/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    },
+    {
+      "citation_id": "PMID:38284990",
+      "title": "EML4-ALK fusions drive lung adeno-to-squamous transition through JAK-STAT activation.",
+      "journal_or_db": "J Exp Med",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38284990/",
+      "evidence_type": "DIAGNOSTIC",
+      "subtype_hints": [
+        "LUAD",
+        "LUSC"
+      ]
+    }
+  ],
+  "stance_tally": {
+    "LUAD": 1,
+    "LUSC": 0,
+    "SCLC": 0,
+    "non_specific": 1
+  },
+  "event_stances": [
+    {
+      "event_id": "A01",
+      "gene": "JAK1",
+      "detail": "p.D576N",
+      "stances": {
+        "LUAD": "INSUFFICIENT",
+        "LUSC": "INSUFFICIENT",
+        "SCLC": "INSUFFICIENT"
+      },
+      "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+      "evidence_level": "GENE"
+    },
+    {
+      "event_id": "A02",
+      "gene": "EML4::ALK",
+      "detail": "Fusion (EML4::ALK)",
+      "stances": {
+        "LUAD": "SUPPORT",
+        "LUSC": "OPPOSE",
+        "SCLC": "OPPOSE"
+      },
+      "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+      "evidence_level": "LOCUS"
+    }
+  ],
+  "snapshots": [
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=JAK1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=EML4,ALK;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34808341"
+      ],
+      "titles": [
+        "The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "JAK1 p.D576N mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:34587898",
+        "PMID:28989534",
+        "PMID:18559588"
+      ],
+      "titles": [
+        "The expression landscape of JAK1 and its potential as a biomarker for prognosis and immune infiltrates in NSCLC",
+        "Activation of Janus kinase 1 confers poor prognosis in patients with non-small cell lung cancer",
+        "Somatic mutations of JAK1 and JAK3 in acute leukemias and solid cancers"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "EML4 ALK fusion lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:32047559",
+        "PMID:18166835",
+        "PMID:24346098"
+      ],
+      "titles": [
+        "Comparison of EML4-ALK fusion gene positive rate in different detection methods and samples of non-small cell lung cancer",
+        "EML4-ALK fusion is linked to histological characteristics in a subset of lung cancers",
+        "Preselection based on clinical characteristics in German non-small-cell lung cancer patients screened for EML4-ALK translocation"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "FOUND",
+      "query_text": "genes=ALK,JAK1;module=none",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34808341"
+      ],
+      "titles": [
+        "The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015"
+      ]
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "ALK JAK1 co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:33946519",
+        "PMID:30885334",
+        "PMID:24942490"
+      ],
+      "titles": [
+        "Genomic Characterization of Concurrent Alterations in Non-Small Cell Lung Cancer (NSCLC) Harboring Actionable Mutations",
+        "A study of ALK-positive pulmonary squamous-cell carcinoma: From diagnostic methodologies to clinical efficacy",
+        "ALK fusion and its association with other driver gene mutations in Finnish non-small cell lung cancer patients"
+      ]
+    },
+    {
+      "source": "WHO_LOCAL_KB",
+      "status": "NOT_FOUND",
+      "query_text": "genes=EML4,JAK1;module=none",
+      "item_count": 0,
+      "citation_ids": [],
+      "titles": []
+    },
+    {
+      "source": "DEEPSEEK_SEARCH",
+      "status": "FOUND",
+      "query_text": "EML4 JAK1 co-occurring alterations co-mutation lung cancer adenocarcinoma squamous small cell histology site:pubmed.ncbi.nlm.nih.gov",
+      "item_count": 3,
+      "citation_ids": [
+        "PMID:25706305",
+        "PMID:19032370",
+        "PMID:31924369"
+      ],
+      "titles": [
+        "Clinicopathological characteristics of patients with non-small-cell lung cancer who harbor EML4-ALK fusion gene: a meta-analysis",
+        "Non-solid oncogenes in solid tumors: EML4-ALK fusion genes in lung cancer",
+        "Transformation of EML4-ALK fusion-positive adenocarcinoma into squamous cell carcinoma in association with acquired resistance to crizotinib"
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 ALK JAK1",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38284990"
+      ],
+      "titles": [
+        "EML4-ALK fusions drive lung adeno-to-squamous transition through JAK-STAT activation."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "gene-search-v1 EML4 JAK1",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38284990"
+      ],
+      "titles": [
+        "EML4-ALK fusions drive lung adeno-to-squamous transition through JAK-STAT activation."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34808341",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34808341"
+      ],
+      "titles": [
+        "The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 34587898",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:34587898"
+      ],
+      "titles": [
+        "The expression landscape of JAK1 and its potential as a biomarker for prognosis and immune infiltrates in NSCLC."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 28989534",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:28989534"
+      ],
+      "titles": [
+        "Activation of Janus kinase 1 confers poor prognosis in patients with non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 18559588",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:18559588"
+      ],
+      "titles": [
+        "Somatic mutations of JAK1 and JAK3 in acute leukemias and solid cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 32047559",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:32047559"
+      ],
+      "titles": [
+        "Comparison of EML4-ALK fusion gene positive rate in different detection methods and samples of non-small cell lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 18166835",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:18166835"
+      ],
+      "titles": [
+        "EML4-ALK fusion is linked to histological characteristics in a subset of lung cancers."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24346098",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24346098"
+      ],
+      "titles": [
+        "Preselection based on clinical characteristics in German non-small-cell lung cancer patients screened for EML4-ALK translocation."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 33946519",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:33946519"
+      ],
+      "titles": [
+        "Genomic Characterization of Concurrent Alterations in Non-Small Cell Lung Cancer (NSCLC) Harboring Actionable Mutations."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 30885334",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:30885334"
+      ],
+      "titles": [
+        "A study of ALK-positive pulmonary squamous-cell carcinoma: From diagnostic methodologies to clinical efficacy."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 24942490",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:24942490"
+      ],
+      "titles": [
+        "ALK fusion and its association with other driver gene mutations in Finnish non-small cell lung cancer patients."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 25706305",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:25706305"
+      ],
+      "titles": [
+        "Clinicopathological characteristics of patients with non-small-cell lung cancer who harbor EML4-ALK fusion gene: a meta-analysis."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 19032370",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:19032370"
+      ],
+      "titles": [
+        "Non-solid oncogenes in solid tumors: EML4-ALK fusion genes in lung cancer."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 31924369",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:31924369"
+      ],
+      "titles": [
+        "Transformation of EML4-ALK fusion-positive adenocarcinoma into squamous cell carcinoma in association with acquired resistance to crizotinib."
+      ]
+    },
+    {
+      "source": "PUBMED",
+      "status": "FOUND",
+      "query_text": "abstract 38284990",
+      "item_count": 1,
+      "citation_ids": [
+        "PMID:38284990"
+      ],
+      "titles": [
+        "EML4-ALK fusions drive lung adeno-to-squamous transition through JAK-STAT activation."
+      ]
+    }
+  ]
+}

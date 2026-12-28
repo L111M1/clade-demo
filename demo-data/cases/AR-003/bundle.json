@@ -1,0 +1,2693 @@
+{
+  "schema_version": "clade_interactive_v2.3",
+  "case_uid": "AR-003",
+  "issued_date": "2026-12-28",
+  "publish_status": "PUBLISHED",
+  "step1_blind_view": {
+    "case_uid": "AR-003",
+    "assay_view": "V1_FULL",
+    "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+    "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+    "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+    "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+    "events": [
+      {
+        "event_id": "A01",
+        "modality": "SNV_INDEL",
+        "gene": "EGFR",
+        "partner_genes": [
+          "EGFR"
+        ],
+        "detail": "p.N771dup",
+        "raw_record": "EGFR_p.N771dup"
+      },
+      {
+        "event_id": "A02",
+        "modality": "SNV_INDEL",
+        "gene": "EXT2",
+        "partner_genes": [
+          "EXT2"
+        ],
+        "detail": "p.V476L",
+        "raw_record": "EXT2_p.V476L"
+      },
+      {
+        "event_id": "A03",
+        "modality": "SNV_INDEL",
+        "gene": "TP53",
+        "partner_genes": [
+          "TP53"
+        ],
+        "detail": "p.C275Y",
+        "raw_record": "TP53_p.C275Y"
+      },
+      {
+        "event_id": "A04",
+        "modality": "CNV_AMP",
+        "gene": "CCND3",
+        "partner_genes": [
+          "CCND3"
+        ],
+        "detail": "Amplification",
+        "raw_record": "CCND3 (CNV_AMP)"
+      },
+      {
+        "event_id": "A05",
+        "modality": "CNV_AMP",
+        "gene": "VEGFA",
+        "partner_genes": [
+          "VEGFA"
+        ],
+        "detail": "Amplification",
+        "raw_record": "VEGFA (CNV_AMP)"
+      },
+      {
+        "event_id": "A06",
+        "modality": "CNV_DEL",
+        "gene": "CDKN2A",
+        "partner_genes": [
+          "CDKN2A"
+        ],
+        "detail": "Deletion",
+        "raw_record": "CDKN2A (CNV_DEL)"
+      },
+      {
+        "event_id": "A07",
+        "modality": "CNV_DEL",
+        "gene": "CDKN2B",
+        "partner_genes": [
+          "CDKN2B"
+        ],
+        "detail": "Deletion",
+        "raw_record": "CDKN2B (CNV_DEL)"
+      },
+      {
+        "event_id": "A08",
+        "modality": "CNV_DEL",
+        "gene": "MTAP",
+        "partner_genes": [
+          "MTAP"
+        ],
+        "detail": "Deletion",
+        "raw_record": "MTAP (CNV_DEL)"
+      },
+      {
+        "event_id": "A09",
+        "modality": "FUSION_REPORTED",
+        "gene": "TPK1::TMPRSS2",
+        "partner_genes": [
+          "TPK1",
+          "TMPRSS2"
+        ],
+        "detail": "Fusion (TPK1::TMPRSS2)",
+        "raw_record": "TPK1::TMPRSS2"
+      }
+    ]
+  },
+  "step2_unlocked_view": {
+    "l1_summary": {
+      "top1_subtype": "LUAD",
+      "top2_subtype": "LUSC",
+      "class_probabilities_pct": {
+        "LUAD": 88.4,
+        "LUSC": 7.9,
+        "SCLC": 3.7
+      },
+      "calibrated_confidence_pct": 95.1,
+      "classifier_decision": "ACCEPT_SUBTYPE",
+      "risk_level": "INSUFFICIENT_EVIDENCE_REVIEW",
+      "banner_zh": "建议结合病理复核 · 独立分型证据有限",
+      "banner_en": "Pathology review advised · Limited independent subtyping evidence",
+      "review_recommended": true,
+      "uncertainty_guidance": {
+        "profile": "HIGH_VACUITY_SPARSE",
+        "expand_by_default": true,
+        "signal_sufficiency": "LIMITED",
+        "signal_sufficiency_label_zh": "分子信息有限",
+        "signal_sufficiency_label_en": "Limited molecular signal",
+        "lineage_concordance": "CONCORDANT",
+        "lineage_concordance_label_zh": "谱系信号一致",
+        "lineage_concordance_label_en": "Concordant lineage signals",
+        "headline_zh": "当前有效分型分子信号偏弱或文献直接支持有限，不代表否定其他亚型，建议核查取材纯度并以形态学为主。",
+        "headline_en": "Subtyping molecular signal or direct locus-level evidence is limited (not exclusionary); verify cellularity and prioritize histopathology.",
+        "asc_or_transformation_alert": false,
+        "action_checklist_zh": [
+          "分子分型信息有限（不代表否定任何亚型）：请核查样本肿瘤细胞含量、检测 panel 覆盖范围及未检模态（如基因融合或拷贝数状态未知≠阴性）。",
+          "本例应以组织病理形态学与免疫组化作为主导判读依据。"
+        ],
+        "action_checklist_en": [
+          "Limited molecular subtyping signal (does not exclude any subtype): verify tumor cellularity, panel coverage, and unassayed modalities (unknown ≠ negative).",
+          "Histomorphology and IHC should serve as the primary diagnostic basis for this case."
+        ],
+        "ihc_matrix": [
+          {
+            "lineage_zh": "腺癌谱系（LUAD）",
+            "lineage_en": "Adenocarcinoma lineage (LUAD)",
+            "markers": [
+              "TTF-1",
+              "Napsin A"
+            ],
+            "rationale_zh": "用于确认腺上皮分化；若伴 SMARCA4 失活可呈 TTF-1 阴性，必要时加做 BRG1。",
+            "rationale_en": "Confirms glandular differentiation; note TTF-1 may be negative in SMARCA4-deficient tumors (consider BRG1)."
+          },
+          {
+            "lineage_zh": "鳞癌谱系（LUSC）",
+            "lineage_en": "Squamous lineage (LUSC)",
+            "markers": [
+              "p40",
+              "CK5/6"
+            ],
+            "rationale_zh": "用于评估鳞状分化并与低分化腺癌或腺鳞癌（ASC）成分鉴别。",
+            "rationale_en": "Evaluates squamous differentiation and distinguishes poorly differentiated LUAD or adenosquamous carcinoma (ASC)."
+          }
+        ]
+      },
+      "model_interpretation_zh": "CLADE 模型首选 LUAD 88.4%、次选 LUSC 7.9%、SCLC 3.7%，校准置信度 95.1%，通过阈值。首选优势几乎全靠 EGFR p.N771dup（A01），移除后即易位。",
+      "model_interpretation_en": "CLADE model: top1 LUAD 88.4%, top2 LUSC 7.9%, SCLC 3.7%, calibrated confidence 95.1%, above the reporting threshold. The top1 advantage rests almost entirely on EGFR p.N771dup (A01), whose removal flips the ranking.",
+      "independent_evidence_summary_zh": "位点级文献对 EGFR p.N771dup（A01）与 EXT2 p.V476L（A02）无命中；TP53 p.C275Y（A03）与 CDKN2A 缺失（A06）仅具基因层面资料，在 LUAD/LUSC 均常见，不区分首选与次选。",
+      "independent_evidence_summary_en": "No locus-level literature matched EGFR p.N771dup (A01) or EXT2 p.V476L (A02); TP53 p.C275Y (A03) and CDKN2A deletion (A06) have gene-level data only and are common in both LUAD and LUSC, thus non-discriminating.",
+      "differential_and_comutation_zh": "未提供显式分析交互。首选支持主要来自 EGFR p.N771dup；TP53 p.C275Y（A03）、CDKN2A 缺失（A06）、CCND3 扩增逐项删除分差为负，即移除后首选优势增大；CDKN2A/2B 同段共缺失仅为共检出。",
+      "differential_and_comutation_en": "No explicit interaction analysis was provided. Top1 support comes mainly from EGFR p.N771dup; TP53 p.C275Y (A03), CDKN2A deletion (A06) and CCND3 amplification have negative per-event deletion deltas, i.e. removing them widens the top1 margin. Same-segment CDKN2A/CDKN2B loss is co-detection only.",
+      "key_evidence_rows": [
+        {
+          "event_ids": [
+            "A03"
+          ],
+          "finding_label_zh": "TP53 p.C275Y",
+          "finding_label_en": "TP53 p.C275Y",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "GENE",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "260 例中国手术 NSCLC 队列（含 LUAD 与 LUSC）及 178 例 TCGA 肺鳞癌图谱；无 p.C275Y 位点数据与 SCLC 对照。",
+          "applicable_population_en": "A 260-patient Chinese surgical NSCLC cohort (LUAD and LUSC) and the TCGA profile of 178 lung squamous carcinomas; no p.C275Y locus data and no SCLC comparator.",
+          "note_zh": "逐项删除分差为负，移除后首选优势反而扩大，提示相对偏向次选。TP53 突变在 LUAD（28%）与 LUSC（41%）均高频，基因层面不具两型鉴别力，且无位点级数据。",
+          "note_en": "Negative per-event deletion delta: removing it widens the top1 margin, i.e. it relatively favours top2. TP53 mutation is frequent in both LUAD (28%) and LUSC (41%), so gene-level data do not separate the two, and no locus-level evidence exists.",
+          "citations": [
+            "PMID:36647494",
+            "PMID:22960745"
+          ]
+        },
+        {
+          "event_ids": [
+            "A06"
+          ],
+          "finding_label_zh": "CDKN2A 缺失（CNV_DEL）",
+          "finding_label_en": "CDKN2A deletion (CNV_DEL)",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "GENE",
+          "evidence_domain": "DIAGNOSTIC",
+          "applicable_population_zh": "TCGA LUAD 与 LUSC SNP 阵列队列（含生存分析）及 32 个 NSCLC、16 个 SCLC 细胞系；缺乏临床标本的亚型鉴别效能验证。",
+          "applicable_population_en": "TCGA SNP-array LUAD versus LUSC cohorts (including survival analyses) and 32 NSCLC plus 16 SCLC cell lines; no clinical validation of subtype discrimination.",
+          "note_zh": "逐项删除分差为负，移除后首选优势扩大。CDKN2A 缺失是 LUAD 与 LUSC 共同最常见的缺失事件，不区分首选与次选；SCLC 细胞系中少见，但无临床鉴别验证。",
+          "note_en": "Negative deletion delta; removal widens the top1 margin. CDKN2A deletion is among the most frequent losses in both LUAD and LUSC and does not separate top1 from top2; it was infrequent in SCLC cell lines, but that rests on cell lines without clinical validation.",
+          "citations": [
+            "PMID:9624535",
+            "PMID:37801862"
+          ]
+        },
+        {
+          "event_ids": [
+            "A01"
+          ],
+          "finding_label_zh": "EGFR p.N771dup（外显子20重复）",
+          "finding_label_en": "EGFR p.N771dup (exon 20 duplication)",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "FAVOR_TOP1",
+          "literature_direction": "INSUFFICIENT",
+          "evidence_level": "INSUFFICIENT",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "命中文献为 EGFR 外显子 19/21 突变选择的 NSCLC 治疗队列、122 例 SCLC 队列及 EGFR 体细胞突变数据库汇总；均未涉及 p.N771dup 或外显子 20 重复。",
+          "applicable_population_en": "Retrieved sources are an NSCLC cohort selected for EGFR exon 19/21 mutations, a 122-patient SCLC cohort and an aggregated EGFR somatic mutation database; none addresses p.N771dup or exon 20 duplication.",
+          "note_zh": "逐项删除分差为正且移除后首选即易位，是首选最主要支持事件。文献仅有 EGFR 基因层面背景（122 例 SCLC 中 5 例突变，多见复合亚型），无位点级证据，不可外推至本例位点。",
+          "note_en": "Strongly positive deletion delta; removing it flips the top1 ranking, making it the main supporting event. Literature provides EGFR gene-level background only (5 of 122 SCLCs mutated, mostly combined subtype); there is no locus-level evidence and no extrapolation to this variant is warranted.",
+          "citations": [
+            "PMID:18829487",
+            "PMID:17429853"
+          ]
+        },
+        {
+          "event_ids": [
+            "A09"
+          ],
+          "finding_label_zh": "TPK1::TMPRSS2 融合",
+          "finding_label_en": "TPK1::TMPRSS2 fusion",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "FAVOR_TOP1",
+          "literature_direction": "INSUFFICIENT",
+          "evidence_level": "INSUFFICIENT",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "位点与基因均未命中肺癌亚型诊断文献。",
+          "applicable_population_en": "No lung cancer subtype-diagnostic source matched this locus or gene.",
+          "note_zh": "逐项删除分差为小幅正向，影响有限。该融合未命中任何肺癌亚型诊断文献，其诊断意义暂属证据不足。",
+          "note_en": "Small positive deletion delta with limited impact. No subtype-diagnostic primary source matched this fusion; its diagnostic relevance remains insufficiently evidenced.",
+          "citations": []
+        },
+        {
+          "event_ids": [
+            "A07",
+            "A08"
+          ],
+          "finding_label_zh": "CDKN2B / MTAP 缺失（9p21 邻近区段）",
+          "finding_label_en": "CDKN2B / MTAP deletion (adjacent 9p21)",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "GENE",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "NSCLC/SCLC 细胞系与 TCGA LUAD/LUSC 的 9p 缺失分析、晚期 NSCLC 全面基因组检测（MTAP）及 15 例 NSCLC 表达研究。",
+          "applicable_population_en": "NSCLC/SCLC cell lines and TCGA LUAD/LUSC 9p deletion analyses, comprehensive genomic profiling of advanced NSCLC (MTAP), and a 15-patient NSCLC expression study.",
+          "note_zh": "两者逐项删除分差均为小幅负向，与 CDKN2A 缺失同属 9p21 邻近区段，仅属共检出而非协同；CDKN2B 缺失在 LUAD/LUSC 共有，MTAP 缺失非亚型特异且无 SCLC 数据。",
+          "note_en": "Both show small negative deletion deltas and lie in the same 9p21 region as CDKN2A loss, representing co-detection rather than synergy; CDKN2B loss occurs in both LUAD and LUSC, while MTAP loss is not subtype-specific and lacks SCLC data.",
+          "citations": [
+            "PMID:9624535",
+            "PMID:28977839",
+            "PMID:35747993",
+            "PMID:15329275"
+          ]
+        },
+        {
+          "event_ids": [
+            "A02"
+          ],
+          "finding_label_zh": "EXT2 p.V476L",
+          "finding_label_en": "EXT2 p.V476L",
+          "attribution_basis": "UNCOMPUTED",
+          "model_direction": "NOT_ENCODED",
+          "literature_direction": "INSUFFICIENT",
+          "evidence_level": "INSUFFICIENT",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "位点无命中；仅 EXT2 基因层面资料（1,026 例 NSCLC 胚系易感面板、191 例肺高级别神经内分泌癌预后队列）。",
+          "applicable_population_en": "No locus-level hit; only EXT2 gene-level sources (a 1,026-patient NSCLC germline susceptibility panel and a 191-patient pulmonary high-grade neuroendocrine carcinoma prognostic cohort).",
+          "note_zh": "未纳入模型编码，故无逐项删除分差；未编码不等于无医学意义。位点级文献无命中，仅基因层面胚系易感与预后资料，不能用于亚型鉴别；胚系/体细胞归属待核实。",
+          "note_en": "Not encoded in the model, so no deletion delta exists; not encoded does not mean medically irrelevant. No locus-level hit; only gene-level germline-susceptibility and prognostic data, which cannot support subtyping; germline versus somatic origin awaits verification.",
+          "citations": [
+            "PMID:32676327",
+            "PMID:38635931"
+          ]
+        }
+      ],
+      "review_points_zh": [
+        "以组织病理形态与免疫组化为主导判读依据：腺癌谱系 TTF-1、Napsin A；鳞癌谱系 p40、CK5/6。",
+        "核查样本肿瘤细胞含量、panel 覆盖范围与未检模态；拷贝数或融合状态未知不等于阴性。",
+        "结合原始报告核实 EGFR p.N771dup 与 EXT2 p.V476L 的转录本信息及胚系/体细胞归属。",
+        "可靶向驱动位点的临床意义见报告独立分区，本评阅不作为亚型诊断或用药依据。"
+      ],
+      "review_points_en": [
+        "Use histomorphology and immunohistochemistry as the primary basis: adenocarcinoma lineage TTF-1, Napsin A; squamous lineage p40, CK5/6.",
+        "Verify tumor cellularity, panel coverage and unassayed modalities; unknown copy-number or fusion status is not negative.",
+        "Confirm transcript details for EGFR p.N771dup and the germline versus somatic origin of EXT2 p.V476L against the source report.",
+        "Actionable driver loci are presented in a separate report section; this review is not a subtyping or treatment basis."
+      ],
+      "limitations_zh": "缺完整基因清单、测序深度、VAF、转录本与阴性核实记录，未列出项目不可视为阴性；EXT2 p.V476L 胚系/体细胞归属未知；SCLC 证据多来自细胞系；基因层面证据不可外推至非热点位点。",
+      "limitations_en": "Complete panel lists, sequencing depth, VAF, transcript IDs and verified negatives were unavailable, so unlisted items cannot be assumed negative; the germline versus somatic origin of EXT2 p.V476L is unknown, SCLC comparators rest largely on cell lines, and gene-level evidence cannot be extrapolated to non-hotspot loci."
+    },
+    "actionable_biomarkers": {
+      "rules_version": "civic_online_biomarkers_v2.4",
+      "has_canonical_tier1_driver": false,
+      "has_special_or_pending_driver": true,
+      "has_non_actionable_same_gene": false,
+      "summary_zh": "未检出经典 EGFR 19del/L858R 或 ALK/ROS1/RET 融合，但检出需专用方案或原始注释核实的靶向相关位点（EGFR p.N771dup）。",
+      "summary_en": "No canonical EGFR 19del/L858R or ALK/ROS1/RET fusion detected; special-regimen or verification-pending alteration(s) noted (EGFR p.N771dup).",
+      "items": [
+        {
+          "event_ids": [
+            "A01"
+          ],
+          "gene": "EGFR",
+          "modality": "SNV_INDEL",
+          "alteration_label": "EGFR p.N771dup",
+          "tier": "SPECIAL_TARGETED_REGIMEN",
+          "badge_zh": "EGFR 20 号外显子插入（非经典敏感型）",
+          "badge_en": "EGFR exon 20 insertion (dedicated regimen required)",
+          "guideline_class_zh": "Amivantamab / Mobocertinib / Chemotherapy / Sunvozertinib（20ins 专用靶向/联合方案）",
+          "guideline_class_en": "Amivantamab / Mobocertinib / Chemotherapy / Sunvozertinib (Dedicated EGFR exon 20 insertion regimens)",
+          "clinical_context_zh": "该位点属 EGFR 20 号外显子插入，对常规一代/三代 EGFR-TKI 多呈原发耐药，不可等同于“黄金突变”单药靶向，须参考专用 20ins 指南方案。",
+          "clinical_context_en": "EGFR exon 20 insertions are largely resistant to conventional EGFR-TKIs and require dedicated exon 20 insertion-directed regimens rather than classic sensitizing monotherapy.",
+          "evidence_basis_zh": "CIViC 官方库在线核验 · EID11227 (Level A) / EID11228 (Level A) / EID12014 (Level A)",
+          "evidence_basis_en": "Verified via CIViC · EID11227 (Level A) / EID11228 (Level A) / EID12014 (Level A)",
+          "source": "CIVIC_LIVE",
+          "civic_records": [
+            {
+              "record_id": "EID11227",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR Exon 20 Insertion",
+              "therapies": [
+                "Amivantamab"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/11227",
+              "pmid": "PMID:34339292"
+            },
+            {
+              "record_id": "EID11228",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR Exon 20 Insertion",
+              "therapies": [
+                "Mobocertinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/11228",
+              "pmid": "PMID:34647988"
+            },
+            {
+              "record_id": "EID12014",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR Exon 20 Insertion",
+              "therapies": [
+                "Amivantamab",
+                "Chemotherapy"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/12014",
+              "pmid": "PMID:37870976"
+            },
+            {
+              "record_id": "EID12718",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR Exon 20 Insertion",
+              "therapies": [
+                "Sunvozertinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/12718",
+              "pmid": "PMID:40923280"
+            }
+          ]
+        }
+      ],
+      "alerts": [],
+      "clinical_boundary_zh": "本栏仅基于精确变异位点与类型提供指南可靶向生物标志物分层背景，严格独立于上方组织学亚型分型证据，不替代组织病理确诊与分期评估；是否单药靶向或联合手术、放化疗及免疫治疗，须由临床结合分期（I–IV 期）、体能状态、既往用药史及 MDT 综合决定。",
+      "clinical_boundary_en": "This section provides deterministic, locus-level guideline context for actionable therapeutic biomarkers strictly separate from histologic subtyping evidence and does not replace histopathologic confirmation or staging; targeted monotherapy versus multimodal therapy depends on clinical stage (I–IV), performance status, prior treatment history, and MDT review.",
+      "data_source_zh": "CIViC 官方库在线核验（civicdb.org）",
+      "data_source_en": "Verified online via CIViC (civicdb.org)",
+      "civic_queries_count": 2,
+      "civic_hits_count": 11
+    },
+    "l2_gene_cards": [
+      {
+        "event_id": "A01",
+        "gene": "EGFR",
+        "modality": "SNV_INDEL",
+        "raw_record": "EGFR_p.N771dup",
+        "detail": "p.N771dup",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "HOTSPOT_INFRAME"
+        ],
+        "hotspot_codons": [
+          "EGFR:I:771"
+        ],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 2.9787110090255737,
+        "loo_class_logit_deltas": {
+          "LUAD": 1.4096719026565552,
+          "LUSC": -1.5690391063690186,
+          "SCLC": -0.20219579339027405
+        },
+        "loo_top1_flipped": true,
+        "loo_without_event_top1": "LUSC",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "现有检索只提供EGFR基因层面的背景（外显子19/21热点主导、EGFR突变在122例SCLC中仅5例且多见于合并腺癌成分的复合亚型），无任何文献直接评估EGFR p.N771dup的亚型分布或诊断价值。",
+        "summary_en": "Available literature provides only gene-level EGFR background (exon 19/21 hotspot dominance; EGFR mutations in 5 of 122 SCLCs, mostly combined subtype with adenocarcinoma), with no source directly evaluating EGFR p.N771dup for subtype distribution or diagnosis.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 5,
+            "citation_id": "PMID:18829487",
+            "title": "Epidermal growth factor receptor mutations in small cell lung cancer.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18829487/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "EGFR mutations were detected in five SCLCs (4%).",
+            "supported_claim_zh": "在122例SCLC单中心队列中，EGFR突变仅在5例（4%）检出，且患者以轻度吸烟者及组织学复合亚型为主。",
+            "supported_claim_en": "In a single-institute cohort of 122 SCLCs, EGFR mutations were found in only five cases (4%), mainly light smokers with histologic combined subtype.",
+            "limitation_zh": "为SCLC总体基因水平检测，仅讨论EGFR突变是否存在，未涉及外显子20重复（p.N771dup）等具体位点，也非亚型诊断效能研究。",
+            "limitation_en": "Gene-level detection in an SCLC cohort only; no exon 20 duplication (p.N771dup) locus data and no formal diagnostic-performance analysis."
+          },
+          {
+            "ref_number": 6,
+            "citation_id": "PMID:17429853",
+            "title": "Database of somatic mutations in EGFR with analyses revealing indel hotspots but no smoking-associated signature.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17429853/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "Four super hotspots account for 70% of reported mutations",
+            "supported_claim_zh": "在809个已报道EGFR体细胞突变中，四个超级热点占全部突变的70%，而三分之二的独特突变仅被报道过一次。",
+            "supported_claim_en": "Among 809 reported somatic EGFR mutations, four super hotspots accounted for 70% while two-thirds of unique variants were reported only once.",
+            "limitation_zh": "为变异数据库汇总，重点在外显子19微小缺失/插入及TKI反应，未专门给出外显子20 N771重复的诊断或亚型意义。",
+            "limitation_en": "Aggregated database analysis focused on exon 19 microdeletions/indels and TKI response; no locus-specific data on exon 20 N771 duplication."
+          }
+        ]
+      },
+      {
+        "event_id": "A02",
+        "gene": "EXT2",
+        "modality": "SNV_INDEL",
+        "raw_record": "EXT2_p.V476L",
+        "detail": "p.V476L",
+        "encoding_status": "NOT_ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "NOT_ENCODED",
+        "loo_delta_top1_vs_top2": null,
+        "loo_class_logit_deltas": null,
+        "loo_top1_flipped": null,
+        "loo_without_event_top1": null,
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "EXT2 p.V476L 无任何位点级文献命中，仅有的EXT2基因层面资料来自NSCLC胚系易感筛查（可能致病性胚系变异常见于NTRK1和EXT2）与肺高级别神经内分泌癌预后模型，均不能用于LUAD/LUSC/SCLC亚型鉴别。",
+        "summary_en": "EXT2 p.V476L has no locus-level literature hit; the only EXT2 gene-level data come from an NSCLC germline susceptibility screen and a pulmonary high-grade neuroendocrine carcinoma prognostic model, neither informative for LUAD/LUSC/SCLC distinction.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 10,
+            "citation_id": "PMID:32676327",
+            "title": "The contribution of hereditary cancer-related germline mutations to lung cancer susceptibility.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32676327/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "Likely-pathogenic mutations fell most commonly in NTRK1 and EXT2, followed by BRIP1 and PALB2.",
+            "supported_claim_zh": "在1,026例NSCLC患者的58基因胚系面板中，可能致病性胚系变异最常见于NTRK1和EXT2。",
+            "supported_claim_en": "In 1,026 NSCLC patients tested with a 58-gene germline panel, likely-pathogenic germline variants were most common in NTRK1 and EXT2.",
+            "limitation_zh": "为胚系易感性研究，未报告EXT2 p.V476L这一具体变异，也不涉及组织学亚型鉴别诊断；胚系与体细胞归属在本例中未知。",
+            "limitation_en": "Germline susceptibility study; the specific EXT2 p.V476L variant is not reported and no histologic subtype discrimination is assessed; germline versus somatic status in this case is unknown."
+          },
+          {
+            "ref_number": 11,
+            "citation_id": "PMID:38635931",
+            "title": "Prognostic Model for High-Grade Neuroendocrine Carcinoma of the Lung Incorporating Genomic Profiling and Poly (ADP-ribose) Polymerase-1 Expression.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38635931/",
+            "evidence_type": "PROGNOSTIC",
+            "verbatim_support_quote": "EXT2, FGFR2, FOXO1, IL21R, MAF, TGM7, TNFAIP3, TP53, TSHR, and DDR2) were identified as prognostic factors",
+            "supported_claim_zh": "在191例肺高级别神经内分泌癌中，EXT2等12个基因的突变被识别为生存预后因素并纳入Cox模型。",
+            "supported_claim_en": "In 191 pulmonary high-grade neuroendocrine carcinomas, mutations in 12 genes including EXT2 were identified as prognostic factors and incorporated into a Cox model.",
+            "limitation_zh": "属预后模型研究（HGNEC混合人群），非亚型诊断证据，且为基因层面而非具体位点p.V476L。",
+            "limitation_en": "Prognostic modelling study in a mixed HGNEC population; not diagnostic evidence and gene-level rather than locus-specific (p.V476L)."
+          }
+        ]
+      },
+      {
+        "event_id": "A03",
+        "gene": "TP53",
+        "modality": "SNV_INDEL",
+        "raw_record": "TP53_p.C275Y",
+        "detail": "p.C275Y",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "HOTSPOT_MISSENSE"
+        ],
+        "hotspot_codons": [
+          "TP53:M:275"
+        ],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.23138165473937988,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.08006644248962402,
+          "LUSC": 0.15131521224975586,
+          "SCLC": -0.17559516429901123
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "NON_SPECIFIC",
+          "LUSC": "NON_SPECIFIC",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "TP53突变在LUSC（41%，且TCGA 178例LUSC中几乎全部标本受累）与LUAD（28%）中均高频出现，基因层面不具LUAD/LUSC鉴别力，且检索文献未提供SCLC的TP53对照数据，亦无p.C275Y位点信息。",
+        "summary_en": "TP53 mutation is frequent in both LUSC (41% and nearly all of 178 TCGA LUSC specimens) and LUAD (28%), so gene-level findings do not discriminate LUAD from LUSC, and no SCLC comparator or p.C275Y locus data were retrieved.",
+        "is_mandatory_disclosed": true,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 1,
+            "citation_id": "PMID:36647494",
+            "title": "Characterization of driver mutations in Chinese non-small cell lung cancer patients using a novel targeted sequencing panel.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36647494/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "TP53 (41%), PIK3CA (14%) and CDKN2A (13%) for lung squamous cell carcinoma (LUSC)",
+            "supported_claim_zh": "在260例中国NSCLC手术队列中，TP53为LUAD（28%）和LUSC（41%）中最常见的驱动改变基因之一。",
+            "supported_claim_en": "In a cohort of 260 Chinese surgical NSCLC patients, TP53 was among the most frequently altered driver genes in LUAD (28%) and LUSC (41%).",
+            "limitation_zh": "为驱动基因频率描述，未报告TP53 p.C275Y等具体位点，也未提供组织学亚型诊断效能（区分度）评估。",
+            "limitation_en": "Descriptive driver-gene frequencies; no locus-specific data on TP53 p.C275Y and no diagnostic discrimination metrics."
+          },
+          {
+            "ref_number": 2,
+            "citation_id": "PMID:22960745",
+            "title": "Comprehensive genomic characterization of squamous cell lung cancers.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22960745/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "We find statistically recurrent mutations in 11 genes, including mutation of TP53 in nearly all specimens.",
+            "supported_claim_zh": "178例肺鳞癌TCGA图谱显示TP53突变出现在几乎所有标本中，并存在11个基因的显著复发性突变。",
+            "supported_claim_en": "The TCGA landscape of 178 lung squamous cell carcinomas showed TP53 mutation in nearly all specimens, with statistically recurrent mutations in 11 genes.",
+            "limitation_zh": "仅针对LUSC单一亚型，未与LUAD或SCLC做诊断性比较，且为基因层面而非p.C275Y位点。",
+            "limitation_en": "LUSC-only cohort without diagnostic comparison to LUAD or SCLC; gene-level rather than locus-level (p.C275Y)."
+          }
+        ]
+      },
+      {
+        "event_id": "A04",
+        "gene": "CCND3",
+        "modality": "CNV_AMP",
+        "raw_record": "CCND3 (CNV_AMP)",
+        "detail": "Amplification",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_AMP"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.012027978897094727,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.0012898445129394531,
+          "LUSC": 0.010738134384155273,
+          "SCLC": -0.03967204689979553
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "CCND3扩增的检索文献仅涉及晚期鳞状NSCLC的CDK4/6抑制剂试验入组筛选（32例中6%）与泛癌细胞周期通路频率描述（1.8%），属治疗或通路生物学证据，不能作为LUAD/LUSC/SCLC亚型鉴别依据。",
+        "summary_en": "Retrieved CCND3 amplification literature is limited to eligibility screening in a squamous NSCLC CDK4/6 inhibitor trial (6% of 32 treated patients) and pan-cancer cell-cycle pathway frequencies (1.8%), i.e. therapeutic/pathway biology rather than subtype discrimination.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:31302234",
+            "title": "SWOG S1400C (NCT02154490)-A Phase II Study of Palbociclib for Previously Treated Cell Cycle Gene Alteration-Positive Patients with Stage IV Squamous Cell Lung Cancer (Lung-MAP Substudy).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31302234/",
+            "evidence_type": "PREDICTIVE",
+            "verbatim_support_quote": "CCND1, 81% (n = 26); CCND2, 9% (n = 3); CCND3, 6% (n = 2); and CDK4, 3% (n = 1)",
+            "supported_claim_zh": "在晚期鳞状NSCLC的palbociclib单臂II期研究中，32例可评估患者的细胞周期基因改变分布为CCND1 81%、CCND2 9%、CCND3 6%、CDK4 3%。",
+            "supported_claim_en": "In a single-arm phase II palbociclib study in advanced squamous NSCLC, cell-cycle gene alterations among 32 eligible patients were CCND1 81%, CCND2 9%, CCND3 6% and CDK4 3%.",
+            "limitation_zh": "仅限既往治疗后的晚期鳞癌试验人群，终点为药效反应，属治疗性证据，不涉及亚型诊断。",
+            "limitation_en": "Restricted to previously treated advanced squamous NSCLC trial participants; endpoints are drug response, therapeutic-only, no diagnostic value."
+          },
+          {
+            "ref_number": null,
+            "citation_id": "PMID:27196769",
+            "title": "Cell-Cycle Gene Alterations in 4,864 Tumors Analyzed by Next-Generation Sequencing: Implications for Targeted Therapeutics.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27196769/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "CCND3 (1.8%), CCND2 (1.7%), and CDK6 (1.7%)",
+            "supported_claim_zh": "在4,864例泛癌NGS样本中，CCND3改变频率为1.8%，且细胞周期通路改变的类型与频率在不同肿瘤类型及同一组织学内部存在差异。",
+            "supported_claim_en": "Across 4,864 tumours profiled by NGS, CCND3 alterations occurred in 1.8% and the type and frequency of cell-cycle pathway alterations varied between and within tumour types.",
+            "limitation_zh": "为泛癌汇总，未按LUAD/LUSC/SCLC分层，且混合多种改变类型（含扩增与突变），不能外推为CCND3扩增的亚型诊断证据。",
+            "limitation_en": "Pan-cancer aggregate without LUAD/LUSC/SCLC breakdown and mixing alteration classes, so it cannot support subtype diagnosis for CCND3 amplification."
+          }
+        ]
+      },
+      {
+        "event_id": "A05",
+        "gene": "VEGFA",
+        "modality": "CNV_AMP",
+        "raw_record": "VEGFA (CNV_AMP)",
+        "detail": "Amplification",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_AMP"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 0.07530808448791504,
+        "loo_class_logit_deltas": {
+          "LUAD": 0.027033329010009766,
+          "LUSC": -0.04827463626861572,
+          "SCLC": 0.034328341484069824
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "唯一命中文献只分析VEGFA蛋白与mRNA表达同预后的关系（仅在腺癌中与总生存负相关），未提供VEGFA基因扩增的任何亚型分布或诊断证据。",
+        "summary_en": "The only retrieved source analyses VEGFA protein/mRNA expression versus prognosis (inverse association with overall survival in adenocarcinoma only) and provides no subtype distribution or diagnostic evidence for VEGFA gene amplification.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:31892982",
+            "title": "Distinct Roles of VEGFA and ANGPT2 in Lung Adenocarcinoma and Squamous Cell Carcinoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31892982/",
+            "evidence_type": "PROGNOSTIC",
+            "verbatim_support_quote": "increased VEGFA and ANGPT2 protein levels were negatively correlated with overall survival (OS) of ADC individuals",
+            "supported_claim_zh": "VEGFA与ANGPT2蛋白高表达仅与肺腺癌（而非肺鳞癌）患者的总生存期呈负相关。",
+            "supported_claim_en": "Higher VEGFA and ANGPT2 protein levels were negatively correlated with overall survival in lung adenocarcinoma but not in squamous cell carcinoma.",
+            "limitation_zh": "基于IHC蛋白与公共数据库mRNA表达，未检测基因扩增，且属预后研究，不能作为扩增层面的诊断或亚型证据。",
+            "limitation_en": "Expression-based (IHC and public mRNA datasets) rather than copy-number analysis, and prognostic in design; not diagnostic or amplification-level evidence."
+          }
+        ]
+      },
+      {
+        "event_id": "A06",
+        "gene": "CDKN2A",
+        "modality": "CNV_DEL",
+        "raw_record": "CDKN2A (CNV_DEL)",
+        "detail": "Deletion",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_DEL"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.5276539325714111,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.08372950553894043,
+          "LUSC": 0.44392454624176025,
+          "SCLC": -0.2492184042930603
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "DIAGNOSTIC",
+        "stances": {
+          "LUAD": "SUPPORT",
+          "LUSC": "SUPPORT",
+          "SCLC": "OPPOSE"
+        },
+        "summary_zh": "CDKN2A缺失/纯合缺失在LUAD与LUSC中均为最常见的缺失事件（故不能区分LUAD与LUSC，在对两种亚型均属常见），而9p纯合缺失及CDKN2A改变在SCLC细胞系中少见。",
+        "summary_en": "CDKN2A deletion/homozygous deletion is among the most frequent losses in both LUAD and LUSC (thus not discerning LUAD from LUSC), whereas 9p homozygous deletions and CDKN2A alterations were infrequent in SCLC cell lines.",
+        "is_mandatory_disclosed": true,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 3,
+            "citation_id": "PMID:9624535",
+            "title": "Association of CDKN2A(p16)/CDKN2B(p15) alterations and homozygous chromosome arm 9p deletions in human lung carcinoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9624535/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "homozygous deletions on 9p as well as CDKN2A and CDKN2B alterations were infrequent in SCLC",
+            "supported_claim_zh": "在细胞系中CDKN2A于32个NSCLC细胞系中的20个（63%）发生突变或纯合缺失，而9p纯合缺失及CDKN2A、CDKN2B改变在SCLC细胞系中少见。",
+            "supported_claim_en": "CDKN2A was mutated or homozygously deleted in 20 of 32 NSCLC cell lines (63%), whereas 9p homozygous deletions and CDKN2A/CDKN2B alterations were infrequent in SCLC cell lines.",
+            "limitation_zh": "仅基于细胞系（32 NSCLC、16 SCLC），CDKN2A与CDKN2B改变常同时出现，未在临床标本中验证亚型诊断效能。",
+            "limitation_en": "Cell-line based only (32 NSCLC, 16 SCLC); CDKN2A and CDKN2B alterations usually co-occur and no clinical diagnostic performance is validated."
+          },
+          {
+            "ref_number": 4,
+            "citation_id": "PMID:37801862",
+            "title": "Common and distinct patterns of acquired uniparental disomy and homozygous deletions between lung squamous cell carcinomas and lung adenocarcinoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37801862/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "The most frequent aUPD and HMD were observed at CDKN2A/B region in both LUAD and LUSC.",
+            "supported_claim_zh": "在TCGA的LUAD与LUSC中，CDKN2A/B区域是最常见的获得性单亲二体与纯合缺失位点。",
+            "supported_claim_en": "In TCGA LUAD and LUSC, the most frequent acquired uniparental disomy and homozygous deletions were at the CDKN2A/B region.",
+            "limitation_zh": "为拷贝数/等位基因层面比较（含预后分析），非诊断试验；CDKN2A/B为相邻共缺失区段，无法区分LUAD与LUSC。",
+            "limitation_en": "Copy-number/allele-level comparison including survival analyses rather than a diagnostic study; CDKN2A/B are adjacent co-deleted loci and cannot separate LUAD from LUSC."
+          }
+        ]
+      },
+      {
+        "event_id": "A07",
+        "gene": "CDKN2B",
+        "modality": "CNV_DEL",
+        "raw_record": "CDKN2B (CNV_DEL)",
+        "detail": "Deletion",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_DEL"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.058005332946777344,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.03049921989440918,
+          "LUSC": 0.027506113052368164,
+          "SCLC": 0.006083309650421143
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "DIAGNOSTIC",
+        "stances": {
+          "LUAD": "SUPPORT",
+          "LUSC": "SUPPORT",
+          "SCLC": "OPPOSE"
+        },
+        "summary_zh": "CDKN2B缺失主要伴随CDKN2A共缺失出现在同一9p21.3区段，在LUAD与LUSC中均可出现（故不区分二者），而在SCLC细胞系中9p/CDKN2A-CDKN2B改变少见。",
+        "summary_en": "CDKN2B loss largely accompanies CDKN2A co-deletion within the same 9p21.3 segment and occurs in both LUAD and LUSC (not discriminating the two), while 9p/CDKN2A-CDKN2B alterations were infrequent in SCLC cell lines.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 3,
+            "citation_id": "PMID:9624535",
+            "title": "Association of CDKN2A(p16)/CDKN2B(p15) alterations and homozygous chromosome arm 9p deletions in human lung carcinoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9624535/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "homozygous deletions of the CDKN2B gene were also detected in NSCLC cell lines with CDKN2A deletions",
+            "supported_claim_zh": "在NSCLC细胞系中，CDKN2B基因纯合缺失亦见于携带CDKN2A缺失的细胞系，而CDKN2B突变与甲基化并不常见。",
+            "supported_claim_en": "In NSCLC cell lines, homozygous deletions of CDKN2B were also detected in lines with CDKN2A deletions, whereas CDKN2B mutation and methylation were infrequent.",
+            "limitation_zh": "仅细胞系数据，CDKN2B缺失与CDKN2A缺失共现于同一区段，不能作为独立亚型诊断标志。",
+            "limitation_en": "Cell-line data only; CDKN2B deletion co-occurs with CDKN2A deletion in the same region and is not an independent subtype marker."
+          },
+          {
+            "ref_number": 7,
+            "citation_id": "PMID:28977839",
+            "title": "Genetic defects of the IRF1-mediated major histocompatibility complex class I antigen presentation pathway occur prevalently in the JAK2 gene in non-small cell lung cancer.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28977839/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "deletions of PD-L1 gene (CD274), PD-L2 gene (PDCD1LG2), PTPRD, and CDKN2A/CDKN2B",
+            "supported_claim_zh": "在TCGA的1,016例LUAD与LUSC中，JAK2缺失常（但非总是）伴随CD274、PDCD1LG2、PTPRD及CDKN2A/CDKN2B的9p24.1-9p21.3区段缺失。",
+            "supported_claim_en": "In 1,016 TCGA LUAD and LUSC cases, JAK2 deletions were frequently but not always associated with deletions of CD274, PDCD1LG2, PTPRD and CDKN2A/CDKN2B across 9p24.1-9p21.3.",
+            "limitation_zh": "聚焦IFNγ-IRF1通路缺陷与免疫表型，未评估CDKN2B缺失的亚型诊断效能，且为区段性共缺失描述。",
+            "limitation_en": "Focused on IFNγ-IRF1 pathway defects and immune phenotype; no diagnostic performance for CDKN2B loss and only segmental co-deletion is described."
+          }
+        ]
+      },
+      {
+        "event_id": "A08",
+        "gene": "MTAP",
+        "modality": "CNV_DEL",
+        "raw_record": "MTAP (CNV_DEL)",
+        "detail": "Deletion",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_DEL"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.1104128360748291,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.04774880409240723,
+          "LUSC": 0.06266410648822784,
+          "SCLC": 0.024231374263763428
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "NON_SPECIFIC",
+          "LUSC": "NON_SPECIFIC",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "MTAP 缺失见于肺腺癌与肺鳞癌等 NSCLC 各组织学类型（非亚型特异性改变），命中文献集中于基因组图谱描述与 PRMT5 抑制剂等治疗方向，未提供用于 LUAD/LUSC 鉴别或涉及 SCLC 的诊断证据。",
+        "summary_en": "MTAP loss occurs across NSCLC histologies including lung adenocarcinoma and squamous cell carcinoma, i.e. is not subtype-specific, and the retrieved literature addresses genomic landscape description and PRMT5-inhibitor therapy rather than LUAD/LUSC discrimination or SCLC.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 8,
+            "citation_id": "PMID:35747993",
+            "title": "Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35747993/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "exhibited MTAP loss distributed in adenocarcinoma (59%), squamous cell carcinoma (22%)",
+            "supported_claim_zh": "在 29,379 例晚期 NSCLC 全面基因组检测中，MTAP 缺失分布于腺癌（59%）与鳞状细胞癌（22%）等组织学类型，未被描述为某一亚型特异。",
+            "supported_claim_en": "Among advanced NSCLC cases profiled by comprehensive genomic profiling, MTAP loss was distributed across adenocarcinoma (59%) and squamous cell carcinoma (22%) rather than being restricted to one subtype.",
+            "limitation_zh": "队列为晚期 NSCLC（摘要所列组织学为腺癌、鳞癌、NSCLC NOS 及个别大细胞神经内分泌癌、肉瘤样癌、腺鳞癌），未报告 SCLC；所给比例是 MTAP 缺失病例内部的构成比而非各亚型内发生率；研究以 PRMT5 合成致死等治疗策略为主要目的。",
+            "limitation_en": "The cohort was advanced NSCLC (histologies listed as adenocarcinoma, squamous cell carcinoma, NSCLC NOS plus single-digit % of large-cell neuroendocrine, sarcomatoid and adenosquamous carcinoma) and did not report SCLC; the percentages are shares within MTAP-lost cases, not subtype-specific prevalences; the study is framed around PRMT5 synthetic-lethality therapy."
+          },
+          {
+            "ref_number": 9,
+            "citation_id": "PMID:15329275",
+            "title": "[Expression and clinical significance of methylthioadenosine phosphorylase gene in patients with non-small cell lung cancer].",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15329275/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "The low expression rates were not significantly different between lung adenocarcinoma and squamous cell carcinoma.",
+            "supported_claim_zh": "在 15 例 NSCLC（8 例鳞癌、7 例腺癌）中，MTAP 低表达率在肺腺癌与鳞癌之间无显著差异。",
+            "supported_claim_en": "In 15 NSCLC patients (8 squamous cell carcinoma, 7 adenocarcinoma), the frequency of low MTAP expression did not differ significantly between lung adenocarcinoma and squamous cell carcinoma.",
+            "limitation_zh": "样本量极小（15 例患者、30 份标本），检测的是 MTAP mRNA/蛋白表达水平而非拷贝数缺失，仅涉分化程度相关性，未涉及 SCLC，亦未评估亚型诊断效能。",
+            "limitation_en": "Very small sample (15 patients, 30 samples); assayed MTAP mRNA/protein expression rather than copy-number deletion; addressed differentiation grade only, with no SCLC and no evaluation of subtype diagnostic performance."
+          }
+        ]
+      },
+      {
+        "event_id": "A09",
+        "gene": "TPK1::TMPRSS2",
+        "modality": "FUSION_REPORTED",
+        "raw_record": "TPK1::TMPRSS2",
+        "detail": "Fusion (TPK1::TMPRSS2)",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "FUSION"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 0.10202598571777344,
+        "loo_class_logit_deltas": {
+          "LUAD": 0.0875539779663086,
+          "LUSC": -0.014471888542175293,
+          "SCLC": -0.02300029993057251
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "本次检索未命中该位点或基因的肺癌亚型诊断原文，归为证据不足。",
+        "summary_en": "No lung cancer subtype-diagnostic primary abstract matched this locus or gene; classified as insufficient evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": []
+      }
+    ],
+    "combinations": [
+      {
+        "event_ids": [
+          "A04",
+          "A06"
+        ],
+        "combination_label_zh": "CCND3 与 CDKN2A 细胞周期通路改变共同提及（TARGETED_PAIR）",
+        "combination_label_en": "Co-mentioned CCND3 and CDKN2A cell-cycle pathway alterations (TARGETED_PAIR)",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "两项泛癌细胞周期通路图谱仅在同一基因列表中同时收录 CCND3 与 CDKN2A 改变，未直接分析二者共存，也无任何肺亚型鉴别证据。",
+        "summary_en": "Two pan-cancer cyclin/cell-cycle profiling studies list CCND3 and CDKN2A in the same gene panel only, without direct analysis of their co-occurrence or any lung-subtype discrimination.",
+        "citations": [
+          {
+            "citation_id": "PMID:27196769",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "在一项 4,864 例泛癌 NGS 分析中，细胞周期通路异常分别为 CDKN2A/B（20.1%）与 CCND3（1.8%），二者仅作为通路内并列基因被报告。",
+            "supported_claim_en": "In a pan-cancer NGS analysis of 4,864 tumors, cell-cycle aberrations included CDKN2A/B (20.1%) and CCND3 (1.8%), reported only as listed genes within the same pathway.",
+            "limitation_zh": "泛癌汇总数据（182/236 基因 panel），未给出 CCND3 与 CDKN2A 的直接共存检验，重点为靶向治疗开发；无肺亚型（含 SCLC）鉴别分析。",
+            "limitation_en": "Pan-cancer aggregate data (182/236-gene panel) with no direct co-occurrence test for CCND3 and CDKN2A; framed for targeted-therapy development; no lung-subtype (including SCLC) discrimination analysis.",
+            "verbatim_support_quote": "CDKN2A/B (20.1% of all patients), RB1 (7.6%), CCND1 (6.1%), CCNE1 (3.6%), CDK4 (3.2%), CCND3 (1.8%)"
+          },
+          {
+            "citation_id": "PMID:32885893",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "在 190,247 例实体瘤的周期蛋白通路分析中，CDKN2A 缺失（13.9%）与 CDKN2B 缺失（12.5%）最常见，CCND3 仅被列为激活/致敏类周期蛋白基因之一。",
+            "supported_claim_en": "In cyclin-pathway profiling of 190,247 solid tumors, CDKN2A (13.9%) and CDKN2B loss (12.5%) were the most frequent alterations, with CCND3 listed only among activating/sensitizing cyclin genes.",
+            "limitation_zh": "泛癌汇总且以治疗方向为导向（315 基因 panel）；未就 CCND3 与 CDKN2A 共存关系或肺亚型鉴别提供结论。",
+            "limitation_en": "Pan-cancer and therapy-oriented (315-gene panel); provides no conclusion on CCND3–CDKN2A co-occurrence or lung-subtype discrimination.",
+            "verbatim_support_quote": "The most frequent alterations included CDKN2A (13.9%) and CDKN2B loss (12.5%)."
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A04",
+          "A07"
+        ],
+        "combination_label_zh": "CCND3 与 CDKN2B 细胞周期通路改变共同提及（TARGETED_PAIR）",
+        "combination_label_en": "Co-mentioned CCND3 and CDKN2B cell-cycle pathway alterations (TARGETED_PAIR)",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "仅有一项泛癌周期蛋白通路图谱将 CCND3 与 CDKN2B 缺失同时纳入分析列表，未评价二者共存或肺亚型鉴别力。",
+        "summary_en": "Only one pan-cancer cyclin-pathway profiling study lists CCND3 and CDKN2B loss in the same analyzed gene set, without evaluating their co-occurrence or lung-subtype discrimination.",
+        "citations": [
+          {
+            "citation_id": "PMID:32885893",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "该 190,247 例实体瘤研究中，CCND3 与 CDKN2B（缺失）同属被分析的激活/致敏类周期蛋白基因集合。",
+            "supported_claim_en": "In this 190,247 solid-tumor study, CCND3 and CDKN2B (loss) both belong to the analyzed set of activating/sensitizing cyclin genes.",
+            "limitation_zh": "泛癌汇总、以治疗方向为目标；摘要未报告 CCND3 与 CDKN2B 缺失的具体共存频率，也未涉及肺亚型诊断。",
+            "limitation_en": "Pan-cancer and therapeutically oriented; the abstract reports no co-occurrence frequency for CCND3 with CDKN2B loss and does not address lung-subtype diagnosis.",
+            "verbatim_support_quote": "activating/sensitizing cyclin genes (CDK4 amplification, CDK6 amplification, CCND1, CCND2, CCND3, CDKN2B [loss]"
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A04",
+          "A08"
+        ],
+        "combination_label_zh": "CCND3 与 MTAP 缺失组合（TARGETED_PAIR，无命中）",
+        "combination_label_en": "CCND3 with MTAP deletion combination (TARGETED_PAIR, no hits)",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "检索未返回同时涉及 CCND3 与 MTAP 的文献，故无共同提及、同标本共检出或功能协同证据。",
+        "summary_en": "No retrieved literature simultaneously addresses CCND3 and MTAP, so there is no co-mention, same-specimen co-detection or functional synergy evidence.",
+        "citations": []
+      },
+      {
+        "event_ids": [
+          "A06",
+          "A01"
+        ],
+        "combination_label_zh": "CDKN2A 缺失与 EGFR 突变共存（TARGETED_PAIR）",
+        "combination_label_en": "Co-occurring CDKN2A loss and EGFR mutation (TARGETED_PAIR)",
+        "evidence_level": "COMBINATION",
+        "combination_tier": "SAME_SPECIMEN_CO_DETECTION",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "有研究在 EGFR 突变型肺腺癌类器官队列中报告同标本携带 CDKN2A/B 缺失（属 TKI 耐药与 CDK4/6 抑制剂药敏范畴），另有队列显示 EGFR 改变多见于 LUAD、CDKN2A 改变多见于 LUSC，但无研究证明该组合具备亚型鉴别力或本例存在混合/转化。",
+        "summary_en": "One organoid study reports CDKN2A/B loss within EGFR-mutant LUAD tumors (framed as TKI resistance and CDK4/6-inhibitor sensitivity), and a sequencing cohort shows EGFR alterations predominating in LUAD versus CDKN2A in LUSC, but no study demonstrates subtype-discriminating value for this pair or mixed/transformation status in this specimen.",
+        "citations": [
+          {
+            "citation_id": "PMID:40350470",
+            "evidence_type": "PREDICTIVE",
+            "supported_claim_zh": "在 EGFR 突变型肺腺癌类器官中，发生基底样偏移（basal-shift）的肿瘤常携带 CDKN2A/B 缺失并对 CDK4/6 抑制剂敏感。",
+            "supported_claim_en": "In EGFR-mutant lung adenocarcinoma organoids, basal-shift tumors frequently harbor CDKN2A/B loss and are sensitive to CDK4/6 inhibitors.",
+            "limitation_zh": "体外类器官/基因工程模型的耐药机制与药敏研究，非亚型诊断研究；未提供 LUAD/LUSC/SCLC 鉴别效能或以谱系标志界定的混合/转化诊断依据。",
+            "limitation_en": "An in vitro organoid/gene-engineering study of resistance mechanisms and drug sensitivity, not a subtype-diagnostic study; it provides no LUAD/LUSC/SCLC discrimination performance nor lineage-marker-based evidence of mixed/transformation diagnosis.",
+            "verbatim_support_quote": "Basal-shift LUADs frequently harbor CDKN2A/B loss and are sensitive to CDK4/6 inhibitors."
+          },
+          {
+            "citation_id": "PMID:36647494",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "在 260 例中国 NSCLC 手术队列中，肺腺癌最常见改变为 TP53（28%）、EGFR（27%）、PIK3CA（19%），肺鳞癌为 TP53（41%）、PIK3CA（14%）、CDKN2A（13%）。",
+            "supported_claim_en": "In a 260-patient Chinese surgical NSCLC cohort, the most frequent alterations were TP53 (28%), EGFR (27%) and PIK3CA (19%) in lung adenocarcinoma, and TP53 (41%), PIK3CA (14%) and CDKN2A (13%) in lung squamous cell carcinoma.",
+            "limitation_zh": "仅 260 例中国手术 NSCLC、21 基因 panel，未纳入 SCLC；报告的是各亚型内的单基因频次，未分析 EGFR 与 CDKN2A 的共存关系或组合鉴别力。",
+            "limitation_en": "Only 260 Chinese surgical NSCLC patients with a 21-gene panel and no SCLC; it reports within-subtype single-gene frequencies without analyzing EGFR–CDKN2A co-occurrence or combination discrimination.",
+            "verbatim_support_quote": "TP53 (28%), EGFR (27%) and PIK3CA (19%) for lung adenocarcinoma (LUAD)"
+          }
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "query_id": "S_A01",
+        "event_ids": [
+          "A01"
+        ],
+        "genes": [
+          "EGFR"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "50c6b5d6609fb0a58493394d",
+          "1249f1678a3d842b03e5291d",
+          "03f255351f12392fb947724d",
+          "8ea699214672d8adabdc4bf2",
+          "18322a60c2ab1e4bd612d51e",
+          "7c1a46349cc3f3f1fa413896",
+          "a4d950dd16a3a9b2f8e626bb",
+          "8004c44e1e4b26ac0ebc2824",
+          "21b579fda819cb9c9d652337",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "2b909bb1fb1d1760829d5c62",
+          "bfceca9e8e1d592334f92ced",
+          "aaaf53f8ddcaef3deb1713d7",
+          "a31d54fdf39c9972b1834945",
+          "62ee35a9a805b45b1ce541fa"
+        ],
+        "matched_pmids": [
+          "PMID:18829487",
+          "PMID:19596959",
+          "PMID:17429853",
+          "PMID:35747993",
+          "PMID:29581789",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:40350470",
+          "PMID:36138075",
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A02",
+        "event_ids": [
+          "A02"
+        ],
+        "genes": [
+          "EXT2"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "NO_HIT",
+        "score": 0,
+        "links": [
+          "d6cb3dafe619002bdf2d0f59",
+          "ecee21b1b4d399b522d80c73",
+          "1b17f09cdd565113c8089fec",
+          "99e459d01bcccacbb1295008",
+          "3e219b8142af80ab2f40ff3f",
+          "4d7f305cacb525af251e9b6a"
+        ],
+        "matched_pmids": [
+          "PMID:32676327",
+          "PMID:38635931",
+          "PMID:36539000"
+        ],
+        "notes": [
+          "PUBMED_GENE_MATCH"
+        ]
+      },
+      {
+        "query_id": "S_A03",
+        "event_ids": [
+          "A03"
+        ],
+        "genes": [
+          "TP53"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "0cea3e862352eacd90870559",
+          "9542f37b68a7ecec022bbd72",
+          "5a90d98636fa434f6e8bdd43",
+          "ba99efa71b9b84993718a40d",
+          "6e29ee846f8c90df93a69248",
+          "8004c44e1e4b26ac0ebc2824",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "bfceca9e8e1d592334f92ced",
+          "99e459d01bcccacbb1295008",
+          "3e219b8142af80ab2f40ff3f",
+          "4d7f305cacb525af251e9b6a",
+          "c9f5166e4d4f77a9a9d4ef5d",
+          "aaaf53f8ddcaef3deb1713d7",
+          "a31d54fdf39c9972b1834945",
+          "1b17f09cdd565113c8089fec",
+          "62ee35a9a805b45b1ce541fa"
+        ],
+        "matched_pmids": [
+          "PMID:22960745",
+          "PMID:39531992",
+          "PMID:34625038",
+          "PMID:35747993",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:36138075",
+          "PMID:32676327",
+          "PMID:38635931",
+          "PMID:36539000",
+          "PMID:40192513",
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A04",
+        "event_ids": [
+          "A04"
+        ],
+        "genes": [
+          "CCND3"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "b8cca23a3949858d91754e46",
+          "ddaad5e06fed3f6e69f43328",
+          "62ee35a9a805b45b1ce541fa",
+          "10b934d4d55203fbeb6add45",
+          "45c6a45da2895f6be3355a7d",
+          "4f449af66c16e5eb0f229acf",
+          "fd202da45f729cff8668376a",
+          "0a06ff1efc76307311089dc3",
+          "364c1399954e19ce19d3814d",
+          "d34607ec92e9b3356ee67214",
+          "c9f5166e4d4f77a9a9d4ef5d",
+          "ec1be284b5948796d87d04c9",
+          "aaaf53f8ddcaef3deb1713d7"
+        ],
+        "matched_pmids": [
+          "PMID:31302234",
+          "PMID:30950241",
+          "PMID:33281971",
+          "PMID:27196769",
+          "PMID:32885893",
+          "PMID:39211916",
+          "PMID:40192513",
+          "PMID:36040373",
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A05",
+        "event_ids": [
+          "A05"
+        ],
+        "genes": [
+          "VEGFA"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "fa34cf27cf6621320e55a357",
+          "67f69f73e8f7030243bb525d",
+          "11b88a71c5b8fa146a6c8e0a"
+        ],
+        "matched_pmids": [
+          "PMID:31892982"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A06",
+        "event_ids": [
+          "A06"
+        ],
+        "genes": [
+          "CDKN2A"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "16b1bdfd41e78470bce3b26c",
+          "852258166df07c72f16b1e8e",
+          "3abff53bb4556b6fd15beae1",
+          "03f255351f12392fb947724d",
+          "5a90d98636fa434f6e8bdd43",
+          "7a1fc8a2918cde580365cb68",
+          "eb15e1af3f04da961b6aecbe",
+          "53023de099efa300bf43133d",
+          "21b579fda819cb9c9d652337",
+          "0a06ff1efc76307311089dc3",
+          "ee5d09d0a760ea17dae5b05a",
+          "364c1399954e19ce19d3814d",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "2b909bb1fb1d1760829d5c62",
+          "f9f8cbff51a63d6ff973d45a",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:22960745",
+          "PMID:37801862",
+          "PMID:9624535",
+          "PMID:28977839",
+          "PMID:29581789",
+          "PMID:27196769",
+          "PMID:40229853",
+          "PMID:32885893",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:40350470",
+          "PMID:41833902",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A07",
+        "event_ids": [
+          "A07"
+        ],
+        "genes": [
+          "CDKN2B"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "bc9dff18e727e6083561db5d",
+          "3abff53bb4556b6fd15beae1",
+          "852258166df07c72f16b1e8e",
+          "eb15e1af3f04da961b6aecbe",
+          "53023de099efa300bf43133d",
+          "364c1399954e19ce19d3814d",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:9624535",
+          "PMID:28977839",
+          "PMID:32885893",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A08",
+        "event_ids": [
+          "A08"
+        ],
+        "genes": [
+          "MTAP"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "a31f0ab419a0ea0a948c547b",
+          "04a4083f4f3718ac80c5db70",
+          "10b934d4d55203fbeb6add45",
+          "8004c44e1e4b26ac0ebc2824",
+          "de3909a1105cf925235310ca",
+          "f0b95fb42a1213b525c6ab18",
+          "f9f8cbff51a63d6ff973d45a",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:39293516",
+          "PMID:15329275",
+          "PMID:41833902",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A09",
+        "event_ids": [
+          "A09"
+        ],
+        "genes": [
+          "TPK1",
+          "TMPRSS2"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "SEARCH_RETURNED",
+        "score": 0,
+        "links": [
+          "f189d5526215a8ee42744dc6",
+          "0d32c474670b24d6476b06a6",
+          "ecf41a2ef6010b3aac1740d3"
+        ],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_CDKN2A",
+        "event_ids": [
+          "A04",
+          "A06"
+        ],
+        "genes": [
+          "CCND3",
+          "CDKN2A"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "SEARCH_RETURNED",
+        "score": 1,
+        "links": [
+          "17778398db891a5c5f569876",
+          "03f255351f12392fb947724d",
+          "b42dc7743bdbf39195bd1852",
+          "0a06ff1efc76307311089dc3",
+          "364c1399954e19ce19d3814d"
+        ],
+        "matched_pmids": [
+          "PMID:27196769",
+          "PMID:32885893"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_CCND3_CDKN2B",
+        "event_ids": [
+          "A04",
+          "A07"
+        ],
+        "genes": [
+          "CCND3",
+          "CDKN2B"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "SEARCH_RETURNED",
+        "score": 1,
+        "links": [
+          "d4a54b289bf4ed4b65b7c7d5",
+          "8ea699214672d8adabdc4bf2",
+          "eeb7ca587968dc70741cc0ca",
+          "364c1399954e19ce19d3814d"
+        ],
+        "matched_pmids": [
+          "PMID:32885893"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_CCND3_EGFR",
+        "event_ids": [
+          "A04",
+          "A01"
+        ],
+        "genes": [
+          "CCND3",
+          "EGFR"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "aaaf53f8ddcaef3deb1713d7",
+          "62ee35a9a805b45b1ce541fa"
+        ],
+        "matched_pmids": [
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_EXT2",
+        "event_ids": [
+          "A04",
+          "A02"
+        ],
+        "genes": [
+          "CCND3",
+          "EXT2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_MTAP",
+        "event_ids": [
+          "A04",
+          "A08"
+        ],
+        "genes": [
+          "CCND3",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "SEARCH_RETURNED",
+        "score": 1,
+        "links": [
+          "0ea6ea12a174ca20f8527142",
+          "10b934d4d55203fbeb6add45",
+          "f5db0f611ae80356f97fd9aa"
+        ],
+        "matched_pmids": [],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_CCND3_TMPRSS2",
+        "event_ids": [
+          "A04",
+          "A09"
+        ],
+        "genes": [
+          "CCND3",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_TP53",
+        "event_ids": [
+          "A04",
+          "A03"
+        ],
+        "genes": [
+          "CCND3",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "c9f5166e4d4f77a9a9d4ef5d",
+          "aaaf53f8ddcaef3deb1713d7",
+          "62ee35a9a805b45b1ce541fa"
+        ],
+        "matched_pmids": [
+          "PMID:40192513",
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_TPK1",
+        "event_ids": [
+          "A04",
+          "A09"
+        ],
+        "genes": [
+          "CCND3",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CCND3_VEGFA",
+        "event_ids": [
+          "A04",
+          "A05"
+        ],
+        "genes": [
+          "CCND3",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": -4,
+        "links": [],
+        "matched_pmids": [],
+        "notes": [
+          "POSSIBLE_SHARED_SEGMENT"
+        ]
+      },
+      {
+        "query_id": "P_CDKN2A_CDKN2B",
+        "event_ids": [
+          "A06",
+          "A07"
+        ],
+        "genes": [
+          "CDKN2A",
+          "CDKN2B"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "852258166df07c72f16b1e8e",
+          "3abff53bb4556b6fd15beae1",
+          "eb15e1af3f04da961b6aecbe",
+          "53023de099efa300bf43133d",
+          "364c1399954e19ce19d3814d",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:9624535",
+          "PMID:28977839",
+          "PMID:32885893",
+          "PMID:36138075"
+        ],
+        "notes": [
+          "POSSIBLE_SHARED_SEGMENT",
+          "MULTIPLE_DISRUPTIVE_CANDIDATES",
+          "CO_MENTION"
+        ]
+      },
+      {
+        "query_id": "P_CDKN2A_EGFR",
+        "event_ids": [
+          "A06",
+          "A01"
+        ],
+        "genes": [
+          "CDKN2A",
+          "EGFR"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "SEARCH_RETURNED",
+        "score": 1,
+        "links": [
+          "192c02be8943a375459a9190",
+          "b709e4e713d39478dc8b540b",
+          "a31d54fdf39c9972b1834945",
+          "21b579fda819cb9c9d652337",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "2b909bb1fb1d1760829d5c62",
+          "bfceca9e8e1d592334f92ced"
+        ],
+        "matched_pmids": [
+          "PMID:29581789",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:40350470",
+          "PMID:36138075"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_CDKN2A_EXT2",
+        "event_ids": [
+          "A06",
+          "A02"
+        ],
+        "genes": [
+          "CDKN2A",
+          "EXT2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2A_MTAP",
+        "event_ids": [
+          "A06",
+          "A08"
+        ],
+        "genes": [
+          "CDKN2A",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": -2,
+        "links": [
+          "f9f8cbff51a63d6ff973d45a",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:41833902",
+          "PMID:36138075"
+        ],
+        "notes": [
+          "POSSIBLE_SHARED_SEGMENT",
+          "MULTIPLE_DISRUPTIVE_CANDIDATES"
+        ]
+      },
+      {
+        "query_id": "P_CDKN2A_TMPRSS2",
+        "event_ids": [
+          "A06",
+          "A09"
+        ],
+        "genes": [
+          "CDKN2A",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2A_TP53",
+        "event_ids": [
+          "A06",
+          "A03"
+        ],
+        "genes": [
+          "CDKN2A",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "5a90d98636fa434f6e8bdd43",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:22960745",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2A_TPK1",
+        "event_ids": [
+          "A06",
+          "A09"
+        ],
+        "genes": [
+          "CDKN2A",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2A_VEGFA",
+        "event_ids": [
+          "A06",
+          "A05"
+        ],
+        "genes": [
+          "CDKN2A",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_EGFR",
+        "event_ids": [
+          "A07",
+          "A01"
+        ],
+        "genes": [
+          "CDKN2B",
+          "EGFR"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_EXT2",
+        "event_ids": [
+          "A07",
+          "A02"
+        ],
+        "genes": [
+          "CDKN2B",
+          "EXT2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_MTAP",
+        "event_ids": [
+          "A07",
+          "A08"
+        ],
+        "genes": [
+          "CDKN2B",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": -2,
+        "links": [
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:36138075"
+        ],
+        "notes": [
+          "POSSIBLE_SHARED_SEGMENT",
+          "MULTIPLE_DISRUPTIVE_CANDIDATES"
+        ]
+      },
+      {
+        "query_id": "P_CDKN2B_TMPRSS2",
+        "event_ids": [
+          "A07",
+          "A09"
+        ],
+        "genes": [
+          "CDKN2B",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_TP53",
+        "event_ids": [
+          "A07",
+          "A03"
+        ],
+        "genes": [
+          "CDKN2B",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_TPK1",
+        "event_ids": [
+          "A07",
+          "A09"
+        ],
+        "genes": [
+          "CDKN2B",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_CDKN2B_VEGFA",
+        "event_ids": [
+          "A07",
+          "A05"
+        ],
+        "genes": [
+          "CDKN2B",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_EXT2",
+        "event_ids": [
+          "A01",
+          "A02"
+        ],
+        "genes": [
+          "EGFR",
+          "EXT2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_MTAP",
+        "event_ids": [
+          "A01",
+          "A08"
+        ],
+        "genes": [
+          "EGFR",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "8004c44e1e4b26ac0ebc2824",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_TMPRSS2",
+        "event_ids": [
+          "A01",
+          "A09"
+        ],
+        "genes": [
+          "EGFR",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_TP53",
+        "event_ids": [
+          "A01",
+          "A03"
+        ],
+        "genes": [
+          "EGFR",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "8004c44e1e4b26ac0ebc2824",
+          "f38fe64e5a7709012f8940f0",
+          "ec35fa0b98f733976a93fcae",
+          "c3ca225bf85be110c2060671",
+          "bfceca9e8e1d592334f92ced",
+          "aaaf53f8ddcaef3deb1713d7",
+          "a31d54fdf39c9972b1834945",
+          "62ee35a9a805b45b1ce541fa"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:26430808",
+          "PMID:36647494",
+          "PMID:19472407",
+          "PMID:36138075",
+          "PMID:34058070"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_TPK1",
+        "event_ids": [
+          "A01",
+          "A09"
+        ],
+        "genes": [
+          "EGFR",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_VEGFA",
+        "event_ids": [
+          "A01",
+          "A05"
+        ],
+        "genes": [
+          "EGFR",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EXT2_MTAP",
+        "event_ids": [
+          "A02",
+          "A08"
+        ],
+        "genes": [
+          "EXT2",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EXT2_TMPRSS2",
+        "event_ids": [
+          "A02",
+          "A09"
+        ],
+        "genes": [
+          "EXT2",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EXT2_TP53",
+        "event_ids": [
+          "A02",
+          "A03"
+        ],
+        "genes": [
+          "EXT2",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "99e459d01bcccacbb1295008",
+          "3e219b8142af80ab2f40ff3f",
+          "4d7f305cacb525af251e9b6a",
+          "1b17f09cdd565113c8089fec"
+        ],
+        "matched_pmids": [
+          "PMID:32676327",
+          "PMID:38635931",
+          "PMID:36539000"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EXT2_TPK1",
+        "event_ids": [
+          "A02",
+          "A09"
+        ],
+        "genes": [
+          "EXT2",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EXT2_VEGFA",
+        "event_ids": [
+          "A02",
+          "A05"
+        ],
+        "genes": [
+          "EXT2",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_TMPRSS2",
+        "event_ids": [
+          "A08",
+          "A09"
+        ],
+        "genes": [
+          "MTAP",
+          "TMPRSS2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_TP53",
+        "event_ids": [
+          "A08",
+          "A03"
+        ],
+        "genes": [
+          "MTAP",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "8004c44e1e4b26ac0ebc2824",
+          "bfceca9e8e1d592334f92ced",
+          "a31d54fdf39c9972b1834945"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_TPK1",
+        "event_ids": [
+          "A08",
+          "A09"
+        ],
+        "genes": [
+          "MTAP",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_VEGFA",
+        "event_ids": [
+          "A08",
+          "A05"
+        ],
+        "genes": [
+          "MTAP",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TMPRSS2_TP53",
+        "event_ids": [
+          "A09",
+          "A03"
+        ],
+        "genes": [
+          "TMPRSS2",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TMPRSS2_VEGFA",
+        "event_ids": [
+          "A09",
+          "A05"
+        ],
+        "genes": [
+          "TMPRSS2",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TP53_TPK1",
+        "event_ids": [
+          "A03",
+          "A09"
+        ],
+        "genes": [
+          "TP53",
+          "TPK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TP53_VEGFA",
+        "event_ids": [
+          "A03",
+          "A05"
+        ],
+        "genes": [
+          "TP53",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TPK1_VEGFA",
+        "event_ids": [
+          "A09",
+          "A05"
+        ],
+        "genes": [
+          "TPK1",
+          "VEGFA"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      }
+    ],
+    "l3_appendix": {
+      "raw_events": [
+        {
+          "event_id": "A01",
+          "raw_index": 0,
+          "modality": "SNV_INDEL",
+          "raw_record": "EGFR_p.N771dup",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EGFR_p.N771dup"
+          ],
+          "gene": "EGFR",
+          "partner_genes": [
+            "EGFR"
+          ],
+          "detail": "p.N771dup",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "EGFR"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "HOTSPOT_INFRAME"
+          ],
+          "hotspot_codons": [
+            "EGFR:I:771"
+          ],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 2.9787110090255737,
+          "loo_class_logit_deltas": {
+            "LUAD": 1.4096719026565552,
+            "LUSC": -1.5690391063690186,
+            "SCLC": -0.20219579339027405
+          },
+          "loo_top1_flipped": true,
+          "loo_without_event_top1": "LUSC"
+        },
+        {
+          "event_id": "A02",
+          "raw_index": 1,
+          "modality": "SNV_INDEL",
+          "raw_record": "EXT2_p.V476L",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EXT2_p.V476L"
+          ],
+          "gene": "EXT2",
+          "partner_genes": [
+            "EXT2"
+          ],
+          "detail": "p.V476L",
+          "encoding_status": "NOT_ENCODED",
+          "encoded_in_folds": 0,
+          "genes_in_vocab": [],
+          "genes_not_in_vocab": [
+            "EXT2"
+          ],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "NOT_ENCODED",
+          "loo_delta_top1_vs_top2": null,
+          "loo_class_logit_deltas": null,
+          "loo_top1_flipped": null,
+          "loo_without_event_top1": null
+        },
+        {
+          "event_id": "A03",
+          "raw_index": 2,
+          "modality": "SNV_INDEL",
+          "raw_record": "TP53_p.C275Y",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "TP53_p.C275Y"
+          ],
+          "gene": "TP53",
+          "partner_genes": [
+            "TP53"
+          ],
+          "detail": "p.C275Y",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "TP53"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "HOTSPOT_MISSENSE"
+          ],
+          "hotspot_codons": [
+            "TP53:M:275"
+          ],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.23138165473937988,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.08006644248962402,
+            "LUSC": 0.15131521224975586,
+            "SCLC": -0.17559516429901123
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A04",
+          "raw_index": 3,
+          "modality": "CNV_AMP",
+          "raw_record": "CCND3 (CNV_AMP)",
+          "raw_tuple": [
+            "CNV_AMP",
+            "CCND3"
+          ],
+          "gene": "CCND3",
+          "partner_genes": [
+            "CCND3"
+          ],
+          "detail": "Amplification",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "CCND3"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_AMP"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.012027978897094727,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.0012898445129394531,
+            "LUSC": 0.010738134384155273,
+            "SCLC": -0.03967204689979553
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A05",
+          "raw_index": 4,
+          "modality": "CNV_AMP",
+          "raw_record": "VEGFA (CNV_AMP)",
+          "raw_tuple": [
+            "CNV_AMP",
+            "VEGFA"
+          ],
+          "gene": "VEGFA",
+          "partner_genes": [
+            "VEGFA"
+          ],
+          "detail": "Amplification",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "VEGFA"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_AMP"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 0.07530808448791504,
+          "loo_class_logit_deltas": {
+            "LUAD": 0.027033329010009766,
+            "LUSC": -0.04827463626861572,
+            "SCLC": 0.034328341484069824
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A06",
+          "raw_index": 5,
+          "modality": "CNV_DEL",
+          "raw_record": "CDKN2A (CNV_DEL)",
+          "raw_tuple": [
+            "CNV_DEL",
+            "CDKN2A"
+          ],
+          "gene": "CDKN2A",
+          "partner_genes": [
+            "CDKN2A"
+          ],
+          "detail": "Deletion",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "CDKN2A"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_DEL"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.5276539325714111,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.08372950553894043,
+            "LUSC": 0.44392454624176025,
+            "SCLC": -0.2492184042930603
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A07",
+          "raw_index": 6,
+          "modality": "CNV_DEL",
+          "raw_record": "CDKN2B (CNV_DEL)",
+          "raw_tuple": [
+            "CNV_DEL",
+            "CDKN2B"
+          ],
+          "gene": "CDKN2B",
+          "partner_genes": [
+            "CDKN2B"
+          ],
+          "detail": "Deletion",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "CDKN2B"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_DEL"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.058005332946777344,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.03049921989440918,
+            "LUSC": 0.027506113052368164,
+            "SCLC": 0.006083309650421143
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A08",
+          "raw_index": 7,
+          "modality": "CNV_DEL",
+          "raw_record": "MTAP (CNV_DEL)",
+          "raw_tuple": [
+            "CNV_DEL",
+            "MTAP"
+          ],
+          "gene": "MTAP",
+          "partner_genes": [
+            "MTAP"
+          ],
+          "detail": "Deletion",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "MTAP"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_DEL"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.1104128360748291,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.04774880409240723,
+            "LUSC": 0.06266410648822784,
+            "SCLC": 0.024231374263763428
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A09",
+          "raw_index": 8,
+          "modality": "FUSION_REPORTED",
+          "raw_record": "TPK1::TMPRSS2",
+          "raw_tuple": [
+            "FUSION_REPORTED",
+            "TPK1",
+            "TMPRSS2"
+          ],
+          "gene": "TPK1::TMPRSS2",
+          "partner_genes": [
+            "TPK1",
+            "TMPRSS2"
+          ],
+          "detail": "Fusion (TPK1::TMPRSS2)",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "TMPRSS2"
+          ],
+          "genes_not_in_vocab": [
+            "TPK1"
+          ],
+          "bio_tiers": [
+            "FUSION"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 0.10202598571777344,
+          "loo_class_logit_deltas": {
+            "LUAD": 0.0875539779663086,
+            "LUSC": -0.014471888542175293,
+            "SCLC": -0.02300029993057251
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        }
+      ],
+      "encoding_mapped": true,
+      "references": [
+        {
+          "ref_number": 1,
+          "citation_id": "PMID:36647494",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Characterization of driver mutations in Chinese non-small cell lung cancer patients using a novel targeted sequencing panel.",
+          "journal_or_db": "J Thorac Dis",
+          "evidence_type": "BIOLOGY",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36647494/",
+          "supported_claim_zh": "在260例中国NSCLC手术队列中，TP53为LUAD（28%）和LUSC（41%）中最常见的驱动改变基因之一。",
+          "supported_claim_en": "In a cohort of 260 Chinese surgical NSCLC patients, TP53 was among the most frequently altered driver genes in LUAD (28%) and LUSC (41%).",
+          "limitation_zh": "为驱动基因频率描述，未报告TP53 p.C275Y等具体位点，也未提供组织学亚型诊断效能（区分度）评估。",
+          "limitation_en": "Descriptive driver-gene frequencies; no locus-specific data on TP53 p.C275Y and no diagnostic discrimination metrics."
+        },
+        {
+          "ref_number": 2,
+          "citation_id": "PMID:22960745",
+          "source": "PUBMED",
+          "authors": "Cancer Genome Atlas Research Network",
+          "title": "Comprehensive genomic characterization of squamous cell lung cancers.",
+          "journal_or_db": "Nature",
+          "evidence_type": "BIOLOGY",
+          "year": 2012,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22960745/",
+          "supported_claim_zh": "178例肺鳞癌TCGA图谱显示TP53突变出现在几乎所有标本中，并存在11个基因的显著复发性突变。",
+          "supported_claim_en": "The TCGA landscape of 178 lung squamous cell carcinomas showed TP53 mutation in nearly all specimens, with statistically recurrent mutations in 11 genes.",
+          "limitation_zh": "仅针对LUSC单一亚型，未与LUAD或SCLC做诊断性比较，且为基因层面而非p.C275Y位点。",
+          "limitation_en": "LUSC-only cohort without diagnostic comparison to LUAD or SCLC; gene-level rather than locus-level (p.C275Y)."
+        },
+        {
+          "ref_number": 3,
+          "citation_id": "PMID:9624535",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Association of CDKN2A(p16)/CDKN2B(p15) alterations and homozygous chromosome arm 9p deletions in human lung carcinoma.",
+          "journal_or_db": "Genes Chromosomes Cancer",
+          "evidence_type": "BIOLOGY",
+          "year": 1998,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9624535/",
+          "supported_claim_zh": "在细胞系中CDKN2A于32个NSCLC细胞系中的20个（63%）发生突变或纯合缺失，而9p纯合缺失及CDKN2A、CDKN2B改变在SCLC细胞系中少见。",
+          "supported_claim_en": "CDKN2A was mutated or homozygously deleted in 20 of 32 NSCLC cell lines (63%), whereas 9p homozygous deletions and CDKN2A/CDKN2B alterations were infrequent in SCLC cell lines.",
+          "limitation_zh": "仅基于细胞系（32 NSCLC、16 SCLC），CDKN2A与CDKN2B改变常同时出现，未在临床标本中验证亚型诊断效能。",
+          "limitation_en": "Cell-line based only (32 NSCLC, 16 SCLC); CDKN2A and CDKN2B alterations usually co-occur and no clinical diagnostic performance is validated."
+        },
+        {
+          "ref_number": 4,
+          "citation_id": "PMID:37801862",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Common and distinct patterns of acquired uniparental disomy and homozygous deletions between lung squamous cell carcinomas and lung adenocarcinoma.",
+          "journal_or_db": "Neoplasia",
+          "evidence_type": "BIOLOGY",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37801862/",
+          "supported_claim_zh": "在TCGA的LUAD与LUSC中，CDKN2A/B区域是最常见的获得性单亲二体与纯合缺失位点。",
+          "supported_claim_en": "In TCGA LUAD and LUSC, the most frequent acquired uniparental disomy and homozygous deletions were at the CDKN2A/B region.",
+          "limitation_zh": "为拷贝数/等位基因层面比较（含预后分析），非诊断试验；CDKN2A/B为相邻共缺失区段，无法区分LUAD与LUSC。",
+          "limitation_en": "Copy-number/allele-level comparison including survival analyses rather than a diagnostic study; CDKN2A/B are adjacent co-deleted loci and cannot separate LUAD from LUSC."
+        },
+        {
+          "ref_number": 5,
+          "citation_id": "PMID:18829487",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Epidermal growth factor receptor mutations in small cell lung cancer.",
+          "journal_or_db": "Clin Cancer Res",
+          "evidence_type": "BIOLOGY",
+          "year": 2008,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18829487/",
+          "supported_claim_zh": "在122例SCLC单中心队列中，EGFR突变仅在5例（4%）检出，且患者以轻度吸烟者及组织学复合亚型为主。",
+          "supported_claim_en": "In a single-institute cohort of 122 SCLCs, EGFR mutations were found in only five cases (4%), mainly light smokers with histologic combined subtype.",
+          "limitation_zh": "为SCLC总体基因水平检测，仅讨论EGFR突变是否存在，未涉及外显子20重复（p.N771dup）等具体位点，也非亚型诊断效能研究。",
+          "limitation_en": "Gene-level detection in an SCLC cohort only; no exon 20 duplication (p.N771dup) locus data and no formal diagnostic-performance analysis."
+        },
+        {
+          "ref_number": 6,
+          "citation_id": "PMID:17429853",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Database of somatic mutations in EGFR with analyses revealing indel hotspots but no smoking-associated signature.",
+          "journal_or_db": "Hum Mutat",
+          "evidence_type": "PREDICTIVE",
+          "year": 2007,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17429853/",
+          "supported_claim_zh": "在809个已报道EGFR体细胞突变中，四个超级热点占全部突变的70%，而三分之二的独特突变仅被报道过一次。",
+          "supported_claim_en": "Among 809 reported somatic EGFR mutations, four super hotspots accounted for 70% while two-thirds of unique variants were reported only once.",
+          "limitation_zh": "为变异数据库汇总，重点在外显子19微小缺失/插入及TKI反应，未专门给出外显子20 N771重复的诊断或亚型意义。",
+          "limitation_en": "Aggregated database analysis focused on exon 19 microdeletions/indels and TKI response; no locus-specific data on exon 20 N771 duplication."
+        },
+        {
+          "ref_number": 7,
+          "citation_id": "PMID:28977839",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Genetic defects of the IRF1-mediated major histocompatibility complex class I antigen presentation pathway occur prevalently in the JAK2 gene in non-small cell lung cancer.",
+          "journal_or_db": "Oncotarget",
+          "evidence_type": "PREDICTIVE",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28977839/",
+          "supported_claim_zh": "在TCGA的1,016例LUAD与LUSC中，JAK2缺失常（但非总是）伴随CD274、PDCD1LG2、PTPRD及CDKN2A/CDKN2B的9p24.1-9p21.3区段缺失。",
+          "supported_claim_en": "In 1,016 TCGA LUAD and LUSC cases, JAK2 deletions were frequently but not always associated with deletions of CD274, PDCD1LG2, PTPRD and CDKN2A/CDKN2B across 9p24.1-9p21.3.",
+          "limitation_zh": "聚焦IFNγ-IRF1通路缺陷与免疫表型，未评估CDKN2B缺失的亚型诊断效能，且为区段性共缺失描述。",
+          "limitation_en": "Focused on IFNγ-IRF1 pathway defects and immune phenotype; no diagnostic performance for CDKN2B loss and only segmental co-deletion is described."
+        },
+        {
+          "ref_number": 8,
+          "citation_id": "PMID:35747993",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency.",
+          "journal_or_db": "Cancer Med",
+          "evidence_type": "BIOLOGY",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35747993/",
+          "supported_claim_zh": "在 29,379 例晚期 NSCLC 全面基因组检测中，MTAP 缺失分布于腺癌（59%）与鳞状细胞癌（22%）等组织学类型，未被描述为某一亚型特异。",
+          "supported_claim_en": "Among advanced NSCLC cases profiled by comprehensive genomic profiling, MTAP loss was distributed across adenocarcinoma (59%) and squamous cell carcinoma (22%) rather than being restricted to one subtype.",
+          "limitation_zh": "队列为晚期 NSCLC（摘要所列组织学为腺癌、鳞癌、NSCLC NOS 及个别大细胞神经内分泌癌、肉瘤样癌、腺鳞癌），未报告 SCLC；所给比例是 MTAP 缺失病例内部的构成比而非各亚型内发生率；研究以 PRMT5 合成致死等治疗策略为主要目的。",
+          "limitation_en": "The cohort was advanced NSCLC (histologies listed as adenocarcinoma, squamous cell carcinoma, NSCLC NOS plus single-digit % of large-cell neuroendocrine, sarcomatoid and adenosquamous carcinoma) and did not report SCLC; the percentages are shares within MTAP-lost cases, not subtype-specific prevalences; the study is framed around PRMT5 synthetic-lethality therapy."
+        },
+        {
+          "ref_number": 9,
+          "citation_id": "PMID:15329275",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "[Expression and clinical significance of methylthioadenosine phosphorylase gene in patients with non-small cell lung cancer].",
+          "journal_or_db": "Zhonghua Yi Xue Za Zhi",
+          "evidence_type": "BIOLOGY",
+          "year": 2004,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15329275/",
+          "supported_claim_zh": "在 15 例 NSCLC（8 例鳞癌、7 例腺癌）中，MTAP 低表达率在肺腺癌与鳞癌之间无显著差异。",
+          "supported_claim_en": "In 15 NSCLC patients (8 squamous cell carcinoma, 7 adenocarcinoma), the frequency of low MTAP expression did not differ significantly between lung adenocarcinoma and squamous cell carcinoma.",
+          "limitation_zh": "样本量极小（15 例患者、30 份标本），检测的是 MTAP mRNA/蛋白表达水平而非拷贝数缺失，仅涉分化程度相关性，未涉及 SCLC，亦未评估亚型诊断效能。",
+          "limitation_en": "Very small sample (15 patients, 30 samples); assayed MTAP mRNA/protein expression rather than copy-number deletion; addressed differentiation grade only, with no SCLC and no evaluation of subtype diagnostic performance."
+        },
+        {
+          "ref_number": 10,
+          "citation_id": "PMID:32676327",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "The contribution of hereditary cancer-related germline mutations to lung cancer susceptibility.",
+          "journal_or_db": "Transl Lung Cancer Res",
+          "evidence_type": "BIOLOGY",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32676327/",
+          "supported_claim_zh": "在1,026例NSCLC患者的58基因胚系面板中，可能致病性胚系变异最常见于NTRK1和EXT2。",
+          "supported_claim_en": "In 1,026 NSCLC patients tested with a 58-gene germline panel, likely-pathogenic germline variants were most common in NTRK1 and EXT2.",
+          "limitation_zh": "为胚系易感性研究，未报告EXT2 p.V476L这一具体变异，也不涉及组织学亚型鉴别诊断；胚系与体细胞归属在本例中未知。",
+          "limitation_en": "Germline susceptibility study; the specific EXT2 p.V476L variant is not reported and no histologic subtype discrimination is assessed; germline versus somatic status in this case is unknown."
+        },
+        {
+          "ref_number": 11,
+          "citation_id": "PMID:38635931",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Prognostic Model for High-Grade Neuroendocrine Carcinoma of the Lung Incorporating Genomic Profiling and Poly (ADP-ribose) Polymerase-1 Expression.",
+          "journal_or_db": "JCO Precis Oncol",
+          "evidence_type": "PROGNOSTIC",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38635931/",
+          "supported_claim_zh": "在191例肺高级别神经内分泌癌中，EXT2等12个基因的突变被识别为生存预后因素并纳入Cox模型。",
+          "supported_claim_en": "In 191 pulmonary high-grade neuroendocrine carcinomas, mutations in 12 genes including EXT2 were identified as prognostic factors and incorporated into a Cox model.",
+          "limitation_zh": "属预后模型研究（HGNEC混合人群），非亚型诊断证据，且为基因层面而非具体位点p.V476L。",
+          "limitation_en": "Prognostic modelling study in a mixed HGNEC population; not diagnostic evidence and gene-level rather than locus-specific (p.V476L)."
+        }
+      ],
+      "disclaimer_zh": "本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。",
+      "disclaimer_en": "This research report is generated by an auxiliary analysis workflow for research review only and does not replace histopathologic diagnosis or the original laboratory report."
+    }
+  }
+}

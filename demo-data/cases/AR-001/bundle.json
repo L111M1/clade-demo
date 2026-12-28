@@ -1,0 +1,664 @@
+{
+  "schema_version": "clade_interactive_v2.3",
+  "case_uid": "AR-001",
+  "issued_date": "2026-12-28",
+  "publish_status": "PUBLISHED",
+  "step1_blind_view": {
+    "case_uid": "AR-001",
+    "assay_view": "V1_FULL",
+    "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+    "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+    "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+    "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+    "events": [
+      {
+        "event_id": "A01",
+        "modality": "SNV_INDEL",
+        "gene": "JAK1",
+        "partner_genes": [
+          "JAK1"
+        ],
+        "detail": "p.D576N",
+        "raw_record": "JAK1_p.D576N"
+      },
+      {
+        "event_id": "A02",
+        "modality": "FUSION_REPORTED",
+        "gene": "EML4::ALK",
+        "partner_genes": [
+          "EML4",
+          "ALK"
+        ],
+        "detail": "Fusion (EML4::ALK)",
+        "raw_record": "EML4::ALK"
+      }
+    ]
+  },
+  "step2_unlocked_view": {
+    "l1_summary": {
+      "top1_subtype": "LUAD",
+      "top2_subtype": "LUSC",
+      "class_probabilities_pct": {
+        "LUAD": 92.5,
+        "LUSC": 3.8,
+        "SCLC": 3.7
+      },
+      "calibrated_confidence_pct": 98,
+      "classifier_decision": "ACCEPT_SUBTYPE",
+      "risk_level": "ROUTINE_REFERENCE",
+      "banner_zh": "常规分子分型参考",
+      "banner_en": "Routine molecular subtyping reference",
+      "review_recommended": false,
+      "uncertainty_guidance": {
+        "profile": "CLEAR_CONCORDANT",
+        "expand_by_default": false,
+        "signal_sufficiency": "ADEQUATE",
+        "signal_sufficiency_label_zh": "分子信息充分",
+        "signal_sufficiency_label_en": "Adequate molecular signal",
+        "lineage_concordance": "CONCORDANT",
+        "lineage_concordance_label_zh": "谱系信号一致",
+        "lineage_concordance_label_en": "Concordant lineage signals",
+        "headline_zh": "分子信号充分且未见显著跨谱系冲突，可结合常规病理形态学一并参考。",
+        "headline_en": "Molecular signals are adequate and concordant without major cross-lineage conflict; interpret alongside routine histopathology.",
+        "asc_or_transformation_alert": false,
+        "action_checklist_zh": [
+          "结合组织形态学与既有免疫组化进行常规核对即可。"
+        ],
+        "action_checklist_en": [
+          "Perform routine verification against histomorphology and existing IHC."
+        ],
+        "ihc_matrix": []
+      },
+      "model_interpretation_zh": "CLADE 模型首选肺腺癌（92.5%），次选肺鳞癌（3.8%），校准置信度 98.0%，已达报告门槛；分子信号充分、谱系一致，建议结合组织形态与既有免疫组化核对。EML4::ALK 为主要支持事件，移除 JAK1 p.D576N 后首选优势反而扩大。",
+      "model_interpretation_en": "The CLADE model favors lung adenocarcinoma (92.5%) over lung squamous cell carcinoma (3.8%) with 98.0% calibrated confidence, above the reporting threshold; molecular signal is adequate and lineage-concordant, and results should be checked against histomorphology and existing IHC. EML4::ALK is the main supporting event, whereas removing JAK1 p.D576N widens the leading subtype's advantage.",
+      "independent_evidence_summary_zh": "EML4::ALK 具位点级证据，富集于肺腺癌：149 例腺癌 5 例阳性，72 例非腺癌（48 鳞癌、21 小细胞癌）全阴性，6950 例荟萃分析一致；JAK1 p.D576N 仅基因级预后文献，无位点级证据，不用于亚型鉴别。",
+      "independent_evidence_summary_en": "EML4::ALK has locus-level diagnostic evidence with enrichment in lung adenocarcinoma: 5/149 adenocarcinomas positive versus none of 72 non-adenocarcinomas (48 squamous, 21 small-cell), consistent with a 6950-patient meta-analysis; JAK1 p.D576N has gene-level prognostic literature only, with no locus-level evidence and no subtype-discriminating value.",
+      "differential_and_comutation_zh": "JAK1 p.D576N 为强制披露的负向事件：移除它后首选优势扩大，说明该事件不支持肺腺癌，且无位点级文献。其与 EML4::ALK 仅属共检出，无显式交互或同标本证据，不能推断协同或鳞状转化。",
+      "differential_and_comutation_en": "JAK1 p.D576N is a mandatory-disclosure event with a negative leave-one-out contribution: removing it enlarges the top subtype's margin, indicating it does not support adenocarcinoma, and no locus-level literature exists. It is only co-detected with EML4::ALK, with no explicit interaction or same-specimen synergy evidence, so synergy or squamous transformation cannot be inferred.",
+      "key_evidence_rows": [
+        {
+          "event_ids": [
+            "A01"
+          ],
+          "finding_label_zh": "JAK1 p.D576N",
+          "finding_label_en": "JAK1 p.D576N",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "INSUFFICIENT",
+          "evidence_level": "GENE",
+          "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+          "applicable_population_zh": "泛癌/实体瘤队列（494 份标本，含 47 例肺癌，未做组织学分层）与公共数据库 NSCLC 表达队列（含肺腺癌预后亚组）；无该位点的人群数据。",
+          "applicable_population_en": "Pan-cancer/solid-tumour cohort (494 samples, including 47 lung carcinomas, histology not stratified) and public-database NSCLC expression cohorts (with a lung adenocarcinoma prognostic subgroup); no population data specific to this variant.",
+          "note_zh": "强制披露：逐项删除分差为负（移除后首选优势扩大），该事件不支持肺腺癌。文献仅为 JAK1 基因级预后/表达与泛癌突变谱，未涉及 p.D576N，不能作位点或亚型诊断依据。",
+          "note_en": "Mandatory disclosure: the leave-one-out difference is negative (removing it enlarges the top subtype's margin), so it does not support lung adenocarcinoma. Available literature is gene-level JAK1 prognostic/expression or pan-cancer mutation-spectrum data that do not address p.D576N and cannot support locus-level or subtype diagnosis.",
+          "citations": [
+            "PMID:18559588",
+            "PMID:34587898"
+          ]
+        },
+        {
+          "event_ids": [
+            "A02"
+          ],
+          "finding_label_zh": "EML4::ALK 融合",
+          "finding_label_en": "EML4::ALK fusion",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "FAVOR_TOP1",
+          "literature_direction": "SUPPORT_TOP1",
+          "evidence_level": "LOCUS",
+          "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+          "applicable_population_zh": "手术切除肺癌队列（149 例腺癌、48 例鳞癌、3 例大细胞神经内分泌癌、21 例小细胞癌）及 27 项回顾性 NSCLC 研究荟萃分析（6950 例）。",
+          "applicable_population_en": "Resected lung cancer cohort (149 adenocarcinomas, 48 squamous cell carcinomas, 3 large-cell neuroendocrine carcinomas, 21 small-cell carcinomas) and a meta-analysis of 27 retrospective NSCLC studies (6950 patients).",
+          "note_zh": "逐项删除分差为正（移除后首选优势明显缩小），是首选肺腺癌的主要支持事件。位点级证据显示其高度富集于肺腺癌，并具 ALK 抑制剂预测价值；治疗意义不作为亚型诊断依据。",
+          "note_en": "The leave-one-out difference is positive (removing it clearly narrows the top subtype's margin), making this the main support for lung adenocarcinoma. Locus-level evidence shows marked adenocarcinoma enrichment and ALK-inhibitor predictive value; therapeutic implications are not used as diagnostic evidence.",
+          "citations": [
+            "PMID:18166835",
+            "PMID:25706305"
+          ]
+        },
+        {
+          "event_ids": [
+            "A01",
+            "A02"
+          ],
+          "finding_label_zh": "EML4::ALK + JAK1 p.D576N",
+          "finding_label_en": "EML4::ALK + JAK1 p.D576N",
+          "attribution_basis": "CO_DETECTION_ONLY",
+          "model_direction": "CO_DETECTED",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "PATHWAY",
+          "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+          "applicable_population_zh": "机制研究（转基因小鼠与类器官）及人腺鳞癌中 ALK 重排检出率的描述性数据；未涉及本例 JAK1 位点。",
+          "applicable_population_en": "Mechanistic transgenic mouse and organoid work plus descriptive data on ALK rearrangement frequency in human adenosquamous carcinoma; does not address the JAK1 variant in this case.",
+          "note_zh": "两事件仅为共检出；文献只在 JAK-STAT 通路层面共同提及（EML4-ALK 促鳞状转化、JAK1/2 抑制可逆转耐药），未检测 p.D576N，无同标本共检出或协同证据，EML4/JAK1 组合检索亦未命中，故不标记混合/转化。",
+          "note_en": "The two events are co-detected only; literature co-mentions them solely at the JAK-STAT pathway level (EML4-ALK promoting squamous transition, resensitised by JAK1/2 inhibition), never testing p.D576N, with no same-specimen co-detection or synergy data and no retrieved EML4/JAK1 combination study, so no mixed/transformation flag is set.",
+          "citations": [
+            "PMID:38284990"
+          ]
+        }
+      ],
+      "review_points_zh": [
+        "结合常规组织形态学与既有免疫组化核对分子分型结果。",
+        "JAK1 p.D576N 为强制披露的负向逐项删除分差事件，不应作为肺腺癌的支持证据。",
+        "EML4::ALK 与 JAK1 p.D576N 仅为共检出，不作混合/鳞状转化解释。",
+        "补充完整检测基因清单、测序深度、VAF、转录本编号与阴性核实记录。"
+      ],
+      "review_points_en": [
+        "Verify the molecular subtype against routine histomorphology and existing IHC.",
+        "JAK1 p.D576N is a mandatory-disclosure event with a negative leave-one-out contribution and should not be read as adenocarcinoma support.",
+        "EML4::ALK and JAK1 p.D576N are co-detected only and must not be interpreted as mixed or squamous transformation.",
+        "Obtain the complete gene panel list, sequencing depth, VAFs, transcript IDs and verified negative records."
+      ],
+      "limitations_zh": "证据仅基于文献题名与摘要，检索可能漏检；未提供完整基因清单、测序深度、VAF 与转录本编号，未列出项目状态未知、不可推定为阴性。",
+      "limitations_en": "Evidence rests on titles and abstracts only and retrieval may have missed records; the complete gene panel, sequencing depth, VAFs and transcript IDs were unavailable, and unlisted alterations remain unknown rather than negative."
+    },
+    "actionable_biomarkers": {
+      "rules_version": "civic_online_biomarkers_v2.4",
+      "has_canonical_tier1_driver": true,
+      "has_special_or_pending_driver": false,
+      "has_non_actionable_same_gene": false,
+      "summary_zh": "检出经典 I 级可靶向驱动位点（EML4::ALK fusion），提示临床指南一线靶向治疗评估价值（具体方案须结合分期与组织病理确诊）。",
+      "summary_en": "Canonical Tier-1 actionable driver detected (EML4::ALK fusion), indicating guideline-defined targeted therapy relevance pending staging and pathology confirmation.",
+      "items": [
+        {
+          "event_ids": [
+            "A02"
+          ],
+          "gene": "EML4::ALK",
+          "modality": "FUSION_REPORTED",
+          "alteration_label": "EML4::ALK fusion",
+          "tier": "CANONICAL_TIER1_SENSITIZING",
+          "badge_zh": "经典 I 级可靶向融合（临床常称“钻石突变”）",
+          "badge_en": "Canonical Tier-1 actionable fusion (ALK rearrangement)",
+          "guideline_class_zh": "Crizotinib / Alectinib / Ceritinib / Brigatinib（ALK 酪氨酸激酶抑制剂）",
+          "guideline_class_en": "Crizotinib / Alectinib / Ceritinib / Brigatinib (ALK tyrosine kinase inhibitors)",
+          "clinical_context_zh": "ALK 重排为非小细胞肺癌经典 I 级驱动融合；在病理确诊晚期病例中是指南推荐的一线核心口服靶向治疗方向（不替代分期及病理核实）。",
+          "clinical_context_en": "ALK rearrangement is a canonical Tier-1 oncogenic fusion in NSCLC and a primary guideline-endorsed targeted therapy biomarker in confirmed advanced disease.",
+          "evidence_basis_zh": "CIViC 官方库在线核验 · AID3 (Tier I-A) / AID34 (Tier I-A) / EID7285 (Level A)",
+          "evidence_basis_en": "Verified via CIViC · AID3 (Tier I-A) / AID34 (Tier I-A) / EID7285 (Level A)",
+          "source": "CIVIC_CACHE",
+          "civic_records": [
+            {
+              "record_id": "AID3",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "v::ALK Fusion",
+              "therapies": [
+                "Crizotinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/3"
+            },
+            {
+              "record_id": "AID34",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "v::ALK Fusion",
+              "therapies": [
+                "Alectinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/34"
+            },
+            {
+              "record_id": "EID7285",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "v::ALK Fusion",
+              "therapies": [
+                "Ceritinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/7285",
+              "pmid": "PMID:28602779"
+            },
+            {
+              "record_id": "EID11121",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "v::ALK Fusion",
+              "therapies": [
+                "Brigatinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/evidence/11121",
+              "pmid": "PMID:32780660"
+            }
+          ]
+        }
+      ],
+      "alerts": [],
+      "clinical_boundary_zh": "本栏仅基于精确变异位点与类型提供指南可靶向生物标志物分层背景，严格独立于上方组织学亚型分型证据，不替代组织病理确诊与分期评估；是否单药靶向或联合手术、放化疗及免疫治疗，须由临床结合分期（I–IV 期）、体能状态、既往用药史及 MDT 综合决定。",
+      "clinical_boundary_en": "This section provides deterministic, locus-level guideline context for actionable therapeutic biomarkers strictly separate from histologic subtyping evidence and does not replace histopathologic confirmation or staging; targeted monotherapy versus multimodal therapy depends on clinical stage (I–IV), performance status, prior treatment history, and MDT review.",
+      "data_source_zh": "CIViC 官方库快照核验（civicdb.org）",
+      "data_source_en": "Verified via CIViC snapshot (civicdb.org)",
+      "civic_queries_count": 2,
+      "civic_hits_count": 20
+    },
+    "l2_gene_cards": [
+      {
+        "event_id": "A01",
+        "gene": "JAK1",
+        "modality": "SNV_INDEL",
+        "raw_record": "JAK1_p.D576N",
+        "detail": "p.D576N",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.3551809787750244,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.15961432456970215,
+          "LUSC": 0.1955665796995163,
+          "SCLC": 0.18351206183433533
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "未检索到针对 JAK1 p.D576N 位点的直接文献，已检索到的 JAK1 证据仅为基因级：泛癌筛查中肺癌出现 1 例 JAK1 体细胞突变（发生于 p.V658F/p.T782M/p.L783F 等其他密码子）以及基于表达水平的 NSCLC 预后分析（肺腺癌亚组预后较好、鳞癌亚组无显著关联），二者均无 LUAD/LUSC/SCLC 诊断鉴别价值，且不能外推至本例非热点位点。",
+        "summary_en": "No literature directly addresses JAK1 p.D576N; the retrieved JAK1 evidence is gene-level only, comprising a pan-cancer mutation survey that found one JAK1 mutation in a lung carcinoma (at codons such as p.V658F/p.T782M/p.L783F) and an expression-based NSCLC prognostic analysis (favourable prognosis in the adenocarcinoma subgroup, no significant association in squamous carcinoma), neither of which offers LUAD/LUSC/SCLC diagnostic discrimination or can be extrapolated to this non-hotspot variant.",
+        "is_mandatory_disclosed": true,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 1,
+            "citation_id": "PMID:18559588",
+            "title": "Somatic mutations of JAK1 and JAK3 in acute leukemias and solid cancers.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18559588/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "we found six JAK1 mutations (four in acute leukemias, one in a lung carcinoma, and one in a breast carcinoma)",
+            "supported_claim_zh": "泛癌实体瘤突变筛查显示 JAK1 体细胞突变可出现于肺癌（47 例肺癌中检出 1 例），但报道的复发性改变位于 p.V658F、p.T782M、p.L783F 等密码子，未涉及 p.D576N，且未做组织学亚型分层。",
+            "supported_claim_en": "A pan-cancer mutation survey detected one JAK1 somatic mutation among 47 lung carcinomas, with recurrent changes reported at p.V658F/p.T782M/p.L783F rather than p.D576N, and without histological subtyping of the lung carcinoma.",
+            "limitation_zh": "仅为 SSCP 筛查的泛癌突变谱描述性研究，各癌种例数少（肺癌 47 例）、未报告肺癌组织学亚型，且不涉及具体位点的诊断或亚型鉴别，不能作为本例位点级诊断依据。",
+            "limitation_en": "Descriptive pan-cancer SSCP mutation survey with small per-tumour counts (47 lung carcinomas), no histological subtyping of lung cancers, and no locus-level diagnostic or subtype-discrimination analysis; it cannot support locus-level diagnosis here."
+          },
+          {
+            "ref_number": 2,
+            "citation_id": "PMID:34587898",
+            "title": "The expression landscape of JAK1 and its potential as a biomarker for prognosis and immune infiltrates in NSCLC.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34587898/",
+            "evidence_type": "PROGNOSTIC",
+            "verbatim_support_quote": "high JAK1 expression was associated with a preferable prognosis in lung adenocarcinoma",
+            "supported_claim_zh": "该研究仅分析 JAK1 表达水平与 NSCLC 预后及免疫浸润的关联（肺腺癌亚组高表达者预后较好，鳞癌亚组无显著关联），属预后/生物标志物研究，不涉及 JAK1 突变或亚型诊断。",
+            "supported_claim_en": "This study only analysed the association of JAK1 expression with prognosis and immune infiltration in NSCLC (favourable prognosis in the lung adenocarcinoma subgroup, no significant association in squamous cell carcinoma), i.e. a prognostic biomarker analysis neither addressing JAK1 mutation nor diagnostic subtyping.",
+            "limitation_zh": "基于公共数据库 mRNA 表达与生存数据的预后研究，非突变谱研究，无组织学诊断对照设计，不能用作 LUAD/LUSC/SCLC 诊断或本例位点证据。",
+            "limitation_en": "A public-database mRNA expression and survival prognostic study rather than a mutation study, with no diagnostic histology-comparison design; it provides no LUAD/LUSC/SCLC diagnostic evidence and no locus-level evidence for this variant."
+          }
+        ]
+      },
+      {
+        "event_id": "A02",
+        "gene": "EML4::ALK",
+        "modality": "FUSION_REPORTED",
+        "raw_record": "EML4::ALK",
+        "detail": "Fusion (EML4::ALK)",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "FUSION"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 2.3953718543052673,
+        "loo_class_logit_deltas": {
+          "LUAD": 1.4121499061584473,
+          "LUSC": -0.9832219481468201,
+          "SCLC": -0.2272626757621765
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "LOCUS",
+        "evidence_domain": "MIXED_WITH_THERAPEUTIC",
+        "stances": {
+          "LUAD": "SUPPORT",
+          "LUSC": "OPPOSE",
+          "SCLC": "OPPOSE"
+        },
+        "summary_zh": "EML4::ALK 融合具位点级诊断层面证据并高度富集于肺腺癌：大样本肺癌队列中仅 5/149 例腺癌阳性，其余 72 例非腺癌（含 48 例鳞癌、3 例大细胞神经内分泌癌、21 例小细胞癌）全部阴性，NSCLC 荟萃分析（6950 例，发生率 6.8%）同样显示其主要见于腺癌并与 EGFR/KRAS 突变互斥，同时该融合兼具 ALK 抑制剂治疗预测意义。",
+        "summary_en": "EML4::ALK fusion has locus-level diagnostic evidence with marked enrichment in lung adenocarcinoma: it was detected in only 5/149 adenocarcinomas and in none of 72 non-adenocarcinomas (48 squamous cell carcinomas, 3 large-cell neuroendocrine carcinomas, 21 small-cell carcinomas), and a meta-analysis of 6950 NSCLC patients (incidence 6.8%) confirmed adenocarcinoma predominance and mutual exclusivity with EGFR/KRAS mutations, while the fusion is also predictive for ALK inhibitor therapy.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 3,
+            "citation_id": "PMID:18166835",
+            "title": "EML4-ALK fusion is linked to histological characteristics in a subset of lung cancers.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18166835/",
+            "evidence_type": "DIAGNOSTIC",
+            "verbatim_support_quote": "Five of 149 adenocarcinomas (3.4%) showed EML4-ALK fusion mRNA, this being totally lacking in carcinomas of other types",
+            "supported_claim_zh": "在 149 例肺腺癌、48 例鳞癌、3 例大细胞神经内分泌癌与 21 例小细胞癌中，EML4-ALK 融合 mRNA 仅见于 5 例腺癌（3.4%），72 例其他类型癌全部阴性。",
+            "supported_claim_en": "Among 149 lung adenocarcinomas, 48 squamous cell carcinomas, 3 large-cell neuroendocrine carcinomas and 21 small-cell carcinomas, EML4-ALK fusion mRNA was present in only 5 adenocarcinomas (3.4%) and in none of the 72 carcinomas of other types.",
+            "limitation_zh": "单中心 RT-PCR 队列研究，非腺癌各组例数有限（鳞癌 48、小细胞癌 21、大细胞神经内分泌癌 3），仅覆盖日本人群及常见融合变体，不能排除罕见组织学类型中的少见阳性。",
+            "limitation_en": "Single-centre RT-PCR cohort study with limited non-adenocarcinoma subgroup sizes (48 squamous, 21 small-cell, 3 large-cell neuroendocrine) and restricted to one population and common fusion variants; rare positivity in uncommon histologies cannot be excluded."
+          },
+          {
+            "ref_number": 4,
+            "citation_id": "PMID:25706305",
+            "title": "Clinicopathological characteristics of patients with non-small-cell lung cancer who harbor EML4-ALK fusion gene: a meta-analysis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25706305/",
+            "evidence_type": "DIAGNOSTIC",
+            "verbatim_support_quote": "the EML4-ALK fusion gene was observed predominantly in adenocarcinoma",
+            "supported_claim_zh": "27 项回顾性研究、6950 例 NSCLC 的荟萃分析显示 EML4-ALK 融合发生率 6.8%（472/6950），主要见于腺癌患者，并与 EGFR、KRAS 突变互斥。",
+            "supported_claim_en": "A meta-analysis of 27 retrospective studies covering 6950 NSCLC patients found an EML4-ALK fusion incidence of 6.8% (472/6950), observed predominantly in adenocarcinoma patients and mutually exclusive with EGFR and KRAS mutations.",
+            "limitation_zh": "基于回顾性研究的荟萃分析，纳入研究的检测方法、人群与分期存在异质性，摘要中未单独报告小细胞癌亚型数据。",
+            "limitation_en": "Meta-analysis of retrospective studies with heterogeneity in assays, populations and stage; subtype-specific small-cell carcinoma data were not reported in the abstract."
+          }
+        ]
+      }
+    ],
+    "combinations": [
+      {
+        "event_ids": [
+          "A02",
+          "A01"
+        ],
+        "combination_label_zh": "EML4::ALK 融合 + JAK1 p.D576N（ALK–JAK1 靶向组合对：仅通路层面共同提及）",
+        "combination_label_en": "EML4::ALK fusion plus JAK1 p.D576N (ALK-JAK1 targeted pair: pathway-level co-mention only)",
+        "evidence_level": "PATHWAY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "仅一篇机制/转化研究同时提及 EML4-ALK 与 JAK-STAT 通路（含 JAK1/2 药理抑制）：ALK 重排可检出 5.1–7.5% 的人腺鳞癌，EML4-ALK 经相分离激活 JAK-STAT 并促进腺癌向鳞状表型转化，ALK 抑制剂耐药的鳞状转化模型可被 JAK1/2 抑制剂克服；该研究未检测或涉及 JAK1 p.D576N 位点，无同标本共检出、无该位点的功能协同，也无针对亚型的组合诊断鉴别数据，故不得据此判定本例存在混合/转化。",
+        "summary_en": "Only one mechanistic/plasticity study co-mentions EML4-ALK and the JAK-STAT pathway (including JAK1/2 pharmacological inhibition): ALK rearrangement is detectable in 5.1-7.5% of human adenosquamous carcinomas, EML4-ALK activates JAK-STAT via phase separation and promotes squamous transition, and ALK-inhibitor-resistant squamous-transition models are overcome by combined JAK1/2 inhibition; this study neither tests nor involves JAK1 p.D576N, provides no same-specimen co-detection, no variant-level functional synergy and no subtype-discriminating combination diagnostic data, so it cannot be used to infer mixed/transformation in this case.",
+        "citations": [
+          {
+            "citation_id": "PMID:38284990",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "该研究显示 EML4-ALK 融合通过相分离激活 JAK-STAT 信号，显著促进肺腺癌向鳞状表型转化，且鳞状转化/耐药的肿瘤可被 JAK1/2 抑制剂联合处理所克服。",
+            "supported_claim_en": "The study reports that EML4-ALK fusion activates JAK-STAT signalling through phase separation and significantly promotes squamous transition of lung adenocarcinoma, with squamous-transitioned tumours resensitised by combined JAK1/2 inhibition.",
+            "limitation_zh": "为转基因小鼠与类器官的机制及治疗策略研究，仅涉及 JAK-STAT 通路及 JAK1/2 药理抑制，未检测 JAK1 p.D576N 变异、未做人类标本同病例基因型共检出分析，属机制/治疗性证据而非诊断证据，不能外推至具体位点或本例混合/转化判定。",
+            "limitation_en": "Transgenic mouse and organoid mechanistic/therapeutic study addressing the JAK-STAT pathway and pharmacological JAK1/2 inhibition only; it did not assay JAK1 p.D576N, did not analyse same-specimen genotype co-detection in human cases, and constitutes mechanistic/therapeutic rather than diagnostic evidence, not extrapolable to this specific variant or to a mixed/transformation call in this case.",
+            "verbatim_support_quote": "we identify JAK-STAT signaling, activated by EML4-ALK phase separation, significantly promotes squamous transition"
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A02",
+          "A01"
+        ],
+        "combination_label_zh": "EML4 与 JAK1 组合（EML4/JAK1 靶向组合对：检索未命中，仅标共检出层级空缺）",
+        "combination_label_en": "EML4 with JAK1 pair (EML4/JAK1 targeted pair: no retrieval hit; co-detection tier placeholder only)",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "本次检索未返回任何同时涵盖 EML4 与 JAK1 的文献，既无摘要共同提及，也无同标本共检出、功能协同或跨亚型鉴别力的直接证据，因此该组合证据为空缺状态，不得与另一条仅涉及 JAK-STAT 通路的文献拼接以推断协同。",
+        "summary_en": "This retrieval returned no literature covering EML4 and JAK1 together, yielding no abstract co-mention, no same-specimen co-detection, no functional synergy and no subtype-discriminating evidence; the combination evidence therefore remains absent and must not be assembled from separate single-gene or pathway-level reports.",
+        "citations": []
+      }
+    ],
+    "coverage": [
+      {
+        "query_id": "S_A01",
+        "event_ids": [
+          "A01"
+        ],
+        "genes": [
+          "JAK1"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "845e40437dcc1c687cab0776",
+          "03b1747f111255b60449c426",
+          "046b2bcb6bd658f15e9a620d",
+          "c72309a88561a619a20b21dd",
+          "a5913db8989bd8be99864286",
+          "56351146a66b2c2d88126633",
+          "e4a8902d988f4677a2b2580d",
+          "c7ae0ba2330b36403be5d03f"
+        ],
+        "matched_pmids": [
+          "PMID:34587898",
+          "PMID:28989534",
+          "PMID:18559588",
+          "PMID:38284990"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A02",
+        "event_ids": [
+          "A02"
+        ],
+        "genes": [
+          "EML4",
+          "ALK"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "02fe3d04cc0bb888c82dd43c",
+          "82db1530d573fbfdf8a72c8a",
+          "a5e8ca9349e4294d33ba3250",
+          "5e1cee910218d1758ca7aa95",
+          "9370b4e9ae47348b72a293b7",
+          "bdee43f05e8627406ea3272e"
+        ],
+        "matched_pmids": [
+          "PMID:18166835",
+          "PMID:25706305",
+          "PMID:19032370"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_ALK_JAK1",
+        "event_ids": [
+          "A02",
+          "A01"
+        ],
+        "genes": [
+          "ALK",
+          "JAK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "f21c36ea6f71b9297db8993f",
+          "2e48119b77041e72852f7c49",
+          "046b2bcb6bd658f15e9a620d",
+          "c72309a88561a619a20b21dd",
+          "c7ae0ba2330b36403be5d03f"
+        ],
+        "matched_pmids": [
+          "PMID:38284990"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_EML4_JAK1",
+        "event_ids": [
+          "A02",
+          "A01"
+        ],
+        "genes": [
+          "EML4",
+          "JAK1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "0ae3c4603041dafabb823eba",
+          "a5e8ca9349e4294d33ba3250",
+          "c72309a88561a619a20b21dd"
+        ],
+        "matched_pmids": [],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      }
+    ],
+    "l3_appendix": {
+      "raw_events": [
+        {
+          "event_id": "A01",
+          "raw_index": 0,
+          "modality": "SNV_INDEL",
+          "raw_record": "JAK1_p.D576N",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "JAK1_p.D576N"
+          ],
+          "gene": "JAK1",
+          "partner_genes": [
+            "JAK1"
+          ],
+          "detail": "p.D576N",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "JAK1"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.3551809787750244,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.15961432456970215,
+            "LUSC": 0.1955665796995163,
+            "SCLC": 0.18351206183433533
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A02",
+          "raw_index": 1,
+          "modality": "FUSION_REPORTED",
+          "raw_record": "EML4::ALK",
+          "raw_tuple": [
+            "FUSION_REPORTED",
+            "EML4",
+            "ALK"
+          ],
+          "gene": "EML4::ALK",
+          "partner_genes": [
+            "EML4",
+            "ALK"
+          ],
+          "detail": "Fusion (EML4::ALK)",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "ALK",
+            "EML4"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "FUSION"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 2.3953718543052673,
+          "loo_class_logit_deltas": {
+            "LUAD": 1.4121499061584473,
+            "LUSC": -0.9832219481468201,
+            "SCLC": -0.2272626757621765
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        }
+      ],
+      "encoding_mapped": true,
+      "references": [
+        {
+          "ref_number": 1,
+          "citation_id": "PMID:18559588",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Somatic mutations of JAK1 and JAK3 in acute leukemias and solid cancers.",
+          "journal_or_db": "Clin Cancer Res",
+          "evidence_type": "BIOLOGY",
+          "year": 2008,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18559588/",
+          "supported_claim_zh": "泛癌实体瘤突变筛查显示 JAK1 体细胞突变可出现于肺癌（47 例肺癌中检出 1 例），但报道的复发性改变位于 p.V658F、p.T782M、p.L783F 等密码子，未涉及 p.D576N，且未做组织学亚型分层。",
+          "supported_claim_en": "A pan-cancer mutation survey detected one JAK1 somatic mutation among 47 lung carcinomas, with recurrent changes reported at p.V658F/p.T782M/p.L783F rather than p.D576N, and without histological subtyping of the lung carcinoma.",
+          "limitation_zh": "仅为 SSCP 筛查的泛癌突变谱描述性研究，各癌种例数少（肺癌 47 例）、未报告肺癌组织学亚型，且不涉及具体位点的诊断或亚型鉴别，不能作为本例位点级诊断依据。",
+          "limitation_en": "Descriptive pan-cancer SSCP mutation survey with small per-tumour counts (47 lung carcinomas), no histological subtyping of lung cancers, and no locus-level diagnostic or subtype-discrimination analysis; it cannot support locus-level diagnosis here."
+        },
+        {
+          "ref_number": 2,
+          "citation_id": "PMID:34587898",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "The expression landscape of JAK1 and its potential as a biomarker for prognosis and immune infiltrates in NSCLC.",
+          "journal_or_db": "BMC Bioinformatics",
+          "evidence_type": "PROGNOSTIC",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34587898/",
+          "supported_claim_zh": "该研究仅分析 JAK1 表达水平与 NSCLC 预后及免疫浸润的关联（肺腺癌亚组高表达者预后较好，鳞癌亚组无显著关联），属预后/生物标志物研究，不涉及 JAK1 突变或亚型诊断。",
+          "supported_claim_en": "This study only analysed the association of JAK1 expression with prognosis and immune infiltration in NSCLC (favourable prognosis in the lung adenocarcinoma subgroup, no significant association in squamous cell carcinoma), i.e. a prognostic biomarker analysis neither addressing JAK1 mutation nor diagnostic subtyping.",
+          "limitation_zh": "基于公共数据库 mRNA 表达与生存数据的预后研究，非突变谱研究，无组织学诊断对照设计，不能用作 LUAD/LUSC/SCLC 诊断或本例位点证据。",
+          "limitation_en": "A public-database mRNA expression and survival prognostic study rather than a mutation study, with no diagnostic histology-comparison design; it provides no LUAD/LUSC/SCLC diagnostic evidence and no locus-level evidence for this variant."
+        },
+        {
+          "ref_number": 3,
+          "citation_id": "PMID:18166835",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "EML4-ALK fusion is linked to histological characteristics in a subset of lung cancers.",
+          "journal_or_db": "J Thorac Oncol",
+          "evidence_type": "DIAGNOSTIC",
+          "year": 2008,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18166835/",
+          "supported_claim_zh": "在 149 例肺腺癌、48 例鳞癌、3 例大细胞神经内分泌癌与 21 例小细胞癌中，EML4-ALK 融合 mRNA 仅见于 5 例腺癌（3.4%），72 例其他类型癌全部阴性。",
+          "supported_claim_en": "Among 149 lung adenocarcinomas, 48 squamous cell carcinomas, 3 large-cell neuroendocrine carcinomas and 21 small-cell carcinomas, EML4-ALK fusion mRNA was present in only 5 adenocarcinomas (3.4%) and in none of the 72 carcinomas of other types.",
+          "limitation_zh": "单中心 RT-PCR 队列研究，非腺癌各组例数有限（鳞癌 48、小细胞癌 21、大细胞神经内分泌癌 3），仅覆盖日本人群及常见融合变体，不能排除罕见组织学类型中的少见阳性。",
+          "limitation_en": "Single-centre RT-PCR cohort study with limited non-adenocarcinoma subgroup sizes (48 squamous, 21 small-cell, 3 large-cell neuroendocrine) and restricted to one population and common fusion variants; rare positivity in uncommon histologies cannot be excluded."
+        },
+        {
+          "ref_number": 4,
+          "citation_id": "PMID:25706305",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Clinicopathological characteristics of patients with non-small-cell lung cancer who harbor EML4-ALK fusion gene: a meta-analysis.",
+          "journal_or_db": "PLoS One",
+          "evidence_type": "DIAGNOSTIC",
+          "year": 2015,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25706305/",
+          "supported_claim_zh": "27 项回顾性研究、6950 例 NSCLC 的荟萃分析显示 EML4-ALK 融合发生率 6.8%（472/6950），主要见于腺癌患者，并与 EGFR、KRAS 突变互斥。",
+          "supported_claim_en": "A meta-analysis of 27 retrospective studies covering 6950 NSCLC patients found an EML4-ALK fusion incidence of 6.8% (472/6950), observed predominantly in adenocarcinoma patients and mutually exclusive with EGFR and KRAS mutations.",
+          "limitation_zh": "基于回顾性研究的荟萃分析，纳入研究的检测方法、人群与分期存在异质性，摘要中未单独报告小细胞癌亚型数据。",
+          "limitation_en": "Meta-analysis of retrospective studies with heterogeneity in assays, populations and stage; subtype-specific small-cell carcinoma data were not reported in the abstract."
+        },
+        {
+          "ref_number": 5,
+          "citation_id": "PMID:38284990",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "EML4-ALK fusions drive lung adeno-to-squamous transition through JAK-STAT activation.",
+          "journal_or_db": "J Exp Med",
+          "evidence_type": "BIOLOGY",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38284990/",
+          "supported_claim_zh": "该研究显示 EML4-ALK 融合通过相分离激活 JAK-STAT 信号，显著促进肺腺癌向鳞状表型转化，且鳞状转化/耐药的肿瘤可被 JAK1/2 抑制剂联合处理所克服。",
+          "supported_claim_en": "The study reports that EML4-ALK fusion activates JAK-STAT signalling through phase separation and significantly promotes squamous transition of lung adenocarcinoma, with squamous-transitioned tumours resensitised by combined JAK1/2 inhibition.",
+          "limitation_zh": "为转基因小鼠与类器官的机制及治疗策略研究，仅涉及 JAK-STAT 通路及 JAK1/2 药理抑制，未检测 JAK1 p.D576N 变异、未做人类标本同病例基因型共检出分析，属机制/治疗性证据而非诊断证据，不能外推至具体位点或本例混合/转化判定。",
+          "limitation_en": "Transgenic mouse and organoid mechanistic/therapeutic study addressing the JAK-STAT pathway and pharmacological JAK1/2 inhibition only; it did not assay JAK1 p.D576N, did not analyse same-specimen genotype co-detection in human cases, and constitutes mechanistic/therapeutic rather than diagnostic evidence, not extrapolable to this specific variant or to a mixed/transformation call in this case."
+        }
+      ],
+      "disclaimer_zh": "本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。",
+      "disclaimer_en": "This research report is generated by an auxiliary analysis workflow for research review only and does not replace histopathologic diagnosis or the original laboratory report."
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "case_uid": "AR-003",
+  "assay_view": "V1_FULL",
+  "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+  "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+  "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+  "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+  "events": [
+    {
+      "event_id": "A01",
+      "modality": "SNV_INDEL",
+      "gene": "EGFR",
+      "partner_genes": [
+        "EGFR"
+      ],
+      "detail": "p.N771dup",
+      "raw_record": "EGFR_p.N771dup"
+    },
+    {
+      "event_id": "A02",
+      "modality": "SNV_INDEL",
+      "gene": "EXT2",
+      "partner_genes": [
+        "EXT2"
+      ],
+      "detail": "p.V476L",
+      "raw_record": "EXT2_p.V476L"
+    },
+    {
+      "event_id": "A03",
+      "modality": "SNV_INDEL",
+      "gene": "TP53",
+      "partner_genes": [
+        "TP53"
+      ],
+      "detail": "p.C275Y",
+      "raw_record": "TP53_p.C275Y"
+    },
+    {
+      "event_id": "A04",
+      "modality": "CNV_AMP",
+      "gene": "CCND3",
+      "partner_genes": [
+        "CCND3"
+      ],
+      "detail": "Amplification",
+      "raw_record": "CCND3 (CNV_AMP)"
+    },
+    {
+      "event_id": "A05",
+      "modality": "CNV_AMP",
+      "gene": "VEGFA",
+      "partner_genes": [
+        "VEGFA"
+      ],
+      "detail": "Amplification",
+      "raw_record": "VEGFA (CNV_AMP)"
+    },
+    {
+      "event_id": "A06",
+      "modality": "CNV_DEL",
+      "gene": "CDKN2A",
+      "partner_genes": [
+        "CDKN2A"
+      ],
+      "detail": "Deletion",
+      "raw_record": "CDKN2A (CNV_DEL)"
+    },
+    {
+      "event_id": "A07",
+      "modality": "CNV_DEL",
+      "gene": "CDKN2B",
+      "partner_genes": [
+        "CDKN2B"
+      ],
+      "detail": "Deletion",
+      "raw_record": "CDKN2B (CNV_DEL)"
+    },
+    {
+      "event_id": "A08",
+      "modality": "CNV_DEL",
+      "gene": "MTAP",
+      "partner_genes": [
+        "MTAP"
+      ],
+      "detail": "Deletion",
+      "raw_record": "MTAP (CNV_DEL)"
+    },
+    {
+      "event_id": "A09",
+      "modality": "FUSION_REPORTED",
+      "gene": "TPK1::TMPRSS2",
+      "partner_genes": [
+        "TPK1",
+        "TMPRSS2"
+      ],
+      "detail": "Fusion (TPK1::TMPRSS2)",
+      "raw_record": "TPK1::TMPRSS2"
+    }
+  ]
+}

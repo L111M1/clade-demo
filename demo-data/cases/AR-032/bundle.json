@@ -1,0 +1,3320 @@
+{
+  "schema_version": "clade_interactive_v2.3",
+  "case_uid": "AR-032",
+  "issued_date": "2026-12-28",
+  "publish_status": "PUBLISHED",
+  "step1_blind_view": {
+    "case_uid": "AR-032",
+    "assay_view": "V1_FULL",
+    "assay_scope_summary_zh": "本例按多模态输入视图整理（包含点突变/小片段插入缺失、拷贝数扩增/缺失、基因融合与胚系报告通道；未列出项目状态未知，不可推定为阴性）",
+    "assay_scope_summary_en": "Input formatted under the multi-modality view (covering SNV/indel, copy-number amplification/deletion, fusion, and germline channels); unlisted alterations remain unknown and cannot be assumed negative.",
+    "assay_limitations_zh": "未提供完整检测基因清单、测序深度、变异等位基因频率（VAF）、转录本编号及阴性核实记录；未列出项目状态未知，不可推定为阴性。",
+    "assay_limitations_en": "Complete gene panel list, sequencing depth, variant allele frequencies (VAF), transcript IDs, and verified negative records were unavailable; unlisted alterations remain unknown and cannot be assumed negative.",
+    "events": [
+      {
+        "event_id": "A01",
+        "modality": "SNV_INDEL",
+        "gene": "EGFR",
+        "partner_genes": [
+          "EGFR"
+        ],
+        "detail": "p.L718Q",
+        "raw_record": "EGFR_p.L718Q"
+      },
+      {
+        "event_id": "A02",
+        "modality": "SNV_INDEL",
+        "gene": "EGFR",
+        "partner_genes": [
+          "EGFR"
+        ],
+        "detail": "p.L858R",
+        "raw_record": "EGFR_p.L858R"
+      },
+      {
+        "event_id": "A03",
+        "modality": "SNV_INDEL",
+        "gene": "EPAS1",
+        "partner_genes": [
+          "EPAS1"
+        ],
+        "detail": "p.Q591H",
+        "raw_record": "EPAS1_p.Q591H"
+      },
+      {
+        "event_id": "A04",
+        "modality": "SNV_INDEL",
+        "gene": "EPHA3",
+        "partner_genes": [
+          "EPHA3"
+        ],
+        "detail": "p.L901F",
+        "raw_record": "EPHA3_p.L901F"
+      },
+      {
+        "event_id": "A05",
+        "modality": "SNV_INDEL",
+        "gene": "MSH4",
+        "partner_genes": [
+          "MSH4"
+        ],
+        "detail": "p.R886K",
+        "raw_record": "MSH4_p.R886K"
+      },
+      {
+        "event_id": "A06",
+        "modality": "SNV_INDEL",
+        "gene": "MUC16",
+        "partner_genes": [
+          "MUC16"
+        ],
+        "detail": "p.A3523V",
+        "raw_record": "MUC16_p.A3523V"
+      },
+      {
+        "event_id": "A07",
+        "modality": "SNV_INDEL",
+        "gene": "PARK2",
+        "partner_genes": [
+          "PARK2"
+        ],
+        "detail": "p.V3L",
+        "raw_record": "PARK2_p.V3L"
+      },
+      {
+        "event_id": "A08",
+        "modality": "SNV_INDEL",
+        "gene": "RHBDF2",
+        "partner_genes": [
+          "RHBDF2"
+        ],
+        "detail": "p.R478Q",
+        "raw_record": "RHBDF2_p.R478Q"
+      },
+      {
+        "event_id": "A09",
+        "modality": "SNV_INDEL",
+        "gene": "SHOC2",
+        "partner_genes": [
+          "SHOC2"
+        ],
+        "detail": "p.L444I",
+        "raw_record": "SHOC2_p.L444I"
+      },
+      {
+        "event_id": "A10",
+        "modality": "SNV_INDEL",
+        "gene": "SRC",
+        "partner_genes": [
+          "SRC"
+        ],
+        "detail": "p.D94V",
+        "raw_record": "SRC_p.D94V"
+      },
+      {
+        "event_id": "A11",
+        "modality": "SNV_INDEL",
+        "gene": "TP53",
+        "partner_genes": [
+          "TP53"
+        ],
+        "detail": "p.C135Y",
+        "raw_record": "TP53_p.C135Y"
+      },
+      {
+        "event_id": "A12",
+        "modality": "SNV_INDEL",
+        "gene": "WRN",
+        "partner_genes": [
+          "WRN"
+        ],
+        "detail": "p.splice",
+        "raw_record": "WRN_p.splice"
+      },
+      {
+        "event_id": "A13",
+        "modality": "CNV_DEL",
+        "gene": "MTAP",
+        "partner_genes": [
+          "MTAP"
+        ],
+        "detail": "Deletion",
+        "raw_record": "MTAP (CNV_DEL)"
+      }
+    ]
+  },
+  "step2_unlocked_view": {
+    "l1_summary": {
+      "top1_subtype": "LUAD",
+      "top2_subtype": "SCLC",
+      "class_probabilities_pct": {
+        "LUAD": 86.9,
+        "LUSC": 5.5,
+        "SCLC": 7.6
+      },
+      "calibrated_confidence_pct": 95.2,
+      "classifier_decision": "ACCEPT_SUBTYPE",
+      "risk_level": "INSUFFICIENT_EVIDENCE_REVIEW",
+      "banner_zh": "建议结合病理复核 · 独立分型证据有限",
+      "banner_en": "Pathology review advised · Limited independent subtyping evidence",
+      "review_recommended": true,
+      "uncertainty_guidance": {
+        "profile": "HIGH_VACUITY_SPARSE",
+        "expand_by_default": true,
+        "signal_sufficiency": "LIMITED",
+        "signal_sufficiency_label_zh": "分子信息有限",
+        "signal_sufficiency_label_en": "Limited molecular signal",
+        "lineage_concordance": "CONCORDANT",
+        "lineage_concordance_label_zh": "谱系信号一致",
+        "lineage_concordance_label_en": "Concordant lineage signals",
+        "headline_zh": "当前有效分型分子信号偏弱或文献直接支持有限，不代表否定其他亚型，建议核查取材纯度并以形态学为主。",
+        "headline_en": "Subtyping molecular signal or direct locus-level evidence is limited (not exclusionary); verify cellularity and prioritize histopathology.",
+        "asc_or_transformation_alert": false,
+        "action_checklist_zh": [
+          "分子分型信息有限（不代表否定任何亚型）：请核查样本肿瘤细胞含量、检测 panel 覆盖范围及未检模态（如基因融合或拷贝数状态未知≠阴性）。",
+          "本例应以组织病理形态学与免疫组化作为主导判读依据。"
+        ],
+        "action_checklist_en": [
+          "Limited molecular subtyping signal (does not exclude any subtype): verify tumor cellularity, panel coverage, and unassayed modalities (unknown ≠ negative).",
+          "Histomorphology and IHC should serve as the primary diagnostic basis for this case."
+        ],
+        "ihc_matrix": [
+          {
+            "lineage_zh": "腺癌谱系（LUAD）",
+            "lineage_en": "Adenocarcinoma lineage (LUAD)",
+            "markers": [
+              "TTF-1",
+              "Napsin A"
+            ],
+            "rationale_zh": "用于确认腺上皮分化；若伴 SMARCA4 失活可呈 TTF-1 阴性，必要时加做 BRG1。",
+            "rationale_en": "Confirms glandular differentiation; note TTF-1 may be negative in SMARCA4-deficient tumors (consider BRG1)."
+          },
+          {
+            "lineage_zh": "神经内分泌谱系（SCLC）",
+            "lineage_en": "Neuroendocrine lineage (SCLC)",
+            "markers": [
+              "INSM1",
+              "Synaptophysin",
+              "Chromogranin A",
+              "Ki-67"
+            ],
+            "rationale_zh": "用于核实小细胞癌或 TKI 耐药后神经内分泌转化/复合型 SCLC，重点评估核分裂与高 Ki-67 增殖指数。",
+            "rationale_en": "Evaluates SCLC or neuroendocrine transformation / combined SCLC, alongside high Ki-67 proliferation index."
+          }
+        ]
+      },
+      "model_interpretation_zh": "CLADE 模型首选 LUAD（86.9%），次选 SCLC（7.6%），校准置信度 95.2%，已达报告阈值。分子信号有限但谱系方向一致；该分型不排除其他亚型，宜以组织形态学与免疫组化为主导。",
+      "model_interpretation_en": "The CLADE model favored LUAD (86.9%) over SCLC (7.6%) with 95.2% calibrated confidence, meeting the reporting threshold. Molecular signal is limited but lineage-concordant; other subtypes are not excluded, and histomorphology with immunohistochemistry should guide the final diagnosis.",
+      "independent_evidence_summary_zh": "独立文献仅 EGFR p.L858R 提供位点级支持：EGFR 突变富集于腺癌、鳞癌为 0，但未纳入 SCLC；其余位点多仅有基因层面或治疗学证据，缺乏反证不等于支持，且无 SCLC 亚型鉴别证据。",
+      "independent_evidence_summary_en": "Only EGFR p.L858R carries locus-level independent support: EGFR mutations are enriched in adenocarcinoma and absent in squamous carcinoma, with no SCLC data. Other loci have gene-level or therapeutic evidence only; absence of contrary data is not support, and no SCLC-related subtype discrimination evidence exists.",
+      "differential_and_comutation_zh": "EGFR p.L858R 为强正向；TP53 p.C135Y、EGFR p.L718Q 等多为小幅负向；MSH4 p.R886K、PARK2 p.V3L 未编码；EGFR 双突变与 MTAP 缺失仅共检出（非协同）。",
+      "differential_and_comutation_en": "EGFR p.L858R is the sole strong positive contributor; TP53 p.C135Y, EGFR p.L718Q and most other events act slightly against top-1; MSH4 p.R886K and PARK2 p.V3L were not encoded; EGFR double mutation with MTAP deletion is co-detection only, not synergy.",
+      "key_evidence_rows": [
+        {
+          "event_ids": [
+            "A02"
+          ],
+          "finding_label_zh": "EGFR p.L858R",
+          "finding_label_en": "EGFR p.L858R",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "FAVOR_TOP1",
+          "literature_direction": "SUPPORT_TOP1",
+          "evidence_level": "LOCUS",
+          "evidence_domain": "DIAGNOSTIC",
+          "applicable_population_zh": "中国 NSCLC 手术人群（腺癌、大细胞癌、鳞癌）",
+          "applicable_population_en": "Chinese surgical NSCLC cohort (adenocarcinoma, large-cell, squamous carcinoma)",
+          "note_zh": "逐项删除分差明显正向，移除后首选优势大幅缩小；文献示 EGFR 突变富集于腺癌、鳞癌为 0，未纳入 SCLC，属位点级诊断支持。",
+          "note_en": "Leave-one-out difference is clearly positive: removing this locus markedly narrows the top-1 advantage; literature shows EGFR mutations enriched in adenocarcinoma and absent in squamous carcinoma, with no SCLC data.",
+          "citations": [
+            "PMID:19094482"
+          ]
+        },
+        {
+          "event_ids": [
+            "A01"
+          ],
+          "finding_label_zh": "EGFR p.L718Q",
+          "finding_label_en": "EGFR p.L718Q",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "INSUFFICIENT",
+          "evidence_level": "LOCUS",
+          "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+          "applicable_population_zh": "EGFR 突变阳性肺腺癌，第三代 TKI 耐药后（病例报告）",
+          "applicable_population_en": "EGFR-mutant lung adenocarcinoma after third-generation TKI resistance (case report)",
+          "note_zh": "逐项删除分差为负，移除后首选优势反而扩大；文献仅为第三代 TKI 耐药与阿法替尼敏感性等治疗学证据，不构成亚型诊断依据。",
+          "note_en": "Negative leave-one-out difference: removing it widens the top-1 advantage; the source covers third-generation TKI resistance and afatinib sensitivity only, with no subtype diagnostic value.",
+          "citations": [
+            "PMID:39655272"
+          ]
+        },
+        {
+          "event_ids": [
+            "A11"
+          ],
+          "finding_label_zh": "TP53 p.C135Y",
+          "finding_label_en": "TP53 p.C135Y",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "GENE",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "TCGA/CPTAC 非小细胞肺癌队列（腺癌与鳞癌）",
+          "applicable_population_en": "TCGA/CPTAC NSCLC cohorts (adenocarcinoma and squamous carcinoma)",
+          "note_zh": "本例负向逐项删除分差最大；TP53 突变在 LUAD 与 LUSC 均常见，属基因层面非特异证据，且无 SCLC 亚型鉴别证据。",
+          "note_en": "Largest negative leave-one-out difference in this case; TP53 mutation is common in both LUAD and LUSC (gene-level, non-specific), with no SCLC-related discrimination evidence.",
+          "citations": [
+            "PMID:39531992"
+          ]
+        },
+        {
+          "event_ids": [
+            "A13"
+          ],
+          "finding_label_zh": "MTAP 缺失（拷贝数缺失）",
+          "finding_label_en": "MTAP deletion (CNV_DEL)",
+          "attribution_basis": "EXACT_LOO",
+          "model_direction": "OPPOSE_TOP1",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "GENE",
+          "evidence_domain": "INSUFFICIENT",
+          "applicable_population_zh": "晚期非小细胞肺癌综合基因组检测队列（腺癌与鳞癌）",
+          "applicable_population_en": "Advanced NSCLC comprehensive genomic profiling cohort (adenocarcinoma and squamous carcinoma)",
+          "note_zh": "逐项删除分差为小幅负向；MTAP 缺失在腺癌与鳞癌均可出现，属非特异分布且未报告 SCLC；证据仅对应缺失方向，不适用于扩增。",
+          "note_en": "Small negative leave-one-out difference; MTAP loss occurs in both adenocarcinoma and squamous carcinoma (non-specific) with no SCLC data reported; the evidence applies to deletion only, not amplification.",
+          "citations": [
+            "PMID:35747993"
+          ]
+        },
+        {
+          "event_ids": [
+            "A01",
+            "A02",
+            "A13"
+          ],
+          "finding_label_zh": "EGFR 双突变伴 MTAP 缺失",
+          "finding_label_en": "EGFR double mutation with MTAP deletion",
+          "attribution_basis": "CO_DETECTION_ONLY",
+          "model_direction": "CO_DETECTED",
+          "literature_direction": "NON_SPECIFIC",
+          "evidence_level": "COMBINATION",
+          "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+          "applicable_population_zh": "EGFR 突变型 NSCLC 综合基因组检测队列",
+          "applicable_population_en": "EGFR-mutant NSCLC comprehensive genomic profiling cohorts",
+          "note_zh": "仅同标本共检出，无显式交互或功能协同证据；文献亦仅报告共检出频率，未涉及本例具体位点与组织学亚型鉴别。",
+          "note_en": "Same-specimen co-detection only, with no explicit interaction or functional synergy evidence; the source reports co-detection frequency without addressing these specific loci or histology discrimination.",
+          "citations": [
+            "PMID:41833902"
+          ]
+        }
+      ],
+      "review_points_zh": [
+        "独立分型证据有限，建议病理复核：请核查样本肿瘤细胞含量、panel 覆盖范围及未检模态（未知≠阴性），并以组织形态学与免疫组化作为主导判读依据。",
+        "EGFR p.L858R 为唯一强支持项，但其文献未纳入 SCLC，故目前无 SCLC 相关亚型鉴别证据；该支持不支持外推为排除其他亚型。",
+        "TP53 p.C135Y、EGFR p.L718Q 等多位点逐项删除分差为小幅负向，提示当前分子信号偏弱，不代表否定任何亚型。",
+        "EGFR p.L718Q 的文献证据仅为 TKI 耐药治疗学信息，不得用作亚型诊断或用药依据；EGFR 双突变伴 MTAP 缺失仅属共检出，不能视为协同。"
+      ],
+      "review_points_en": [
+        "Limited independent subtyping evidence, pathology review advised: verify tumor cellularity, panel coverage and unassayed modalities (unknown is not negative), and rely on histomorphology plus immunohistochemistry as the primary diagnostic basis.",
+        "EGFR p.L858R is the only strong supporting item, but its source excluded SCLC; therefore no SCLC-related subtype discrimination evidence exists, and this support does not exclude other subtypes.",
+        "Several loci, including TP53 p.C135Y and EGFR p.L718Q, show small negative leave-one-out differences, indicating weak molecular signal that does not exclude any subtype.",
+        "Literature on EGFR p.L718Q is TKI-resistance therapeutic information only and must not be used for subtype diagnosis or drug selection; EGFR double mutation with MTAP deletion is co-detection only, not synergy."
+      ],
+      "limitations_zh": "未提供完整基因清单、测序深度、VAF、转录本编号与阴性核实记录；未列出项目不可推定为阴性。多数位点仅有基因层面或治疗学文献，不可外推为位点级诊断证据。",
+      "limitations_en": "Panel list, sequencing depth, VAF, transcript IDs and verified negative records were unavailable; unlisted alterations cannot be assumed negative. Most loci have only gene-level or therapeutic literature, which cannot be extrapolated to locus-level diagnostic claims."
+    },
+    "actionable_biomarkers": {
+      "rules_version": "civic_online_biomarkers_v2.4",
+      "has_canonical_tier1_driver": true,
+      "has_special_or_pending_driver": true,
+      "has_non_actionable_same_gene": false,
+      "summary_zh": "检出经典 I 级可靶向驱动位点（EGFR p.L858R），同时存在伴随警示项，请重点核查下方位点分层。",
+      "summary_en": "Canonical Tier-1 actionable driver detected (EGFR p.L858R) with accompanying safety alert(s); review locus details below.",
+      "items": [
+        {
+          "event_ids": [
+            "A02"
+          ],
+          "gene": "EGFR",
+          "modality": "SNV_INDEL",
+          "alteration_label": "EGFR p.L858R",
+          "tier": "CANONICAL_TIER1_SENSITIZING",
+          "badge_zh": "经典 I 级可靶向突变（临床常称“黄金突变”）",
+          "badge_en": "Canonical Tier-1 actionable mutation (classic EGFR sensitizing)",
+          "guideline_class_zh": "Erlotinib / Gefitinib / Afatinib / Dacomitinib（EGFR 酪氨酸激酶抑制剂）",
+          "guideline_class_en": "Erlotinib / Gefitinib / Afatinib / Dacomitinib (EGFR tyrosine kinase inhibitors)",
+          "clinical_context_zh": "EGFR p.L858R 属于经典 I 级敏感驱动突变；在病理确诊晚期非小细胞肺癌中为一线核心口服靶向治疗标志物（早中期需结合手术与围术期策略）。",
+          "clinical_context_en": "EGFR p.L858R is a canonical Tier-1 sensitizing driver and a primary guideline biomarker for first-line EGFR-TKI therapy in confirmed advanced NSCLC.",
+          "evidence_basis_zh": "CIViC 官方库在线核验 · AID5 (Tier I-A) / AID105 (Tier I-A) / AID6 (Tier I-A)",
+          "evidence_basis_en": "Verified via CIViC · AID5 (Tier I-A) / AID105 (Tier I-A) / AID6 (Tier I-A)",
+          "source": "CIVIC_LIVE",
+          "civic_records": [
+            {
+              "record_id": "AID5",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR L858R",
+              "therapies": [
+                "Erlotinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/5"
+            },
+            {
+              "record_id": "AID105",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR L858R",
+              "therapies": [
+                "Gefitinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/105"
+            },
+            {
+              "record_id": "AID6",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR L858R",
+              "therapies": [
+                "Afatinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/6"
+            },
+            {
+              "record_id": "AID273",
+              "record_type": "ASSERTION",
+              "amp_or_level": "Tier I-A",
+              "significance": "SENSITIVITY",
+              "molecular_profile": "EGFR L858R",
+              "therapies": [
+                "Dacomitinib"
+              ],
+              "status": "ACCEPTED",
+              "url": "https://civicdb.org/assertions/273"
+            }
+          ]
+        },
+        {
+          "event_ids": [
+            "A01"
+          ],
+          "gene": "EGFR",
+          "modality": "SNV_INDEL",
+          "alteration_label": "EGFR p.L718Q",
+          "tier": "RESISTANCE_OR_MODIFIER",
+          "badge_zh": "三代 EGFR-TKI 耐药相关位点",
+          "badge_en": "3rd-gen EGFR-TKI resistance-associated locus",
+          "guideline_class_zh": "Osimertinib 耐药相关（须结合既往 TKI 用药史）",
+          "guideline_class_en": "Resistance associated with Osimertinib (review prior TKI history)",
+          "clinical_context_zh": "EGFR p.L718Q 与三代 EGFR-TKI 继发耐药明确相关，切忌仅凭合并敏感突变按常规初治单药方案处理，须结合既往 TKI 用药史评估后续策略。",
+          "clinical_context_en": "EGFR p.L718Q is associated with resistance to 3rd-generation EGFR-TKIs; review prior TKI exposure before selecting targeted therapy.",
+          "evidence_basis_zh": "CIViC 官方库在线核验 · EID8052 (Level C, 待终审)",
+          "evidence_basis_en": "Verified via CIViC · EID8052 (Level C, submitted)",
+          "source": "CIVIC_LIVE",
+          "civic_records": [
+            {
+              "record_id": "EID8052",
+              "record_type": "EVIDENCE",
+              "amp_or_level": "Level C",
+              "significance": "RESISTANCE",
+              "molecular_profile": "EGFR L718Q AND EGFR L718V",
+              "therapies": [
+                "Osimertinib"
+              ],
+              "status": "SUBMITTED",
+              "url": "https://civicdb.org/evidence/8052",
+              "pmid": "PMID:32193290"
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        {
+          "alert_code": "RESISTANCE_CO_ALTERATION",
+          "event_ids": [
+            "A02",
+            "A01"
+          ],
+          "headline_zh": "经典敏感位点合并耐药相关变异（EGFR p.L718Q）",
+          "headline_en": "Sensitizing driver co-occurs with resistance variant (EGFR p.L718Q)",
+          "detail_zh": "勿按初治单药方案简单处理，须核实既往 TKI 用药史并由 MDT 评估耐药后策略。",
+          "detail_en": "Do not manage as treatment-naive monotherapy; review prior TKI exposure and MDT post-resistance options."
+        }
+      ],
+      "clinical_boundary_zh": "本栏仅基于精确变异位点与类型提供指南可靶向生物标志物分层背景，严格独立于上方组织学亚型分型证据，不替代组织病理确诊与分期评估；是否单药靶向或联合手术、放化疗及免疫治疗，须由临床结合分期（I–IV 期）、体能状态、既往用药史及 MDT 综合决定。",
+      "clinical_boundary_en": "This section provides deterministic, locus-level guideline context for actionable therapeutic biomarkers strictly separate from histologic subtyping evidence and does not replace histopathologic confirmation or staging; targeted monotherapy versus multimodal therapy depends on clinical stage (I–IV), performance status, prior treatment history, and MDT review.",
+      "data_source_zh": "CIViC 官方库在线核验（civicdb.org）",
+      "data_source_en": "Verified online via CIViC (civicdb.org)",
+      "civic_queries_count": 2,
+      "civic_hits_count": 12
+    },
+    "l2_gene_cards": [
+      {
+        "event_id": "A01",
+        "gene": "EGFR",
+        "modality": "SNV_INDEL",
+        "raw_record": "EGFR_p.L718Q",
+        "detail": "p.L718Q",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.07447004318237305,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.02756214141845703,
+          "LUSC": 0.07874803245067596,
+          "SCLC": 0.046908050775527954
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "LOCUS",
+        "evidence_domain": "THERAPEUTIC_OR_PROGNOSTIC_ONLY",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅提供 L718Q 与第三代 TKI 耐药/阿法替尼敏感相关的治疗性证据，不属亚型诊断证据。",
+        "summary_en": "The snapshot yields only therapeutic evidence linking L718Q to third-generation TKI resistance and afatinib sensitivity, not subtype diagnosis.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 2,
+            "citation_id": "PMID:39655272",
+            "title": "Acquired multiple EGFR mutations‑mediated resistance to a third‑generation tyrosine kinase inhibitor in a patient with lung adenocarcinoma who responded to afatinib: A case report and literature review.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39655272/",
+            "evidence_type": "PREDICTIVE",
+            "verbatim_support_quote": "multiple co-existing EGFR resistance mutations, including EGFR L718Q, EGFR C797S",
+            "supported_claim_zh": "该病例报告描述肺腺癌患者并存包括 EGFR L718Q 的多重耐药突变并对他汀类/阿法替尼敏感性不同。",
+            "supported_claim_en": "This case report describes a lung adenocarcinoma patient with multiple co-existing resistance mutations including EGFR L718Q.",
+            "limitation_zh": "单一病例、仅探讨 TKI 耐药与用药选择，无亚型鉴别对照。",
+            "limitation_en": "Single case report on TKI resistance and drug choice only, without subtype comparison."
+          }
+        ]
+      },
+      {
+        "event_id": "A02",
+        "gene": "EGFR",
+        "modality": "SNV_INDEL",
+        "raw_record": "EGFR_p.L858R",
+        "detail": "p.L858R",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "HOTSPOT_MISSENSE"
+        ],
+        "hotspot_codons": [
+          "EGFR:M:858"
+        ],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 1.6940032839775085,
+        "loo_class_logit_deltas": {
+          "LUAD": 0.9901608228683472,
+          "LUSC": -0.7301241159439087,
+          "SCLC": -0.7038424015045166
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "LOCUS",
+        "evidence_domain": "DIAGNOSTIC",
+        "stances": {
+          "LUAD": "SUPPORT",
+          "LUSC": "OPPOSE",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "该快照显示 EGFR 突变（含 L858R/19 缺失）显著富集于腺癌而鳞癌为 0，未见 SCLC 数据。",
+        "summary_en": "The snapshot shows EGFR mutations (including L858R/exon-19 deletion) enriched in adenocarcinoma with 0% in squamous carcinoma, with no SCLC data.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 1,
+            "citation_id": "PMID:19094482",
+            "title": "[Status of gene mutation and copy number of EGFR in 290 cases of non-small cell lung carcinoma].",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19094482/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "The mutation rates in adenocarcinoma, large cell carcinoma and squamous carcinoma were 48.4%, 16.7% and 0",
+            "supported_claim_zh": "290 例中国 NSCLC 中 EGFR 突变率在腺癌、大细胞癌与鳞癌分别为 48.4%、16.7% 与 0，且 121 例突变中 92 例为 19 缺失与 L858R。",
+            "supported_claim_en": "In 290 Chinese NSCLC cases, EGFR mutation rates were 48.4% in adenocarcinoma, 16.7% in large-cell and 0% in squamous carcinoma, with 92/121 mutated cases carrying exon-19 deletion or L858R.",
+            "limitation_zh": "单一中国队列、仅外显子 19/21 热点检测，未纳入 SCLC。",
+            "limitation_en": "Single Chinese cohort testing exon 19/21 hotspots only, with no SCLC included."
+          }
+        ]
+      },
+      {
+        "event_id": "A03",
+        "gene": "EPAS1",
+        "modality": "SNV_INDEL",
+        "raw_record": "EPAS1_p.Q591H",
+        "detail": "p.Q591H",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.033949851989746094,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.02762436866760254,
+          "LUSC": -0.00116005539894104,
+          "SCLC": 0.006325572729110718
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅有 EPAS1 表达/胚系 SNP 层面研究，未见 p.Q591H 位点级亚型诊断证据。",
+        "summary_en": "The snapshot contains only gene-level EPAS1 expression and germline SNP studies, with no locus-level subtype diagnostic evidence for p.Q591H.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:29859855",
+            "title": "Multi-Omics Analysis Reveals a HIF Network and Hub Gene EPAS1 Associated with Lung Adenocarcinoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29859855/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "revealed a SNP (rs12614710) in EPAS1 associated with NSCLC that reached genome-wide significance",
+            "supported_claim_zh": "多组学网络分析发现 EPAS1 内胚系 SNP rs12614710 与 NSCLC 风险全基因组显著相关。",
+            "supported_claim_en": "Multi-omic network analysis found germline EPAS1 SNP rs12614710 genome-wide significantly associated with NSCLC risk.",
+            "limitation_zh": "仅为胚系多态性与表达网络，非体细胞 p.Q591H 位点，也无亚型鉴别。",
+            "limitation_en": "Germline polymorphism and expression network only, not somatic p.Q591H, and no subtype discrimination."
+          }
+        ]
+      },
+      {
+        "event_id": "A04",
+        "gene": "EPHA3",
+        "modality": "SNV_INDEL",
+        "raw_record": "EPHA3_p.L901F",
+        "detail": "p.L901F",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.04290270805358887,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.017841815948486328,
+          "LUSC": 0.00048585236072540283,
+          "SCLC": 0.025061026215553284
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照为 EPHA3 基因层面功能/缺失研究，未提供 p.L901F 位点级亚型鉴别证据。",
+        "summary_en": "The snapshot provides gene-level EPHA3 functional/deletion studies, with no locus-level subtype discrimination for p.L901F.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:22829656",
+            "title": "Effects of cancer-associated EPHA3 mutations on lung cancer.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22829656/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "At least two cancer-associated EPHA3 somatic mutations functioned as dominant inhibitors of the normal (wild type) EPHA3 protein",
+            "supported_claim_zh": "部分肺癌相关 EPHA3 体细胞突变以显性负方式抑制野生型 EPHA3 的抑瘤功能。",
+            "supported_claim_en": "At least two cancer-associated EPHA3 somatic mutations functioned as dominant inhibitors of wild-type EPHA3.",
+            "limitation_zh": "为基因/功能层面实验研究，未涉及 p.L901F 具体位点，也无亚型对照。",
+            "limitation_en": "Gene-level functional experiments, not addressing p.L901F specifically and lacking subtype comparison."
+          }
+        ]
+      },
+      {
+        "event_id": "A05",
+        "gene": "MSH4",
+        "modality": "SNV_INDEL",
+        "raw_record": "MSH4_p.R886K",
+        "detail": "p.R886K",
+        "encoding_status": "NOT_ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "NOT_ENCODED",
+        "loo_delta_top1_vs_top2": null,
+        "loo_class_logit_deltas": null,
+        "loo_top1_flipped": null,
+        "loo_without_event_top1": null,
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅在间皮瘤家系胚系变异中提到 MSH4，无肺癌三亚型或 p.R886K 位点证据。",
+        "summary_en": "The snapshot mentions MSH4 only among germline variants in mesothelioma families, providing no lung subtype or p.R886K evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:34008015",
+            "title": "Novel LRRK2 mutations and other rare, non-BAP1-related candidate tumor predisposition gene variants in high-risk cancer families with mesothelioma and other tumors.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34008015/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "leucine-rich repeat kinase 2 gene (LRRK2) (two cases) and MSH4",
+            "supported_claim_zh": "在无 BAP1 突变的间皮瘤高发家系全基因组测序中发现包括 MSH4 在内的候选肿瘤易感基因胚系变异。",
+            "supported_claim_en": "Whole-genome sequencing of BAP1-wildtype mesothelioma families identified germline variants in candidate predisposition genes including MSH4.",
+            "limitation_zh": "人群为间皮瘤家系、胚系通道，与肺癌亚型诊断无关，未涉及 p.R886K。",
+            "limitation_en": "Mesothelioma families and germline channel, unrelated to lung cancer subtype diagnosis, and does not address p.R886K."
+          }
+        ]
+      },
+      {
+        "event_id": "A06",
+        "gene": "MUC16",
+        "modality": "SNV_INDEL",
+        "raw_record": "MUC16_p.A3523V",
+        "detail": "p.A3523V",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.032862186431884766,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.018629074096679688,
+          "LUSC": 0.032114461064338684,
+          "SCLC": 0.014233261346817017
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索未命中 MUC16 p.A3523V 的肺癌亚型诊断证据。",
+        "summary_en": "Retrieval returned no hit for MUC16 p.A3523V subtype diagnostic evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": []
+      },
+      {
+        "event_id": "A07",
+        "gene": "PARK2",
+        "modality": "SNV_INDEL",
+        "raw_record": "PARK2_p.V3L",
+        "detail": "p.V3L",
+        "encoding_status": "NOT_ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "NOT_ENCODED",
+        "loo_delta_top1_vs_top2": null,
+        "loo_class_logit_deltas": null,
+        "loo_top1_flipped": null,
+        "loo_without_event_top1": null,
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照提示 PARK2 体细胞突变在包括肺癌的常见实体瘤中罕见，但无 p.V3L 位点或亚型鉴别证据。",
+        "summary_en": "The snapshot reports PARK2 somatic mutations as rare in common solid cancers including lung, with no p.V3L locus or subtype discrimination data.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:23225159",
+            "title": "Somatic mutation of PARK2 tumor suppressor gene is not common in common solid cancers.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23225159/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "somatic mutational events in PARK2 gene may be rare in colorectal, gastric, prostate, breast and lung carcinomas",
+            "supported_claim_zh": "PARK2 体细胞突变在结直肠、胃、前列腺、乳腺与肺癌中均罕见，可能不参与这些肿瘤发生。",
+            "supported_claim_en": "Somatic PARK2 mutational events appear rare in colorectal, gastric, prostate, breast and lung carcinomas.",
+            "limitation_zh": "为阴性频次描述、未涉及 p.V3L 位点，也无组织学亚型分层。",
+            "limitation_en": "Descriptive rarity only, does not address p.V3L and provides no histology subtype stratification."
+          }
+        ]
+      },
+      {
+        "event_id": "A08",
+        "gene": "RHBDF2",
+        "modality": "SNV_INDEL",
+        "raw_record": "RHBDF2_p.R478Q",
+        "detail": "p.R478Q",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.03382539749145508,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.010222196578979492,
+          "LUSC": 0.009834572672843933,
+          "SCLC": 0.02360329031944275
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "INSUFFICIENT",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅为 RHBDF2/iRhom 小鼠模型综述，无 p.R478Q 位点或肺癌亚型诊断证据。",
+        "summary_en": "The snapshot is a murine iRhom review with no p.R478Q locus or lung subtype diagnostic evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:34477920",
+            "title": "Inactive rhomboid proteins RHBDF1 and RHBDF2 (iRhoms): a decade of research in murine models.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34477920/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "iRhoms have been implicated in wound healing, cancer, and neurological disorders",
+            "supported_claim_zh": "综述总结 RHBDF1/2 在伤口愈合、肿瘤与炎症等过程中的作用，主要基于小鼠模型。",
+            "supported_claim_en": "The review summarizes RHBDF1/2 involvement in wound healing, cancer and inflammation, largely from murine models.",
+            "limitation_zh": "综述、动物模型为主，与 RHBDF2 p.R478Q 及肺癌亚型鉴别无关。",
+            "limitation_en": "Review of murine models, unrelated to RHBDF2 p.R478Q or lung subtype discrimination."
+          }
+        ]
+      },
+      {
+        "event_id": "A09",
+        "gene": "SHOC2",
+        "modality": "SNV_INDEL",
+        "raw_record": "SHOC2_p.L444I",
+        "detail": "p.L444I",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.019900083541870117,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.012279033660888672,
+          "LUSC": 0.033444762229919434,
+          "SCLC": 0.007621079683303833
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅提示 SHOC2 表达调节 EGFR-TKI 敏感性（治疗性证据），无 p.L444I 位点或亚型诊断证据。",
+        "summary_en": "The snapshot only links SHOC2 expression to EGFR-TKI sensitivity (therapeutic evidence), with no p.L444I locus or subtype diagnostic evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:33106373",
+            "title": "SHOC2 Is a Critical Modulator of Sensitivity to EGFR-TKIs in Non-Small Cell Lung Cancer Cells.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33106373/",
+            "evidence_type": "PREDICTIVE",
+            "verbatim_support_quote": "we identified the leucine-rich repeat scaffold protein SHOC2 as a key modulator of sensitivity to EGFR-TKI treatment",
+            "supported_claim_zh": "CRISPR 筛选发现 SHOC2 是 NSCLC 对 EGFR-TKI 敏感性的关键调节因子，可作为疗效预测标志物。",
+            "supported_claim_en": "A CRISPR screen identified SHOC2 as a key modulator of sensitivity to EGFR-TKI treatment in NSCLC cells.",
+            "limitation_zh": "仅探讨治疗敏感性（表达水平而非 p.L444I 突变），不提供组织学亚型诊断依据。",
+            "limitation_en": "Therapeutic sensitivity only (expression rather than p.L444I mutation) and no histological subtype diagnostic basis."
+          }
+        ]
+      },
+      {
+        "event_id": "A10",
+        "gene": "SRC",
+        "modality": "SNV_INDEL",
+        "raw_record": "SRC_p.D94V",
+        "detail": "p.D94V",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "NONHOT_MISSENSE"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": 0.03416609764099121,
+        "loo_class_logit_deltas": {
+          "LUAD": 0.028769731521606445,
+          "LUSC": -0.035108745098114014,
+          "SCLC": -0.0053962767124176025
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅涉及 Src 磷酸化在细胞系中的功能作用，无 p.D94V 位点或亚型诊断证据。",
+        "summary_en": "The snapshot only addresses Src phosphorylation function in cell lines, with no p.D94V locus or subtype diagnostic evidence.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:21496428",
+            "title": "[Effects of Src on proliferation and invasion of lung cancer cells].",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21496428/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "nearly no phosphorylated Src in small cell lung cancer SBC5 cell line was detected",
+            "supported_claim_zh": "体外研究显示 NSCLC 细胞系普遍存在 Src Y418 自磷酸化，而 SCLC 细胞系几乎检测不到磷酸化 Src。",
+            "supported_claim_en": "In vitro study found increased Src tyrosine-418 autophosphorylation in NSCLC lines while phosphorylated Src was nearly absent in an SCLC line.",
+            "limitation_zh": "细胞系磷酸化实验、非突变谱研究，样本极少且不涉及 p.D94V。",
+            "limitation_en": "Cell-line phosphorylation experiment, not a mutation study, very small panel and unrelated to p.D94V."
+          }
+        ]
+      },
+      {
+        "event_id": "A11",
+        "gene": "TP53",
+        "modality": "SNV_INDEL",
+        "raw_record": "TP53_p.C135Y",
+        "detail": "p.C135Y",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "HOTSPOT_MISSENSE"
+        ],
+        "hotspot_codons": [
+          "TP53:M:135"
+        ],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.09149932861328125,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.09127545356750488,
+          "LUSC": 0.04793190956115723,
+          "SCLC": 0.00022388994693756104
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "NON_SPECIFIC",
+          "LUSC": "NON_SPECIFIC",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照显示 TP53 突变在 LUAD 与 LUSC 中均常见，不具备亚型鉴别力，且未提供 SCLC 数据。",
+        "summary_en": "The snapshot shows TP53 mutation is common in both LUAD and LUSC, lacking subtype discrimination, and provides no SCLC data.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 3,
+            "citation_id": "PMID:39531992",
+            "title": "Unveiling the distinctive variations in multi-omics triggered by TP53 mutation in lung cancer subtypes: An insight from interaction among intratumoral microbiota, tumor microenvironment, and pathology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39531992/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "The TP53 mutation is one of the most common gene mutations in non-small cell lung cancer (NSCLC)",
+            "supported_claim_zh": "TP53 突变是 NSCLC 最常见突变之一，在肺腺癌与肺鳞癌的发生、发展与预后中均起重要作用。",
+            "supported_claim_en": "TP53 mutation is among the most common mutations in NSCLC and plays a role in both lung adenocarcinoma and lung squamous cell carcinoma.",
+            "limitation_zh": "为基因层面多组学/预后描述，未针对 p.C135Y 位点，也不提供亚型诊断鉴别。",
+            "limitation_en": "Gene-level multi-omic/prognostic description, not specific to p.C135Y and not subtype-discriminating."
+          }
+        ]
+      },
+      {
+        "event_id": "A12",
+        "gene": "WRN",
+        "modality": "SNV_INDEL",
+        "raw_record": "WRN_p.splice",
+        "detail": "p.splice",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "LOF"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.0271604061126709,
+        "loo_class_logit_deltas": {
+          "LUAD": 0.024801969528198242,
+          "LUSC": -0.05381467193365097,
+          "SCLC": 0.051962390542030334
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "INSUFFICIENT",
+          "LUSC": "INSUFFICIENT",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照仅见 WRN 拷贝数中性 LOH/合成致死层面研究，无 p.splice 截断位点的亚型诊断证据。",
+        "summary_en": "The snapshot shows only WRN copy-neutral LOH and synthetic-lethality studies, with no subtype diagnostic evidence for a p.splice truncating variant.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": null,
+            "citation_id": "PMID:21151896",
+            "title": "Genomic aberrations in lung adenocarcinoma in never smokers.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21151896/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "RB1 and WRN were altered by recurrent copy-neutral loss of heterozygosity",
+            "supported_claim_zh": "在 60 例从未吸烟者肺腺癌中，SNP 阵列证实 RB1 与 WRN 存在复发性拷贝数中性杂合性缺失。",
+            "supported_claim_en": "In 60 never-smoker lung adenocarcinomas, SNP array analysis showed RB1 and WRN altered by recurrent copy-neutral loss of heterozygosity.",
+            "limitation_zh": "仅限从未吸烟者肺腺癌、拷贝数/LOH 层面，非剪接位点突变，无其他亚型对照。",
+            "limitation_en": "Never-smoker lung adenocarcinoma, copy-number/LOH level only, not a splice-site variant, and no other subtype comparison."
+          }
+        ]
+      },
+      {
+        "event_id": "A13",
+        "gene": "MTAP",
+        "modality": "CNV_DEL",
+        "raw_record": "MTAP (CNV_DEL)",
+        "detail": "Deletion",
+        "encoding_status": "ENCODED",
+        "bio_tiers": [
+          "CNV_DEL"
+        ],
+        "hotspot_codons": [],
+        "loo_status": "COMPUTED",
+        "loo_delta_top1_vs_top2": -0.009387493133544922,
+        "loo_class_logit_deltas": {
+          "LUAD": -0.04208779335021973,
+          "LUSC": 0.06887626647949219,
+          "SCLC": -0.03270033001899719
+        },
+        "loo_top1_flipped": false,
+        "loo_without_event_top1": "LUAD",
+        "evidence_level": "GENE",
+        "evidence_domain": "INSUFFICIENT",
+        "stances": {
+          "LUAD": "NON_SPECIFIC",
+          "LUSC": "NON_SPECIFIC",
+          "SCLC": "INSUFFICIENT"
+        },
+        "summary_zh": "检索快照显示 MTAP 缺失在腺癌（59%）与鳞癌（22%）中均出现，属非特异分布，且未报告 SCLC 数据。",
+        "summary_en": "The snapshot shows MTAP loss occurs in both adenocarcinoma (59%) and squamous carcinoma (22%), a non-specific distribution, with no SCLC data reported.",
+        "is_mandatory_disclosed": false,
+        "is_conflicting": false,
+        "citations": [
+          {
+            "ref_number": 4,
+            "citation_id": "PMID:35747993",
+            "title": "Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35747993/",
+            "evidence_type": "BIOLOGY",
+            "verbatim_support_quote": "13.4% (3928/29,379) NSCLC cases exhibited MTAP loss distributed in adenocarcinoma (59%), squamous cell carcinoma (22%)",
+            "supported_claim_zh": "29,379 例晚期 NSCLC 中 13.4% 存在 MTAP 缺失，分布于腺癌 59%、鳞癌 22% 及其他亚型。",
+            "supported_claim_en": "Among 29,379 advanced NSCLC cases, 13.4% had MTAP loss distributed across adenocarcinoma (59%) and squamous cell carcinoma (22%).",
+            "limitation_zh": "晚期检测队列、以治疗与合成致死为导向，频率分布不能用于亚型鉴别，且未涉及 SCLC。",
+            "limitation_en": "Advanced-stage profiling cohort oriented to therapy/synthetic lethality; frequency distribution is not subtype-discriminating and SCLC is not addressed."
+          }
+        ]
+      }
+    ],
+    "combinations": [
+      {
+        "event_ids": [
+          "A01",
+          "A02",
+          "A13"
+        ],
+        "combination_label_zh": "EGFR 双突变（L718Q/L858R）伴 MTAP 缺失",
+        "combination_label_en": "Co-occurring EGFR L718Q/L858R with MTAP deletion",
+        "evidence_level": "COMBINATION",
+        "combination_tier": "SAME_SPECIMEN_CO_DETECTION",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "检索快照显示 MTAP 缺失在 EGFR 突变型 NSCLC 标本中频繁共检出（NGS 17–24%），但该组合无亚型鉴别或功能协同证据。",
+        "summary_en": "The snapshot reports MTAP loss frequently co-detected in EGFR-mutant NSCLC specimens (17-24% by NGS), without subtype discrimination or functional synergy evidence.",
+        "citations": [
+          {
+            "citation_id": "PMID:41833902",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "在逾 13,000 例 NSCLC 中 MTAP 缺失在 EGFR 突变型 NSCLC 为 NGS 17%–24%、IHC 24%–29%，且 98% 伴 CDKN2A 共缺失。",
+            "supported_claim_en": "Across >13,000 NSCLC samples, MTAP loss occurred in EGFR-mutant NSCLC at 17-24% by NGS and 24-29% by IHC, with CDKN2A co-deletion in 98%.",
+            "limitation_zh": "为共检出频率与 PRMT5 治疗导向研究，未涉及 EGFR L718Q/L858R 具体位点，也无组织学亚型鉴别。",
+            "limitation_en": "Co-detection frequency with PRMT5 therapeutic focus; does not address specific EGFR L718Q/L858R loci or histology discrimination.",
+            "verbatim_support_quote": "EGFR-mutant NSCLC (17% and 24% by NGS; 24% and 29% by IHC)"
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A01",
+          "A02",
+          "A09"
+        ],
+        "combination_label_zh": "EGFR 双突变与 SHOC2 变异共提及",
+        "combination_label_en": "EGFR double mutation with SHOC2 variant co-mentioned",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "检索快照仅在 EGFR-TKI 敏感性研究中间接共同提及 SHOC2，未提供 SHOC2 p.L444I 与 EGFR 突变同标本共检出或协同证据。",
+        "summary_en": "The snapshot mentions SHOC2 only in the context of EGFR-TKI sensitivity studies, with no same-specimen co-detection or synergy evidence for SHOC2 p.L444I.",
+        "citations": [
+          {
+            "citation_id": "PMID:33106373",
+            "evidence_type": "PREDICTIVE",
+            "supported_claim_zh": "SHOC2 表达水平决定 EGFR 突变阳性 NSCLC 细胞对 EGFR-TKI 的敏感性并可作为预测标志物。",
+            "supported_claim_en": "SHOC2 expression levels determine and predict sensitivity to EGFR-TKIs in EGFR-mutant NSCLC cells.",
+            "limitation_zh": "为细胞系/表达层面对药敏的调节研究，未涉及 SHOC2 p.L444I 位点或组合协同。",
+            "limitation_en": "Cell-line expression-level modulator of drug sensitivity; not about SHOC2 p.L444I or combination synergy.",
+            "verbatim_support_quote": "SHOC2 Is a Critical Modulator of Sensitivity to EGFR-TKIs in Non-Small Cell Lung Cancer Cells"
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A01",
+          "A02",
+          "A12"
+        ],
+        "combination_label_zh": "EGFR 双突变与 WRN 剪接变异共提及",
+        "combination_label_en": "EGFR double mutation with WRN splice variant co-mentioned",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "检索快照中 WRN 缺失与 EGFR 突变分别落入不同聚类，未支持该组合的同标本共检出或协同。",
+        "summary_en": "In the snapshot, WRN loss and EGFR-mutant tumours fall into different clusters, giving no support for same-specimen co-detection or synergy.",
+        "citations": [
+          {
+            "citation_id": "PMID:21151896",
+            "evidence_type": "BIOLOGY",
+            "supported_claim_zh": "从未吸烟者肺腺癌中一个聚类以包含 RB1 与 WRN 的大范围缺失为特征，另一聚类则伴 7p/7q 增益且 EGFR 突变率最高。",
+            "supported_claim_en": "In never-smoker lung adenocarcinomas, one cluster was characterized by extensive losses including RB1 and WRN, while a separate 7p/7q-gain cluster had the highest EGFR mutation rate.",
+            "limitation_zh": "仅 60 例从未吸烟者肺腺癌、拷贝数/LOH 层面，不含 WRN 剪接变异，且两事件位于不同聚类，不支持协同。",
+            "limitation_en": "Only 60 never-smoker lung adenocarcinomas at copy-number/LOH level, no WRN splice variant, and the two events lie in different clusters, not supporting synergy.",
+            "verbatim_support_quote": "Another cluster was characterized by extensive losses containing tumor suppressor genes of which RB1 and WRN"
+          }
+        ]
+      },
+      {
+        "event_ids": [
+          "A13",
+          "A12"
+        ],
+        "combination_label_zh": "MTAP 缺失与 WRN 剪接变异共提及",
+        "combination_label_en": "MTAP deletion with WRN splice variant co-mentioned",
+        "evidence_level": "CO_DETECTION_ONLY",
+        "combination_tier": "CO_MENTION_ONLY",
+        "mixed_or_transformation_flag": false,
+        "summary_zh": "检索未返回同时涵盖 MTAP 缺失与 WRN 变异的原文，二者均为拷贝数/失活类事件，不能视为协同。",
+        "summary_en": "Retrieval returned no source covering both MTAP deletion and WRN variant; both are copy-number/inactivating events and cannot be treated as synergy.",
+        "citations": []
+      }
+    ],
+    "coverage": [
+      {
+        "query_id": "S_A01",
+        "event_ids": [
+          "A01"
+        ],
+        "genes": [
+          "EGFR"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "50c6b5d6609fb0a58493394d",
+          "f87331f41adde8bb543c255b",
+          "1c4dfa175204f1769323d828",
+          "2eee4a3299cb7bc239c637e0",
+          "937b33d3bfbdfb2309757ca4",
+          "b6b0ecb396f478d3754d18e2",
+          "3fb2f4c78f845a167980e64b",
+          "5f89325d61b53f7891f02b0a",
+          "4b18ec355eeee8c1d6d2f886",
+          "a77500178f2611e41b446ec3",
+          "664a021e24152e02e13315ba",
+          "781c8ba157e4ed6fa8cf2d9d",
+          "7c1a46349cc3f3f1fa413896",
+          "03afc0f8d7d4c017ae616aab",
+          "df664b36b02dd753809e5e36",
+          "89f411e54289ac7c083ade2a",
+          "26dfb7d3473f72efdddda8e2",
+          "3eda7ebca6440b0632754766",
+          "b2cac170b17601c5743b34ca",
+          "8004c44e1e4b26ac0ebc2824",
+          "7ebf55eea926be461afe1722",
+          "b0939fdba791ef561528b028",
+          "eb08183299868c3025128dc8",
+          "c1170c6b0094b6fc6757af2b",
+          "18322a60c2ab1e4bd612d51e",
+          "aa46ba0b701f26cb02ec9306",
+          "e0d9c68f71a8734d6b332ab2",
+          "bfceca9e8e1d592334f92ced",
+          "ab066049786fe1c1ce6b00d9"
+        ],
+        "matched_pmids": [
+          "PMID:39655272",
+          "PMID:15604253",
+          "PMID:19596959",
+          "PMID:29859855",
+          "PMID:18948947",
+          "PMID:28843361",
+          "PMID:33106373",
+          "PMID:25007143",
+          "PMID:21151896",
+          "PMID:35747993",
+          "PMID:19094482",
+          "PMID:27039821",
+          "PMID:32727606",
+          "PMID:36810856",
+          "PMID:18829487",
+          "PMID:42409117",
+          "PMID:39103541",
+          "PMID:36138075",
+          "PMID:39593114"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A02",
+        "event_ids": [
+          "A02"
+        ],
+        "genes": [
+          "EGFR"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "50c6b5d6609fb0a58493394d",
+          "2eee4a3299cb7bc239c637e0",
+          "f87331f41adde8bb543c255b",
+          "1c4dfa175204f1769323d828",
+          "937b33d3bfbdfb2309757ca4",
+          "b6b0ecb396f478d3754d18e2",
+          "3fb2f4c78f845a167980e64b",
+          "5f89325d61b53f7891f02b0a",
+          "4b18ec355eeee8c1d6d2f886",
+          "a77500178f2611e41b446ec3",
+          "664a021e24152e02e13315ba",
+          "781c8ba157e4ed6fa8cf2d9d",
+          "7c1a46349cc3f3f1fa413896",
+          "03afc0f8d7d4c017ae616aab",
+          "df664b36b02dd753809e5e36",
+          "89f411e54289ac7c083ade2a",
+          "26dfb7d3473f72efdddda8e2",
+          "3eda7ebca6440b0632754766",
+          "b2cac170b17601c5743b34ca",
+          "8004c44e1e4b26ac0ebc2824",
+          "7ebf55eea926be461afe1722",
+          "b0939fdba791ef561528b028",
+          "eb08183299868c3025128dc8",
+          "c1170c6b0094b6fc6757af2b",
+          "18322a60c2ab1e4bd612d51e",
+          "aa46ba0b701f26cb02ec9306",
+          "e0d9c68f71a8734d6b332ab2",
+          "bfceca9e8e1d592334f92ced",
+          "ab066049786fe1c1ce6b00d9"
+        ],
+        "matched_pmids": [
+          "PMID:39655272",
+          "PMID:15604253",
+          "PMID:19596959",
+          "PMID:29859855",
+          "PMID:18948947",
+          "PMID:28843361",
+          "PMID:33106373",
+          "PMID:25007143",
+          "PMID:21151896",
+          "PMID:35747993",
+          "PMID:19094482",
+          "PMID:27039821",
+          "PMID:32727606",
+          "PMID:36810856",
+          "PMID:18829487",
+          "PMID:42409117",
+          "PMID:39103541",
+          "PMID:36138075",
+          "PMID:39593114"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A03",
+        "event_ids": [
+          "A03"
+        ],
+        "genes": [
+          "EPAS1"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "3df6a52ac5fd97036d3dbfb7",
+          "90e548235254b0c6f1878fae",
+          "989db7f7945b2582aebafcbc",
+          "89b215fdb38833240939e52f",
+          "03afc0f8d7d4c017ae616aab"
+        ],
+        "matched_pmids": [
+          "PMID:31516564",
+          "PMID:29920222",
+          "PMID:29859855"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A04",
+        "event_ids": [
+          "A04"
+        ],
+        "genes": [
+          "EPHA3"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "fb8e548fa265a84589d553f3",
+          "5c4d49211ad8181353d54493",
+          "d8995d2ffa9d59a0edb06763",
+          "df664b36b02dd753809e5e36",
+          "9dc064091865329571a8a9a4"
+        ],
+        "matched_pmids": [
+          "PMID:22829656",
+          "PMID:18948947",
+          "PMID:16941478"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A05",
+        "event_ids": [
+          "A05"
+        ],
+        "genes": [
+          "MSH4"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "545c3cc624127ae703ea0e62",
+          "af25a755451c204e7b8f79e6",
+          "d19059a3ad47328e8e94c1c9",
+          "55edaa6f6dbe066df14becd3"
+        ],
+        "matched_pmids": [
+          "PMID:34008015"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A06",
+        "event_ids": [
+          "A06"
+        ],
+        "genes": [
+          "MUC16"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "NO_HIT",
+        "score": 0,
+        "links": [
+          "9114ba545d208229155d21dc",
+          "ee5646931c66553ae540dfcb",
+          "a77500178f2611e41b446ec3",
+          "ab066049786fe1c1ce6b00d9",
+          "9d1b3c2060df45f3eb1a7e0b",
+          "d340d20aa7332917c7b0096b"
+        ],
+        "matched_pmids": [
+          "PMID:39593114",
+          "PMID:41367555",
+          "PMID:41943016"
+        ],
+        "notes": [
+          "PUBMED_GENE_MATCH"
+        ]
+      },
+      {
+        "query_id": "S_A07",
+        "event_ids": [
+          "A07"
+        ],
+        "genes": [
+          "PARK2"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "0f8245f7d1c49e5a52e77033",
+          "2b017317063bbe9315a00893",
+          "2930cab4a64b926a0a5504f3",
+          "89f411e54289ac7c083ade2a",
+          "ebda8affe54e55187c124905"
+        ],
+        "matched_pmids": [
+          "PMID:23225159",
+          "PMID:28843361",
+          "PMID:22302706"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A08",
+        "event_ids": [
+          "A08"
+        ],
+        "genes": [
+          "RHBDF2"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "315f7fa8bd1aa545c377e7d7",
+          "50a29321167c6575efca35e6",
+          "b6a562c2788cdff2e8aa71ca"
+        ],
+        "matched_pmids": [
+          "PMID:34477920"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A09",
+        "event_ids": [
+          "A09"
+        ],
+        "genes": [
+          "SHOC2"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "899904f8e371da1d3fa6e85e",
+          "1c4dfa175204f1769323d828",
+          "937b33d3bfbdfb2309757ca4",
+          "3fb2f4c78f845a167980e64b",
+          "26dfb7d3473f72efdddda8e2",
+          "6c4abea441f46f2de40dc28b",
+          "f474e243e53f490339b2561e",
+          "e0d9c68f71a8734d6b332ab2"
+        ],
+        "matched_pmids": [
+          "PMID:33106373",
+          "PMID:33526449",
+          "PMID:31182717",
+          "PMID:39103541"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A10",
+        "event_ids": [
+          "A10"
+        ],
+        "genes": [
+          "SRC"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "3a47638b214202fbdc05ea62",
+          "b6c38158c96124911f9505b7",
+          "3eda7ebca6440b0632754766",
+          "d067839d70d8997fd5e46894"
+        ],
+        "matched_pmids": [
+          "PMID:25007143",
+          "PMID:21496428"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A11",
+        "event_ids": [
+          "A11"
+        ],
+        "genes": [
+          "TP53"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "0cea3e862352eacd90870559",
+          "ed73769d5515b019ab7f3219",
+          "937b33d3bfbdfb2309757ca4",
+          "5f89325d61b53f7891f02b0a",
+          "a77500178f2611e41b446ec3",
+          "781c8ba157e4ed6fa8cf2d9d",
+          "89f411e54289ac7c083ade2a",
+          "ba99efa71b9b84993718a40d",
+          "6e29ee846f8c90df93a69248",
+          "8004c44e1e4b26ac0ebc2824",
+          "c1170c6b0094b6fc6757af2b",
+          "bfceca9e8e1d592334f92ced",
+          "ab066049786fe1c1ce6b00d9",
+          "9d1b3c2060df45f3eb1a7e0b"
+        ],
+        "matched_pmids": [
+          "PMID:15604253",
+          "PMID:28843361",
+          "PMID:39531992",
+          "PMID:34625038",
+          "PMID:35747993",
+          "PMID:36810856",
+          "PMID:36138075",
+          "PMID:39593114",
+          "PMID:41367555"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "S_A12",
+        "event_ids": [
+          "A12"
+        ],
+        "genes": [
+          "WRN"
+        ],
+        "kind": "EVENT_LOCUS",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "aaeef003bd6e2bec4502178c",
+          "91c418f377ff720d551c5c48",
+          "4b18ec355eeee8c1d6d2f886",
+          "5a77b7607c658530b0e7efae",
+          "b2cac170b17601c5743b34ca",
+          "4efa0604aeb69c0cd200b52d"
+        ],
+        "matched_pmids": [
+          "PMID:30971823",
+          "PMID:21151896",
+          "PMID:24757718"
+        ],
+        "notes": [
+          "TRUNCATION_OR_SPLICE_CANDIDATE"
+        ]
+      },
+      {
+        "query_id": "S_A13",
+        "event_ids": [
+          "A13"
+        ],
+        "genes": [
+          "MTAP"
+        ],
+        "kind": "GENE_MODALITY",
+        "status": "CACHE_RETURNED",
+        "score": 0,
+        "links": [
+          "a31f0ab419a0ea0a948c547b",
+          "04a4083f4f3718ac80c5db70",
+          "9e28a40d7e9d22e0778bd343",
+          "ae9a10d5ebaeb8b53631ec28",
+          "5f89325d61b53f7891f02b0a",
+          "8004c44e1e4b26ac0ebc2824",
+          "de3909a1105cf925235310ca",
+          "f0b95fb42a1213b525c6ab18",
+          "f6d458ecf3239d39393ca228",
+          "3bb4037d10bf2bd9820b2dbe",
+          "aa46ba0b701f26cb02ec9306",
+          "f9f8cbff51a63d6ff973d45a",
+          "bfceca9e8e1d592334f92ced"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:39293516",
+          "PMID:15329275",
+          "PMID:43027900",
+          "PMID:40138743",
+          "PMID:42409117",
+          "PMID:41833902",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_EPAS1",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A03"
+        ],
+        "genes": [
+          "EGFR",
+          "EPAS1"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "03afc0f8d7d4c017ae616aab"
+        ],
+        "matched_pmids": [
+          "PMID:29859855"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_EPHA3",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A04"
+        ],
+        "genes": [
+          "EGFR",
+          "EPHA3"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "df664b36b02dd753809e5e36"
+        ],
+        "matched_pmids": [
+          "PMID:18948947"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_MSH4",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A05"
+        ],
+        "genes": [
+          "EGFR",
+          "MSH4"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_MTAP",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A13"
+        ],
+        "genes": [
+          "EGFR",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 1,
+        "links": [
+          "92a656fc2ac43c9c7b677d54",
+          "ae9a10d5ebaeb8b53631ec28",
+          "5f89325d61b53f7891f02b0a",
+          "8004c44e1e4b26ac0ebc2824",
+          "aa46ba0b701f26cb02ec9306",
+          "bfceca9e8e1d592334f92ced"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:42409117",
+          "PMID:36138075"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_EGFR_MUC16",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A06"
+        ],
+        "genes": [
+          "EGFR",
+          "MUC16"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "a77500178f2611e41b446ec3",
+          "ab066049786fe1c1ce6b00d9"
+        ],
+        "matched_pmids": [
+          "PMID:39593114"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_PARK2",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A07"
+        ],
+        "genes": [
+          "EGFR",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "89f411e54289ac7c083ade2a"
+        ],
+        "matched_pmids": [
+          "PMID:28843361"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_RHBDF2",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A08"
+        ],
+        "genes": [
+          "EGFR",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_SHOC2",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A09"
+        ],
+        "genes": [
+          "EGFR",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 2,
+        "links": [
+          "1c4dfa175204f1769323d828",
+          "a9baf9d9bbf8f77565d4f5d0",
+          "937b33d3bfbdfb2309757ca4",
+          "3fb2f4c78f845a167980e64b",
+          "26dfb7d3473f72efdddda8e2",
+          "e0d9c68f71a8734d6b332ab2"
+        ],
+        "matched_pmids": [
+          "PMID:33106373",
+          "PMID:39103541"
+        ],
+        "notes": [
+          "CO_MENTION",
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_EGFR_SRC",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A10"
+        ],
+        "genes": [
+          "EGFR",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "3eda7ebca6440b0632754766"
+        ],
+        "matched_pmids": [
+          "PMID:25007143"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_TP53",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A11"
+        ],
+        "genes": [
+          "EGFR",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "937b33d3bfbdfb2309757ca4",
+          "5f89325d61b53f7891f02b0a",
+          "a77500178f2611e41b446ec3",
+          "781c8ba157e4ed6fa8cf2d9d",
+          "89f411e54289ac7c083ade2a",
+          "8004c44e1e4b26ac0ebc2824",
+          "c1170c6b0094b6fc6757af2b",
+          "bfceca9e8e1d592334f92ced",
+          "ab066049786fe1c1ce6b00d9"
+        ],
+        "matched_pmids": [
+          "PMID:15604253",
+          "PMID:28843361",
+          "PMID:35747993",
+          "PMID:36810856",
+          "PMID:36138075",
+          "PMID:39593114"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_EGFR_WRN",
+        "event_ids": [
+          "A01",
+          "A02",
+          "A12"
+        ],
+        "genes": [
+          "EGFR",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 1,
+        "links": [
+          "0c54a2fe047b8ccfd4152c12",
+          "b6b0ecb396f478d3754d18e2",
+          "4b18ec355eeee8c1d6d2f886",
+          "b2cac170b17601c5743b34ca"
+        ],
+        "matched_pmids": [
+          "PMID:21151896"
+        ],
+        "notes": [
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_EPAS1_EPHA3",
+        "event_ids": [
+          "A03",
+          "A04"
+        ],
+        "genes": [
+          "EPAS1",
+          "EPHA3"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_MSH4",
+        "event_ids": [
+          "A03",
+          "A05"
+        ],
+        "genes": [
+          "EPAS1",
+          "MSH4"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_MTAP",
+        "event_ids": [
+          "A03",
+          "A13"
+        ],
+        "genes": [
+          "EPAS1",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_MUC16",
+        "event_ids": [
+          "A03",
+          "A06"
+        ],
+        "genes": [
+          "EPAS1",
+          "MUC16"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_PARK2",
+        "event_ids": [
+          "A03",
+          "A07"
+        ],
+        "genes": [
+          "EPAS1",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_RHBDF2",
+        "event_ids": [
+          "A03",
+          "A08"
+        ],
+        "genes": [
+          "EPAS1",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_SHOC2",
+        "event_ids": [
+          "A03",
+          "A09"
+        ],
+        "genes": [
+          "EPAS1",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_SRC",
+        "event_ids": [
+          "A03",
+          "A10"
+        ],
+        "genes": [
+          "EPAS1",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_TP53",
+        "event_ids": [
+          "A03",
+          "A11"
+        ],
+        "genes": [
+          "EPAS1",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPAS1_WRN",
+        "event_ids": [
+          "A03",
+          "A12"
+        ],
+        "genes": [
+          "EPAS1",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_MSH4",
+        "event_ids": [
+          "A04",
+          "A05"
+        ],
+        "genes": [
+          "EPHA3",
+          "MSH4"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_MTAP",
+        "event_ids": [
+          "A04",
+          "A13"
+        ],
+        "genes": [
+          "EPHA3",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_MUC16",
+        "event_ids": [
+          "A04",
+          "A06"
+        ],
+        "genes": [
+          "EPHA3",
+          "MUC16"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_PARK2",
+        "event_ids": [
+          "A04",
+          "A07"
+        ],
+        "genes": [
+          "EPHA3",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_RHBDF2",
+        "event_ids": [
+          "A04",
+          "A08"
+        ],
+        "genes": [
+          "EPHA3",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_SHOC2",
+        "event_ids": [
+          "A04",
+          "A09"
+        ],
+        "genes": [
+          "EPHA3",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_SRC",
+        "event_ids": [
+          "A04",
+          "A10"
+        ],
+        "genes": [
+          "EPHA3",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_TP53",
+        "event_ids": [
+          "A04",
+          "A11"
+        ],
+        "genes": [
+          "EPHA3",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_EPHA3_WRN",
+        "event_ids": [
+          "A04",
+          "A12"
+        ],
+        "genes": [
+          "EPHA3",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_MTAP",
+        "event_ids": [
+          "A05",
+          "A13"
+        ],
+        "genes": [
+          "MSH4",
+          "MTAP"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_MUC16",
+        "event_ids": [
+          "A05",
+          "A06"
+        ],
+        "genes": [
+          "MSH4",
+          "MUC16"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_PARK2",
+        "event_ids": [
+          "A05",
+          "A07"
+        ],
+        "genes": [
+          "MSH4",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_RHBDF2",
+        "event_ids": [
+          "A05",
+          "A08"
+        ],
+        "genes": [
+          "MSH4",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_SHOC2",
+        "event_ids": [
+          "A05",
+          "A09"
+        ],
+        "genes": [
+          "MSH4",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_SRC",
+        "event_ids": [
+          "A05",
+          "A10"
+        ],
+        "genes": [
+          "MSH4",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_TP53",
+        "event_ids": [
+          "A05",
+          "A11"
+        ],
+        "genes": [
+          "MSH4",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MSH4_WRN",
+        "event_ids": [
+          "A05",
+          "A12"
+        ],
+        "genes": [
+          "MSH4",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_MUC16",
+        "event_ids": [
+          "A13",
+          "A06"
+        ],
+        "genes": [
+          "MTAP",
+          "MUC16"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_PARK2",
+        "event_ids": [
+          "A13",
+          "A07"
+        ],
+        "genes": [
+          "MTAP",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_RHBDF2",
+        "event_ids": [
+          "A13",
+          "A08"
+        ],
+        "genes": [
+          "MTAP",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_SHOC2",
+        "event_ids": [
+          "A13",
+          "A09"
+        ],
+        "genes": [
+          "MTAP",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_SRC",
+        "event_ids": [
+          "A13",
+          "A10"
+        ],
+        "genes": [
+          "MTAP",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_TP53",
+        "event_ids": [
+          "A13",
+          "A11"
+        ],
+        "genes": [
+          "MTAP",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 1,
+        "links": [
+          "5f89325d61b53f7891f02b0a",
+          "8004c44e1e4b26ac0ebc2824",
+          "bfceca9e8e1d592334f92ced"
+        ],
+        "matched_pmids": [
+          "PMID:35747993",
+          "PMID:36138075"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_MTAP_WRN",
+        "event_ids": [
+          "A13",
+          "A12"
+        ],
+        "genes": [
+          "MTAP",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CACHE_RETURNED",
+        "score": 2,
+        "links": [
+          "afd3d4179fb66fe0c9443d2f",
+          "9e28a40d7e9d22e0778bd343",
+          "de175d6f428808386703a2d7"
+        ],
+        "matched_pmids": [],
+        "notes": [
+          "MULTIPLE_DISRUPTIVE_CANDIDATES",
+          "TARGETED_PAIR"
+        ]
+      },
+      {
+        "query_id": "P_MUC16_PARK2",
+        "event_ids": [
+          "A06",
+          "A07"
+        ],
+        "genes": [
+          "MUC16",
+          "PARK2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MUC16_RHBDF2",
+        "event_ids": [
+          "A06",
+          "A08"
+        ],
+        "genes": [
+          "MUC16",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MUC16_SHOC2",
+        "event_ids": [
+          "A06",
+          "A09"
+        ],
+        "genes": [
+          "MUC16",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MUC16_SRC",
+        "event_ids": [
+          "A06",
+          "A10"
+        ],
+        "genes": [
+          "MUC16",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_MUC16_TP53",
+        "event_ids": [
+          "A06",
+          "A11"
+        ],
+        "genes": [
+          "MUC16",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "a77500178f2611e41b446ec3",
+          "ab066049786fe1c1ce6b00d9",
+          "9d1b3c2060df45f3eb1a7e0b"
+        ],
+        "matched_pmids": [
+          "PMID:39593114",
+          "PMID:41367555"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_MUC16_WRN",
+        "event_ids": [
+          "A06",
+          "A12"
+        ],
+        "genes": [
+          "MUC16",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_PARK2_RHBDF2",
+        "event_ids": [
+          "A07",
+          "A08"
+        ],
+        "genes": [
+          "PARK2",
+          "RHBDF2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_PARK2_SHOC2",
+        "event_ids": [
+          "A07",
+          "A09"
+        ],
+        "genes": [
+          "PARK2",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_PARK2_SRC",
+        "event_ids": [
+          "A07",
+          "A10"
+        ],
+        "genes": [
+          "PARK2",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_PARK2_TP53",
+        "event_ids": [
+          "A07",
+          "A11"
+        ],
+        "genes": [
+          "PARK2",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "CO_MENTION_ONLY",
+        "score": 0,
+        "links": [
+          "89f411e54289ac7c083ade2a"
+        ],
+        "matched_pmids": [
+          "PMID:28843361"
+        ],
+        "notes": []
+      },
+      {
+        "query_id": "P_PARK2_WRN",
+        "event_ids": [
+          "A07",
+          "A12"
+        ],
+        "genes": [
+          "PARK2",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_RHBDF2_SHOC2",
+        "event_ids": [
+          "A08",
+          "A09"
+        ],
+        "genes": [
+          "RHBDF2",
+          "SHOC2"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_RHBDF2_SRC",
+        "event_ids": [
+          "A08",
+          "A10"
+        ],
+        "genes": [
+          "RHBDF2",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_RHBDF2_TP53",
+        "event_ids": [
+          "A08",
+          "A11"
+        ],
+        "genes": [
+          "RHBDF2",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_RHBDF2_WRN",
+        "event_ids": [
+          "A08",
+          "A12"
+        ],
+        "genes": [
+          "RHBDF2",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_SHOC2_SRC",
+        "event_ids": [
+          "A09",
+          "A10"
+        ],
+        "genes": [
+          "SHOC2",
+          "SRC"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_SHOC2_TP53",
+        "event_ids": [
+          "A09",
+          "A11"
+        ],
+        "genes": [
+          "SHOC2",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_SHOC2_WRN",
+        "event_ids": [
+          "A09",
+          "A12"
+        ],
+        "genes": [
+          "SHOC2",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_SRC_TP53",
+        "event_ids": [
+          "A10",
+          "A11"
+        ],
+        "genes": [
+          "SRC",
+          "TP53"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 0,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_SRC_WRN",
+        "event_ids": [
+          "A10",
+          "A12"
+        ],
+        "genes": [
+          "SRC",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      },
+      {
+        "query_id": "P_TP53_WRN",
+        "event_ids": [
+          "A11",
+          "A12"
+        ],
+        "genes": [
+          "TP53",
+          "WRN"
+        ],
+        "kind": "CO_OCCURRENCE",
+        "status": "LOCAL_ONLY",
+        "score": 1,
+        "links": [],
+        "matched_pmids": [],
+        "notes": []
+      }
+    ],
+    "l3_appendix": {
+      "raw_events": [
+        {
+          "event_id": "A01",
+          "raw_index": 0,
+          "modality": "SNV_INDEL",
+          "raw_record": "EGFR_p.L718Q",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EGFR_p.L718Q"
+          ],
+          "gene": "EGFR",
+          "partner_genes": [
+            "EGFR"
+          ],
+          "detail": "p.L718Q",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "EGFR"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.07447004318237305,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.02756214141845703,
+            "LUSC": 0.07874803245067596,
+            "SCLC": 0.046908050775527954
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A02",
+          "raw_index": 1,
+          "modality": "SNV_INDEL",
+          "raw_record": "EGFR_p.L858R",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EGFR_p.L858R"
+          ],
+          "gene": "EGFR",
+          "partner_genes": [
+            "EGFR"
+          ],
+          "detail": "p.L858R",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "EGFR"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "HOTSPOT_MISSENSE"
+          ],
+          "hotspot_codons": [
+            "EGFR:M:858"
+          ],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 1.6940032839775085,
+          "loo_class_logit_deltas": {
+            "LUAD": 0.9901608228683472,
+            "LUSC": -0.7301241159439087,
+            "SCLC": -0.7038424015045166
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A03",
+          "raw_index": 2,
+          "modality": "SNV_INDEL",
+          "raw_record": "EPAS1_p.Q591H",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EPAS1_p.Q591H"
+          ],
+          "gene": "EPAS1",
+          "partner_genes": [
+            "EPAS1"
+          ],
+          "detail": "p.Q591H",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "EPAS1"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.033949851989746094,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.02762436866760254,
+            "LUSC": -0.00116005539894104,
+            "SCLC": 0.006325572729110718
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A04",
+          "raw_index": 3,
+          "modality": "SNV_INDEL",
+          "raw_record": "EPHA3_p.L901F",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "EPHA3_p.L901F"
+          ],
+          "gene": "EPHA3",
+          "partner_genes": [
+            "EPHA3"
+          ],
+          "detail": "p.L901F",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "EPHA3"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.04290270805358887,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.017841815948486328,
+            "LUSC": 0.00048585236072540283,
+            "SCLC": 0.025061026215553284
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A05",
+          "raw_index": 4,
+          "modality": "SNV_INDEL",
+          "raw_record": "MSH4_p.R886K",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "MSH4_p.R886K"
+          ],
+          "gene": "MSH4",
+          "partner_genes": [
+            "MSH4"
+          ],
+          "detail": "p.R886K",
+          "encoding_status": "NOT_ENCODED",
+          "encoded_in_folds": 0,
+          "genes_in_vocab": [],
+          "genes_not_in_vocab": [
+            "MSH4"
+          ],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "NOT_ENCODED",
+          "loo_delta_top1_vs_top2": null,
+          "loo_class_logit_deltas": null,
+          "loo_top1_flipped": null,
+          "loo_without_event_top1": null
+        },
+        {
+          "event_id": "A06",
+          "raw_index": 5,
+          "modality": "SNV_INDEL",
+          "raw_record": "MUC16_p.A3523V",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "MUC16_p.A3523V"
+          ],
+          "gene": "MUC16",
+          "partner_genes": [
+            "MUC16"
+          ],
+          "detail": "p.A3523V",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "MUC16"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.032862186431884766,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.018629074096679688,
+            "LUSC": 0.032114461064338684,
+            "SCLC": 0.014233261346817017
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A07",
+          "raw_index": 6,
+          "modality": "SNV_INDEL",
+          "raw_record": "PARK2_p.V3L",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "PARK2_p.V3L"
+          ],
+          "gene": "PARK2",
+          "partner_genes": [
+            "PARK2"
+          ],
+          "detail": "p.V3L",
+          "encoding_status": "NOT_ENCODED",
+          "encoded_in_folds": 0,
+          "genes_in_vocab": [],
+          "genes_not_in_vocab": [
+            "PARK2"
+          ],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "NOT_ENCODED",
+          "loo_delta_top1_vs_top2": null,
+          "loo_class_logit_deltas": null,
+          "loo_top1_flipped": null,
+          "loo_without_event_top1": null
+        },
+        {
+          "event_id": "A08",
+          "raw_index": 7,
+          "modality": "SNV_INDEL",
+          "raw_record": "RHBDF2_p.R478Q",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "RHBDF2_p.R478Q"
+          ],
+          "gene": "RHBDF2",
+          "partner_genes": [
+            "RHBDF2"
+          ],
+          "detail": "p.R478Q",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "RHBDF2"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.03382539749145508,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.010222196578979492,
+            "LUSC": 0.009834572672843933,
+            "SCLC": 0.02360329031944275
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A09",
+          "raw_index": 8,
+          "modality": "SNV_INDEL",
+          "raw_record": "SHOC2_p.L444I",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "SHOC2_p.L444I"
+          ],
+          "gene": "SHOC2",
+          "partner_genes": [
+            "SHOC2"
+          ],
+          "detail": "p.L444I",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "SHOC2"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.019900083541870117,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.012279033660888672,
+            "LUSC": 0.033444762229919434,
+            "SCLC": 0.007621079683303833
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A10",
+          "raw_index": 9,
+          "modality": "SNV_INDEL",
+          "raw_record": "SRC_p.D94V",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "SRC_p.D94V"
+          ],
+          "gene": "SRC",
+          "partner_genes": [
+            "SRC"
+          ],
+          "detail": "p.D94V",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "SRC"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "NONHOT_MISSENSE"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": 0.03416609764099121,
+          "loo_class_logit_deltas": {
+            "LUAD": 0.028769731521606445,
+            "LUSC": -0.035108745098114014,
+            "SCLC": -0.0053962767124176025
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A11",
+          "raw_index": 10,
+          "modality": "SNV_INDEL",
+          "raw_record": "TP53_p.C135Y",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "TP53_p.C135Y"
+          ],
+          "gene": "TP53",
+          "partner_genes": [
+            "TP53"
+          ],
+          "detail": "p.C135Y",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "TP53"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "HOTSPOT_MISSENSE"
+          ],
+          "hotspot_codons": [
+            "TP53:M:135"
+          ],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.09149932861328125,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.09127545356750488,
+            "LUSC": 0.04793190956115723,
+            "SCLC": 0.00022388994693756104
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A12",
+          "raw_index": 11,
+          "modality": "SNV_INDEL",
+          "raw_record": "WRN_p.splice",
+          "raw_tuple": [
+            "SNV_INDEL",
+            "WRN_p.splice"
+          ],
+          "gene": "WRN",
+          "partner_genes": [
+            "WRN"
+          ],
+          "detail": "p.splice",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "WRN"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "LOF"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.0271604061126709,
+          "loo_class_logit_deltas": {
+            "LUAD": 0.024801969528198242,
+            "LUSC": -0.05381467193365097,
+            "SCLC": 0.051962390542030334
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        },
+        {
+          "event_id": "A13",
+          "raw_index": 12,
+          "modality": "CNV_DEL",
+          "raw_record": "MTAP (CNV_DEL)",
+          "raw_tuple": [
+            "CNV_DEL",
+            "MTAP"
+          ],
+          "gene": "MTAP",
+          "partner_genes": [
+            "MTAP"
+          ],
+          "detail": "Deletion",
+          "encoding_status": "ENCODED",
+          "encoded_in_folds": 10,
+          "genes_in_vocab": [
+            "MTAP"
+          ],
+          "genes_not_in_vocab": [],
+          "bio_tiers": [
+            "CNV_DEL"
+          ],
+          "hotspot_codons": [],
+          "loo_status": "COMPUTED",
+          "loo_delta_top1_vs_top2": -0.009387493133544922,
+          "loo_class_logit_deltas": {
+            "LUAD": -0.04208779335021973,
+            "LUSC": 0.06887626647949219,
+            "SCLC": -0.03270033001899719
+          },
+          "loo_top1_flipped": false,
+          "loo_without_event_top1": "LUAD"
+        }
+      ],
+      "encoding_mapped": true,
+      "references": [
+        {
+          "ref_number": 1,
+          "citation_id": "PMID:19094482",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "[Status of gene mutation and copy number of EGFR in 290 cases of non-small cell lung carcinoma].",
+          "journal_or_db": "Zhonghua Bing Li Xue Za Zhi",
+          "evidence_type": "BIOLOGY",
+          "year": 2008,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19094482/",
+          "supported_claim_zh": "290 例中国 NSCLC 中 EGFR 突变率在腺癌、大细胞癌与鳞癌分别为 48.4%、16.7% 与 0，且 121 例突变中 92 例为 19 缺失与 L858R。",
+          "supported_claim_en": "In 290 Chinese NSCLC cases, EGFR mutation rates were 48.4% in adenocarcinoma, 16.7% in large-cell and 0% in squamous carcinoma, with 92/121 mutated cases carrying exon-19 deletion or L858R.",
+          "limitation_zh": "单一中国队列、仅外显子 19/21 热点检测，未纳入 SCLC。",
+          "limitation_en": "Single Chinese cohort testing exon 19/21 hotspots only, with no SCLC included."
+        },
+        {
+          "ref_number": 2,
+          "citation_id": "PMID:39655272",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Acquired multiple EGFR mutations‑mediated resistance to a third‑generation tyrosine kinase inhibitor in a patient with lung adenocarcinoma who responded to afatinib: A case report and literature review.",
+          "journal_or_db": "Oncol Lett",
+          "evidence_type": "PREDICTIVE",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39655272/",
+          "supported_claim_zh": "该病例报告描述肺腺癌患者并存包括 EGFR L718Q 的多重耐药突变并对他汀类/阿法替尼敏感性不同。",
+          "supported_claim_en": "This case report describes a lung adenocarcinoma patient with multiple co-existing resistance mutations including EGFR L718Q.",
+          "limitation_zh": "单一病例、仅探讨 TKI 耐药与用药选择，无亚型鉴别对照。",
+          "limitation_en": "Single case report on TKI resistance and drug choice only, without subtype comparison."
+        },
+        {
+          "ref_number": 3,
+          "citation_id": "PMID:39531992",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Unveiling the distinctive variations in multi-omics triggered by TP53 mutation in lung cancer subtypes: An insight from interaction among intratumoral microbiota, tumor microenvironment, and pathology.",
+          "journal_or_db": "Comput Biol Chem",
+          "evidence_type": "PREDICTIVE",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39531992/",
+          "supported_claim_zh": "TP53 突变是 NSCLC 最常见突变之一，在肺腺癌与肺鳞癌的发生、发展与预后中均起重要作用。",
+          "supported_claim_en": "TP53 mutation is among the most common mutations in NSCLC and plays a role in both lung adenocarcinoma and lung squamous cell carcinoma.",
+          "limitation_zh": "为基因层面多组学/预后描述，未针对 p.C135Y 位点，也不提供亚型诊断鉴别。",
+          "limitation_en": "Gene-level multi-omic/prognostic description, not specific to p.C135Y and not subtype-discriminating."
+        },
+        {
+          "ref_number": 4,
+          "citation_id": "PMID:35747993",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency.",
+          "journal_or_db": "Cancer Med",
+          "evidence_type": "BIOLOGY",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35747993/",
+          "supported_claim_zh": "29,379 例晚期 NSCLC 中 13.4% 存在 MTAP 缺失，分布于腺癌 59%、鳞癌 22% 及其他亚型。",
+          "supported_claim_en": "Among 29,379 advanced NSCLC cases, 13.4% had MTAP loss distributed across adenocarcinoma (59%) and squamous cell carcinoma (22%).",
+          "limitation_zh": "晚期检测队列、以治疗与合成致死为导向，频率分布不能用于亚型鉴别，且未涉及 SCLC。",
+          "limitation_en": "Advanced-stage profiling cohort oriented to therapy/synthetic lethality; frequency distribution is not subtype-discriminating and SCLC is not addressed."
+        },
+        {
+          "ref_number": 5,
+          "citation_id": "PMID:41833902",
+          "source": "PUBMED",
+          "authors": "",
+          "title": "MTAP loss is frequent in oncogene-driven NSCLC and may confer sensitivity to combined PRMT5 inhibitors and targeted therapies.",
+          "journal_or_db": "Ann Oncol",
+          "evidence_type": "BIOLOGY",
+          "year": 2026,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41833902/",
+          "supported_claim_zh": "在逾 13,000 例 NSCLC 中 MTAP 缺失在 EGFR 突变型 NSCLC 为 NGS 17%–24%、IHC 24%–29%，且 98% 伴 CDKN2A 共缺失。",
+          "supported_claim_en": "Across >13,000 NSCLC samples, MTAP loss occurred in EGFR-mutant NSCLC at 17-24% by NGS and 24-29% by IHC, with CDKN2A co-deletion in 98%.",
+          "limitation_zh": "为共检出频率与 PRMT5 治疗导向研究，未涉及 EGFR L718Q/L858R 具体位点，也无组织学亚型鉴别。",
+          "limitation_en": "Co-detection frequency with PRMT5 therapeutic focus; does not address specific EGFR L718Q/L858R loci or histology discrimination."
+        }
+      ],
+      "disclaimer_zh": "本研究报告由辅助分析流程生成，仅限研究评阅参考，不替代组织病理确诊或原始检验报告。",
+      "disclaimer_en": "This research report is generated by an auxiliary analysis workflow for research review only and does not replace histopathologic diagnosis or the original laboratory report."
+    }
+  }
+}

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Genomic Assessment of Lung Cancer Subtype - AR-003</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 17mm 16mm;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #111111;
+  background: #ffffff;
+  font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.48;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+@media screen {
+  body {
+    background: #e4e6eb;
+    padding: 9mm 0 14mm;
+  }
+  .a4-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 16mm 14mm;
+    background: #ffffff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.14);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .a4-sheet:last-child {
+    margin-bottom: 0;
+  }
+}
+@media print {
+  body { background: #ffffff; padding: 0; }
+  .a4-sheet {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    display: block;
+  }
+  .a4-sheet.appendix-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .page-header, .page-footer, .no-print { display: none !important; }
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.8px solid #111111;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+}
+.page-header b {
+  font: bold 13.5pt Georgia, serif;
+  letter-spacing: 2px;
+  color: #111111;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.8px solid #111111;
+  padding-top: 1.8mm;
+  margin-top: 6mm;
+  font-family: Arial, sans-serif;
+  font-size: 8.2pt;
+  color: #111111;
+}
+.page-footer b { font-weight: 700; }
+h1 {
+  text-align: center;
+  margin: 0.5mm 0 3.2mm;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15.5pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: #000000;
+}
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.7px solid #555555;
+  border-bottom: 1.2px solid #111111;
+  padding: 2mm 0;
+  font-size: 8.8pt;
+  margin-bottom: 3.2mm;
+}
+.hero-summary {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 5mm;
+  align-items: center;
+  border-bottom: 1.2px solid #111111;
+  padding: 2.2mm 0 3.2mm;
+  break-inside: avoid;
+}
+.hero-left .lbl { font-size: 8.4pt; color: #444444; }
+.hero-left .subtype-main {
+  font-size: 13.2pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1mm 0 1.4mm;
+  color: #000000;
+}
+.hero-left .subtype-abbr { font-size: 10.5pt; font-weight: 700; margin-left: 2mm; }
+.hero-left .conf-line { font-size: 9pt; margin: 0.8mm 0; }
+.hero-left .decision-line { font-size: 8.2pt; color: #333333; margin: 0.6mm 0 1.4mm; }
+.risk-box {
+  display: inline-block;
+  border: 1px solid #111111;
+  padding: 0.9mm 2.2mm;
+  font-size: 8.1pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.6mm;
+}
+.risk-box.alert { border-width: 1.5px; background: #f2f2f2; }
+.hero-right { border-left: 0.9px solid #888888; padding-left: 4.5mm; }
+.hero-right .bars-title { font-size: 8.8pt; font-weight: 700; margin-bottom: 1.8mm; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 43mm 1fr 12mm;
+  align-items: center;
+  gap: 2mm;
+  margin: 1.3mm 0;
+  font-size: 8.6pt;
+}
+.bar-row b { text-align: right; }
+.bar-track { background: #eaeaea; height: 2.3mm; width: 100%; }
+.bar-ink { background: #141414; height: 100%; }
+.small-note {
+  font-size: 7.8pt;
+  color: #444444;
+  margin: 1.6mm 0 2.4mm;
+  line-height: 1.4;
+}
+h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin: 3.8mm 0 2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  break-after: avoid;
+}
+h2 b { font-family: Georgia, serif; font-size: 10.7pt; }
+h2::after { content: ""; height: 0.7px; flex: 1; background: #555555; }
+p { margin: 1.3mm 0; text-align: justify; overflow-wrap: anywhere; }
+p strong.lead { margin-right: 2.4mm; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  text-align: left;
+  border-top: 1.3px solid #111111;
+  border-bottom: 1.3px solid #111111;
+  margin: 1.4mm 0 2mm;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 1.4mm 1.3mm; vertical-align: top; overflow-wrap: anywhere; }
+th { border-bottom: 0.9px solid #111111; font-weight: 700; background: #ffffff; }
+td { border-top: 0.5px solid #bbbbbb; }
+.mono { font-family: Consolas, 'Courier New', monospace; font-size: 8pt; }
+.subtag { display: block; font-size: 7.4pt; color: #444444; margin-top: 0.4mm; }
+.eid-badge { font-family: Consolas, monospace; font-size: 7.6pt; color: #333333; }
+sup.cites { font-size: 7.2pt; margin-left: 1mm; }
+ol.review-list { margin: 1mm 0 2mm; padding-left: 5mm; }
+ol.review-list li { margin: 0.9mm 0; }
+.disclaimer {
+  margin-top: 2.8mm;
+  padding-top: 1.6mm;
+  border-top: 0.6px dashed #888888;
+  font-size: 7.6pt;
+  color: #444444;
+}
+.biomarker-box {
+  margin: 2.4mm 0 1.8mm;
+  padding: 2mm 2.6mm;
+  border: 0.9px solid #222222;
+  background: #fafafa;
+  break-inside: avoid;
+}
+.biomarker-box .bm-head {
+  font-size: 8.4pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #111111;
+}
+.biomarker-box ul {
+  margin: 0.8mm 0 1mm;
+  padding-left: 4.5mm;
+  font-size: 8pt;
+  line-height: 1.4;
+}
+.biomarker-box li {
+  margin: 0.5mm 0;
+}
+.biomarker-box .bm-alert {
+  font-size: 8pt;
+  font-weight: 700;
+  margin: 0.8mm 0;
+}
+.biomarker-box .bm-note {
+  font-size: 7.3pt;
+  color: #444444;
+  margin-top: 1mm;
+  line-height: 1.35;
+}
+.ref-item {
+  display: grid;
+  grid-template-columns: 7.5mm 1fr;
+  gap: 1mm;
+  margin: 1.5mm 0;
+  font-size: 8pt;
+  line-height: 1.38;
+  break-inside: avoid;
+}
+.ref-item .ref-meta { color: #333333; font-size: 7.5pt; margin-top: 0.4mm; }
+a.ref-link {
+  color: #111111;
+  font-family: Consolas, 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 7.8pt;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<article class="a4-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>Genomic Assessment of Lung Cancer Subtype</h1>
+    <div class="meta-bar"><span>Case ID　<b>AR-003</b></span><span>9 reported events (10 genes)</span><span>Issued　2026-12-28</span></div>
+    
+<div class="hero-summary">
+  <div class="hero-left">
+    <div class="lbl">Predicted subtype</div>
+    <div class="subtype-main">Lung adenocarcinoma <span class="subtype-abbr">(LUAD)</span></div>
+    <div class="conf-line">Calibrated confidence　<b>95.1%</b></div>
+    <div class="decision-line">Threshold status: Passed reporting threshold</div>
+    <div class="risk-box alert">Pathology review advised · Limited independent subtyping evidence</div>
+  </div>
+  <div class="hero-right">
+    <div class="bars-title">Model output by subtype</div>
+    <div class="bar-row"><span>Adenocarcinoma (LUAD)</span><div class="bar-track"><div class="bar-ink" style="width:88.41%"></div></div><b>88.4%</b></div><div class="bar-row"><span>Squamous cell (LUSC)</span><div class="bar-track"><div class="bar-ink" style="width:7.86%"></div></div><b>7.9%</b></div><div class="bar-row"><span>Small cell (SCLC)</span><div class="bar-track"><div class="bar-ink" style="width:3.73%"></div></div><b>3.7%</b></div>
+  </div>
+</div>
+<p class="small-note">Calibrated confidence estimates the probability that the top prediction is correct and is shown separately from the three-class outputs. Passing the reporting threshold and an independent review notice can coexist; evidence audit does not alter model outputs.</p>
+    
+<h2><b>01</b>Prediction and independent evidence</h2>
+<p><strong class="lead">Model</strong>CLADE model: top1 LUAD 88.4%, top2 LUSC 7.9%, SCLC 3.7%, calibrated confidence 95.1%, above the reporting threshold. The top1 advantage rests almost entirely on EGFR p.N771dup (A01), whose removal flips the ranking.</p>
+<p><strong class="lead">Independent evidence</strong>No locus-level literature matched EGFR p.N771dup (A01) or EXT2 p.V476L (A02); TP53 p.C275Y (A03) and CDKN2A deletion (A06) have gene-level data only and are common in both LUAD and LUSC, thus non-discriminating.</p>
+<p><strong class="lead">Differential & co-detection</strong>No explicit interaction analysis was provided. Top1 support comes mainly from EGFR p.N771dup; TP53 p.C275Y (A03), CDKN2A deletion (A06) and CCND3 amplification have negative per-event deletion deltas, i.e. removing them widens the top1 margin. Same-segment CDKN2A/CDKN2B loss is co-detection only.</p>
+    
+<h2><b>02</b>Key molecular findings</h2>
+<table class="key-evidence-table"><thead><tr>
+  <th style="width:24%">Molecular finding (ID)</th>
+  <th style="width:14%">Model</th>
+  <th style="width:17%">Literature</th>
+  <th>Case relevance and caveats</th>
+</tr></thead><tbody><tr>
+      <td><b>TP53 p.C275Y</b> <span class="eid-badge">(A03)</span></td>
+      <td>Opposes top<span class="subtag">Exact LOO</span></td>
+      <td>Non-specific<span class="subtag">Gene · Insufficient</span></td>
+      <td>Negative per-event deletion delta: removing it widens the top1 margin, i.e. it relatively favours top2. TP53 mutation is frequent in both LUAD (28%) and LUSC (41%), so gene-level data do not separate the two, and no locus-level evidence exists.<sup class="cites">[1] [2]</sup><span class="subtag">Population: A 260-patient Chinese surgical NSCLC cohort (LUAD and LUSC) and the TCGA profile of 178 lung squamous carcinomas; no p.C275Y locus data and no SCLC comparator.</span></td>
+    </tr><tr>
+      <td><b>CDKN2A deletion (CNV_DEL)</b> <span class="eid-badge">(A06)</span></td>
+      <td>Opposes top<span class="subtag">Exact LOO</span></td>
+      <td>Non-specific<span class="subtag">Gene · Diagnostic</span></td>
+      <td>Negative deletion delta; removal widens the top1 margin. CDKN2A deletion is among the most frequent losses in both LUAD and LUSC and does not separate top1 from top2; it was infrequent in SCLC cell lines, but that rests on cell lines without clinical validation.<sup class="cites">[3] [4]</sup><span class="subtag">Population: TCGA SNP-array LUAD versus LUSC cohorts (including survival analyses) and 32 NSCLC plus 16 SCLC cell lines; no clinical validation of subtype discrimination.</span></td>
+    </tr><tr>
+      <td><b>EGFR p.N771dup (exon 20 duplication)</b> <span class="eid-badge">(A01)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Insufficient<span class="subtag">Insufficient · Insufficient</span></td>
+      <td>Strongly positive deletion delta; removing it flips the top1 ranking, making it the main supporting event. Literature provides EGFR gene-level background only (5 of 122 SCLCs mutated, mostly combined subtype); there is no locus-level evidence and no extrapolation to this variant is warranted.<sup class="cites">[5] [6]</sup><span class="subtag">Population: Retrieved sources are an NSCLC cohort selected for EGFR exon 19/21 mutations, a 122-patient SCLC cohort and an aggregated EGFR somatic mutation database; none addresses p.N771dup or exon 20 duplication.</span></td>
+    </tr><tr>
+      <td><b>TPK1::TMPRSS2 fusion</b> <span class="eid-badge">(A09)</span></td>
+      <td>Favors top<span class="subtag">Exact LOO</span></td>
+      <td>Insufficient<span class="subtag">Insufficient · Insufficient</span></td>
+      <td>Small positive deletion delta with limited impact. No subtype-diagnostic primary source matched this fusion; its diagnostic relevance remains insufficiently evidenced.<span class="subtag">Population: No lung cancer subtype-diagnostic source matched this locus or gene.</span></td>
+    </tr><tr>
+      <td><b>CDKN2B / MTAP deletion (adjacent 9p21)</b> <span class="eid-badge">(A07, A08)</span></td>
+      <td>Opposes top<span class="subtag">Exact LOO</span></td>
+      <td>Non-specific<span class="subtag">Gene · Insufficient</span></td>
+      <td>Both show small negative deletion deltas and lie in the same 9p21 region as CDKN2A loss, representing co-detection rather than synergy; CDKN2B loss occurs in both LUAD and LUSC, while MTAP loss is not subtype-specific and lacks SCLC data.<sup class="cites">[3] [7] [8] [9]</sup><span class="subtag">Population: NSCLC/SCLC cell lines and TCGA LUAD/LUSC 9p deletion analyses, comprehensive genomic profiling of advanced NSCLC (MTAP), and a 15-patient NSCLC expression study.</span></td>
+    </tr><tr>
+      <td><b>EXT2 p.V476L</b> <span class="eid-badge">(A02)</span></td>
+      <td>Not encoded<span class="subtag">Not computed</span></td>
+      <td>Insufficient<span class="subtag">Insufficient · Insufficient</span></td>
+      <td>Not encoded in the model, so no deletion delta exists; not encoded does not mean medically irrelevant. No locus-level hit; only gene-level germline-susceptibility and prognostic data, which cannot support subtyping; germline versus somatic origin awaits verification.<sup class="cites">[10] [11]</sup><span class="subtag">Population: No locus-level hit; only EXT2 gene-level sources (a 1,026-patient NSCLC germline susceptibility panel and a 191-patient pulmonary high-grade neuroendocrine carcinoma prognostic cohort).</span></td>
+    </tr></tbody></table>
+    
+<h2><b>03</b>Review points and limitations</h2>
+<ol class="review-list"><li>Use histomorphology and immunohistochemistry as the primary basis: adenocarcinoma lineage TTF-1, Napsin A; squamous lineage p40, CK5/6.</li><li>Verify tumor cellularity, panel coverage and unassayed modalities; unknown copy-number or fusion status is not negative.</li><li>Confirm transcript details for EGFR p.N771dup and the germline versus somatic origin of EXT2 p.V476L against the source report.</li><li>Actionable driver loci are presented in a separate report section; this review is not a subtyping or treatment basis.</li></ol>
+<p><strong class="lead">Targeted IHC</strong>Adenocarcinoma lineage (LUAD)：TTF-1 / Napsin A；Squamous lineage (LUSC)：p40 / CK5/6</p>
+<p><strong class="lead">Limitations</strong>Complete panel lists, sequencing depth, VAF, transcript IDs and verified negatives were unavailable, so unlisted items cannot be assumed negative; the germline versus somatic origin of EXT2 p.V476L is unknown, SCLC comparators rest largely on cell lines, and gene-level evidence cannot be extrapolated to non-hotspot loci.</p>
+<div class="biomarker-box">
+  <div class="bm-head">Actionable Driver Biomarker Context (Strictly Separate from Subtyping)</div>
+  <p style="font-size:8pt;margin:0.6mm 0 0.8mm;">No canonical EGFR 19del/L858R or ALK/ROS1/RET fusion detected; special-regimen or verification-pending alteration(s) noted (EGFR p.N771dup).</p>
+  
+  <ul><li><b>EGFR p.N771dup</b> <span class="eid-badge">(A01)</span> — EGFR exon 20 insertion (dedicated regimen required): Amivantamab / Mobocertinib / Chemotherapy / Sunvozertinib (Dedicated EGFR exon 20 insertion regimens) [CIViC EID11227 Level A, CIViC EID11228 Level A]</li></ul>
+  <div class="bm-note">This section provides deterministic, locus-level guideline context for actionable therapeutic biomarkers strictly separate from histologic subtyping evidence and does not replace histopathologic confirmation or staging; targeted monotherapy versus multimodal therapy depends on clinical stage (I–IV), performance status, prior treatment history, and MDT review.</div>
+</div>
+<div class="disclaimer">This research report is generated by an auxiliary analysis workflow for research review only and does not replace histopathologic diagnosis or the original laboratory report.</div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-003 &nbsp;/&nbsp; 01 &middot; 02</b></div>
+</article>
+<article class="a4-sheet appendix-sheet">
+  <div>
+    <div class="page-header"><b>CLADE</b><span></span></div>
+    <h1>Appendix · Variant Record and Evidence Sources</h1>
+    <div class="meta-bar"><span>Case ID　<b>AR-003</b></span><span>9 reported events (10 genes)</span><span>Issued　2026-12-28</span></div>
+    
+<h2><b>04</b>Complete source record / 10 genes, 9 events</h2>
+<table class="raw-events-table"><thead><tr>
+  <th style="width:9%">ID</th>
+  <th style="width:16%">Gene</th>
+  <th style="width:13%">Category</th>
+  <th style="width:27%">Original record</th>
+  <th style="width:22%">Detail</th>
+  <th style="width:13%">Encoded</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td><b><i>EGFR</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EGFR_p.N771dup</td>
+      <td>p.N771dup</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td><b><i>EXT2</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">EXT2_p.V476L</td>
+      <td>p.V476L</td>
+      <td>Not encoded</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td><b><i>TP53</i></b></td>
+      <td>SNV/indel</td>
+      <td class="mono">TP53_p.C275Y</td>
+      <td>p.C275Y</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td><b><i>CCND3</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">CCND3 (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td><b><i>VEGFA</i></b></td>
+      <td>CNV amp</td>
+      <td class="mono">VEGFA (CNV_AMP)</td>
+      <td>Amplification</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td><b><i>CDKN2A</i></b></td>
+      <td>CNV del</td>
+      <td class="mono">CDKN2A (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td><b><i>CDKN2B</i></b></td>
+      <td>CNV del</td>
+      <td class="mono">CDKN2B (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td><b><i>MTAP</i></b></td>
+      <td>CNV del</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>Deletion</td>
+      <td>Encoded</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td><b><i>TPK1::TMPRSS2</i></b></td>
+      <td>Fusion</td>
+      <td class="mono">TPK1::TMPRSS2</td>
+      <td>Fusion (TPK1::TMPRSS2)</td>
+      <td>Encoded</td>
+    </tr></tbody></table>
+<p class="small-note">Source lists 9 raw events across 10 genes; per-event vocabulary mapping verified 8 encoded and 1 not encoded. Complete gene panel list, VAF, sequencing depth, copy-number ratios, breakpoints, and transcript IDs were unavailable; unlisted genes remain unknown.</p>
+    
+<h2><b>05</b>Cross-reference and exact leave-one-out gap change</h2>
+<table class="xref-table"><thead><tr>
+  <th style="width:9%">ID</th>
+  <th style="width:25%">Source record</th>
+  <th style="width:32%">Page-1 finding</th>
+  <th style="width:22%">LOO gap change</th>
+  <th style="width:12%">Refs</th>
+</tr></thead><tbody><tr>
+      <td class="mono">A01</td>
+      <td class="mono">EGFR_p.N771dup</td>
+      <td>EGFR p.N771dup (exon 20 duplication)</td>
+      <td><span class="mono">+2.979</span></td>
+      <td class="mono">[5] [6]</td>
+    </tr><tr>
+      <td class="mono">A02</td>
+      <td class="mono">EXT2_p.V476L</td>
+      <td>EXT2 p.V476L</td>
+      <td>Not encoded (N/A)</td>
+      <td class="mono">[10] [11]</td>
+    </tr><tr>
+      <td class="mono">A03</td>
+      <td class="mono">TP53_p.C275Y</td>
+      <td>TP53 p.C275Y</td>
+      <td><span class="mono">-0.231</span></td>
+      <td class="mono">[1] [2]</td>
+    </tr><tr>
+      <td class="mono">A04</td>
+      <td class="mono">CCND3 (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">-0.012</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A05</td>
+      <td class="mono">VEGFA (CNV_AMP)</td>
+      <td>—</td>
+      <td><span class="mono">+0.075</span></td>
+      <td class="mono">—</td>
+    </tr><tr>
+      <td class="mono">A06</td>
+      <td class="mono">CDKN2A (CNV_DEL)</td>
+      <td>CDKN2A deletion (CNV_DEL)</td>
+      <td><span class="mono">-0.528</span></td>
+      <td class="mono">[3] [4]</td>
+    </tr><tr>
+      <td class="mono">A07</td>
+      <td class="mono">CDKN2B (CNV_DEL)</td>
+      <td>CDKN2B / MTAP deletion (adjacent 9p21)</td>
+      <td><span class="mono">-0.058</span></td>
+      <td class="mono">[3] [7] [8] [9]</td>
+    </tr><tr>
+      <td class="mono">A08</td>
+      <td class="mono">MTAP (CNV_DEL)</td>
+      <td>CDKN2B / MTAP deletion (adjacent 9p21)</td>
+      <td><span class="mono">-0.110</span></td>
+      <td class="mono">[3] [7] [8] [9]</td>
+    </tr><tr>
+      <td class="mono">A09</td>
+      <td class="mono">TPK1::TMPRSS2</td>
+      <td>TPK1::TMPRSS2 fusion</td>
+      <td><span class="mono">+0.102</span></td>
+      <td class="mono">—</td>
+    </tr></tbody></table>
+<p class="small-note">Leave-one-out (LOO) gap change equals the full LUAD−LUSC score gap minus the gap after removing that single record (positive favors LUAD, negative shifts toward LUSC; parenthetical values note &gt;+0.50 shift on the third class). Unencoded or sole encoded events are not assigned numeric LOO deltas.</p>
+    <h2><b>06</b>References and source verification</h2><div class="ref-item">
+      <b>[1]</b>
+      <div>(2022) Characterization of driver mutations in Chinese non-small cell lung cancer patients using a novel targeted sequencing panel. J Thorac Dis. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/36647494/">PMID:36647494</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In a cohort of 260 Chinese surgical NSCLC patients, TP53 was among the most frequently altered driver genes in LUAD (28%) and LUSC (41%). ｜ Caveat: Descriptive driver-gene frequencies; no locus-specific data on TP53 p.C275Y and no diagnostic discrimination metrics.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[2]</b>
+      <div>Cancer Genome Atlas Research Network (2012). Comprehensive genomic characterization of squamous cell lung cancers. Nature. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/22960745/">PMID:22960745</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: The TCGA landscape of 178 lung squamous cell carcinomas showed TP53 mutation in nearly all specimens, with statistically recurrent mutations in 11 genes. ｜ Caveat: LUSC-only cohort without diagnostic comparison to LUAD or SCLC; gene-level rather than locus-level (p.C275Y).</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[3]</b>
+      <div>(1998) Association of CDKN2A(p16)/CDKN2B(p15) alterations and homozygous chromosome arm 9p deletions in human lung carcinoma. Genes Chromosomes Cancer. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/9624535/">PMID:9624535</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: CDKN2A was mutated or homozygously deleted in 20 of 32 NSCLC cell lines (63%), whereas 9p homozygous deletions and CDKN2A/CDKN2B alterations were infrequent in SCLC cell lines. ｜ Caveat: Cell-line based only (32 NSCLC, 16 SCLC); CDKN2A and CDKN2B alterations usually co-occur and no clinical diagnostic performance is validated.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[4]</b>
+      <div>(2023) Common and distinct patterns of acquired uniparental disomy and homozygous deletions between lung squamous cell carcinomas and lung adenocarcinoma. Neoplasia. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/37801862/">PMID:37801862</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In TCGA LUAD and LUSC, the most frequent acquired uniparental disomy and homozygous deletions were at the CDKN2A/B region. ｜ Caveat: Copy-number/allele-level comparison including survival analyses rather than a diagnostic study; CDKN2A/B are adjacent co-deleted loci and cannot separate LUAD from LUSC.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[5]</b>
+      <div>(2008) Epidermal growth factor receptor mutations in small cell lung cancer. Clin Cancer Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/18829487/">PMID:18829487</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In a single-institute cohort of 122 SCLCs, EGFR mutations were found in only five cases (4%), mainly light smokers with histologic combined subtype. ｜ Caveat: Gene-level detection in an SCLC cohort only; no exon 20 duplication (p.N771dup) locus data and no formal diagnostic-performance analysis.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[6]</b>
+      <div>(2007) Database of somatic mutations in EGFR with analyses revealing indel hotspots but no smoking-associated signature. Hum Mutat. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/17429853/">PMID:17429853</a>
+        <div class="ref-meta">Type: Therapeutic ｜ Supports: Among 809 reported somatic EGFR mutations, four super hotspots accounted for 70% while two-thirds of unique variants were reported only once. ｜ Caveat: Aggregated database analysis focused on exon 19 microdeletions/indels and TKI response; no locus-specific data on exon 20 N771 duplication.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[7]</b>
+      <div>(2017) Genetic defects of the IRF1-mediated major histocompatibility complex class I antigen presentation pathway occur prevalently in the JAK2 gene in non-small cell lung cancer. Oncotarget. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/28977839/">PMID:28977839</a>
+        <div class="ref-meta">Type: Therapeutic ｜ Supports: In 1,016 TCGA LUAD and LUSC cases, JAK2 deletions were frequently but not always associated with deletions of CD274, PDCD1LG2, PTPRD and CDKN2A/CDKN2B across 9p24.1-9p21.3. ｜ Caveat: Focused on IFNγ-IRF1 pathway defects and immune phenotype; no diagnostic performance for CDKN2B loss and only segmental co-deletion is described.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[8]</b>
+      <div>(2023) Genomic landscape of non-small-cell lung cancer with methylthioadenosine phosphorylase (MTAP) deficiency. Cancer Med. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/35747993/">PMID:35747993</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: Among advanced NSCLC cases profiled by comprehensive genomic profiling, MTAP loss was distributed across adenocarcinoma (59%) and squamous cell carcinoma (22%) rather than being restricted to one subtype. ｜ Caveat: The cohort was advanced NSCLC (histologies listed as adenocarcinoma, squamous cell carcinoma, NSCLC NOS plus single-digit % of large-cell neuroendocrine, sarcomatoid and adenosquamous carcinoma) and did not report SCLC; the percentages are shares within MTAP-lost cases, not subtype-specific prevalences; the study is framed around PRMT5 synthetic-lethality therapy.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[9]</b>
+      <div>(2004) [Expression and clinical significance of methylthioadenosine phosphorylase gene in patients with non-small cell lung cancer]. Zhonghua Yi Xue Za Zhi. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/15329275/">PMID:15329275</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In 15 NSCLC patients (8 squamous cell carcinoma, 7 adenocarcinoma), the frequency of low MTAP expression did not differ significantly between lung adenocarcinoma and squamous cell carcinoma. ｜ Caveat: Very small sample (15 patients, 30 samples); assayed MTAP mRNA/protein expression rather than copy-number deletion; addressed differentiation grade only, with no SCLC and no evaluation of subtype diagnostic performance.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[10]</b>
+      <div>(2020) The contribution of hereditary cancer-related germline mutations to lung cancer susceptibility. Transl Lung Cancer Res. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/32676327/">PMID:32676327</a>
+        <div class="ref-meta">Type: Biology ｜ Supports: In 1,026 NSCLC patients tested with a 58-gene germline panel, likely-pathogenic germline variants were most common in NTRK1 and EXT2. ｜ Caveat: Germline susceptibility study; the specific EXT2 p.V476L variant is not reported and no histologic subtype discrimination is assessed; germline versus somatic status in this case is unknown.</div>
+      </div>
+    </div><div class="ref-item">
+      <b>[11]</b>
+      <div>(2024) Prognostic Model for High-Grade Neuroendocrine Carcinoma of the Lung Incorporating Genomic Profiling and Poly (ADP-ribose) Polymerase-1 Expression. JCO Precis Oncol. <a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/38635931/">PMID:38635931</a>
+        <div class="ref-meta">Type: Prognostic ｜ Supports: In 191 pulmonary high-grade neuroendocrine carcinomas, mutations in 12 genes including EXT2 were identified as prognostic factors and incorporated into a Cox model. ｜ Caveat: Prognostic modelling study in a mixed HGNEC population; not diagnostic evidence and gene-level rather than locus-specific (p.V476L).</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span></span><b>AR-003 &nbsp;/&nbsp; 02 &middot; 02</b></div>
+</article>
+</body>
+</html>
